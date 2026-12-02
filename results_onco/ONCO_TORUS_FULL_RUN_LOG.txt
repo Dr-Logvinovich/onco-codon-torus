@@ -1,6 +1,6 @@
 ============================================================================================================================
-ONCO-TORUS FULL ZERO-RNG ENGINE v1.2.2 — HIV <-> CANCER KLEIN V_4 BRIDGE (Zero-NMF, p = 0)
-Timestamp UTC : 2026-12-02T16:36:45Z
+ONCO-TORUS FULL ZERO-RNG ENGINE v1.2.4 — HIV <-> CANCER KLEIN V_4 BRIDGE (Zero-NMF, p = 0)
+Timestamp UTC : 2026-12-02T19:58:20Z
 Unified Log   : /Volumes/Мои документы/onko/results_onco/ONCO_TORUS_FULL_RUN_LOG.txt
 ============================================================================================================================
 
@@ -34,15 +34,16 @@ SBS18_ROS_sym              symmetric    |   7.439e-05   0.000e+00   5.722e-06   
 ADAR1_HA_to_HG             strand_coord |   2.575e-04   2.575e-04   5.722e-06   5.722e-06 |        3.0000
 HIV_APOBEC3G_GG_to_AG      strand_coord |   7.439e-05   7.439e-05   5.722e-06   5.722e-06 |        3.0000
 HIV_APOBEC3F_GA_to_AA      strand_coord |   7.439e-05   7.439e-05   5.722e-06   5.722e-06 |        3.0000
-[PASS] 36/36 Theorems O0-O10 exact rational, POLE, AID, Chiral-Diode, Immune, V_4 delta-Ladder & ABE Re-Zipping proofs verified!
+[PASS] 40/40 Theorems O0-O10 exact rational, 16-Dark-Channel, POLE, AID, Chiral-Diode, Immune, V_4 delta-Ladder & Stop-Ratchet/ABE proofs verified!
        SBS1_coding (NCG->NTG): W_--*524288 = 1.0000 | cos(SBS1_cod, HIV_A3G) = +0.000
+       [THM-O0B DARK]  16/192 dark channels (dSW=0 & X=comp(Z); incl. SBS13 TCA>TGA, TTA>TAA): M_sym(J)==0 on x_unif; orbits={120,24}/2^22 & {84,20}/2^22
        [THM-O1 POLE]   SBS10a Dual-Zero: coding (3 syn, 0 stop) vs opp (0 syn, 2 stop) | SBS10b = ['CGA->TGA'] vs 0
        [THM-O2 DIODE]  100% parity violation (0/54 sym StopGain, 0/24 sym StartLoss); Unique 100%-sym AA = Ala (12/12); C>G=32:0, T>G=32:0
        [THM-O3 DUAL]   Exact 2/96 antipodal dual diodes (Pyr Stop / Pur E->K): ['TCA>T/TGA>A', 'TCG>T/CGA>A']
        [THM-O4 HYDROP] 6/6 classes flip mean dKD sign! C>T (+3.274, 400:32) vs G>A (-1.232; 100% E->K & G->D/E)
        [THM-O5 IMMUNE] AID(RCY>RTY) = 0 coding stops (antibody-safe, W_--=4/524288)! LOUD: G>T(105.2)/C>T(94.8) vs STEALTH: G>A(62.3)
        [THM-O6/7/8 V4] delta=(3log2(3)-2)/64=0.043045b: Pos1=1-4d, Pos2=1-d/2d/3d, I(SW)==I(KM)=73/32-(9/32)log2(3)=1.835479b, Pos2 KD Odd=93.53%!
-       [THM-O9/O10]    M^T M == 8*I_3 exact zero-crosstalk! Unique 0/0 stop-risk class = T>C/A>G (ABE Re-Zipping: 12/12 C>T stops & G>A drivers!)
+       [THM-O9/O10]    M^T M == 8*I_3! Ratchet duality: C>T/G>A unique 0:0 stop-loss (3:2 gain) <-> ABE T>C/A>G unique 0:0 stop-gain (3:2 loss; 1:1 ATG start-loss!)
 
 [TRACKS O1/O3/O6] Auditing 60 Real Human RefSeq Genes (20 TSG / 20 Onco / 20 Essential)...
 
@@ -53,27 +54,27 @@ Class        n  MedGC3 |    TCA O/E (Obs/Exp) |    CGA O/E (Obs/Exp) |    T|Q O/
 ----------------------------------------------------------------------------------------------------------------------------
 TSG         20   36.9% | 1.086 (514/473.3)  | 1.059 (150/141.6)  | 1.058 (188/177.6)  |   4.56     5.23    2.90
 Oncogene    20   47.0% | 1.012 (194/191.7)  | 1.292 (123/ 95.2)  | 0.911 ( 68/ 74.7)  |   4.38     4.84    1.66
-Essential   20   53.9% | 1.133 ( 77/ 68.0)  | 1.148 ( 58/ 50.5)  | 0.714 ( 26/ 36.4)  |   3.15     3.84    0.92
+Essential   20   58.5% | 1.119 ( 79/ 70.6)  | 1.152 ( 63/ 54.7)  | 0.733 ( 28/ 38.2)  |   3.31     3.94    0.92
 
 [60-GENE EXACT MANN-WHITNEY CONTRASTS WITH FULL BH-FDR (Top 12)]:
   Contrast               | Metric                  |    Med1 vs Med2 |    r_rb |     p_val |      q_BH
   --------------------------------------------------------------------------------------------------
-  TSG vs Essential       | CBE_Q_per_100cod        |   4.56 vs 3.15   |  +0.690 |  9.10e-05 |  1.64e-03 ***
-  TSG vs Essential       | APOBEC_stops_per_100cod |   2.90 vs 0.92   |  +0.665 |  3.37e-04 |  2.83e-03 ***
-  Oncogene vs Essential  | CBE_Q_per_100cod        |   4.38 vs 3.15   |  +0.625 |  4.72e-04 |  2.83e-03 ***
-  TSG vs Essential       | CBE_total_per_100cod    |   5.23 vs 3.84   |  +0.565 |  1.77e-03 |  7.95e-03 ***
-  Oncogene vs Essential  | CBE_total_per_100cod    |   4.84 vs 3.84   |  +0.500 |  7.11e-03 |  2.56e-02 *
-  Oncogene vs Essential  | APOBEC_stops_per_100cod |   1.66 vs 0.92   |  +0.390 |  3.60e-02 |  1.08e-01
+  TSG vs Essential       | APOBEC_stops_per_100cod |   2.90 vs 0.92   |  +0.735 |  7.38e-05 |  1.33e-03 ***
+  TSG vs Essential       | CBE_Q_per_100cod        |   4.56 vs 3.31   |  +0.685 |  2.22e-04 |  2.00e-03 ***
+  Oncogene vs Essential  | CBE_Q_per_100cod        |   4.38 vs 3.31   |  +0.600 |  1.23e-03 |  7.36e-03 ***
+  TSG vs Essential       | CBE_total_per_100cod    |   5.23 vs 3.94   |  +0.550 |  2.39e-03 |  1.08e-02 *
+  Oncogene vs Essential  | CBE_total_per_100cod    |   4.84 vs 3.94   |  +0.475 |  1.06e-02 |  3.81e-02 *
+  Oncogene vs Essential  | APOBEC_stops_per_100cod |   1.66 vs 0.92   |  +0.430 |  2.07e-02 |  6.21e-02
   TSG vs Oncogene        | APOBEC_stops_per_100cod |   2.90 vs 1.66   |  +0.365 |  4.91e-02 |  1.26e-01
   TSG vs Oncogene        | OE_CGA_given_GC3        |   0.98 vs 1.26   |  -0.316 |  9.48e-02 |  2.13e-01
-  TSG vs Essential       | OE_TQ_given_GC3         |   1.00 vs 0.80   |  +0.306 |  1.49e-01 |  2.97e-01
-  TSG vs Oncogene        | OE_TCA_given_GC3        |   1.08 vs 0.94   |  +0.219 |  2.55e-01 |  4.27e-01
-  Oncogene vs Essential  | OE_CGA_given_GC3        |   1.26 vs 1.10   |  +0.219 |  2.61e-01 |  4.27e-01
-  Oncogene vs Essential  | OE_TQ_given_GC3         |   0.89 vs 0.80   |  +0.173 |  4.12e-01 |  6.18e-01
+  TSG vs Essential       | OE_TQ_given_GC3         |   1.00 vs 0.83   |  +0.293 |  1.58e-01 |  3.16e-01
+  TSG vs Oncogene        | OE_TCA_given_GC3        |   1.08 vs 0.94   |  +0.219 |  2.55e-01 |  4.59e-01
+  Oncogene vs Essential  | OE_CGA_given_GC3        |   1.26 vs 1.11   |  +0.202 |  3.02e-01 |  4.93e-01
+  Oncogene vs Essential  | OE_TQ_given_GC3         |   0.89 vs 0.83   |  +0.158 |  4.45e-01 |  6.62e-01
 
 [TRACK O6] EXACT DEGREE-6 FINITE-DOSE MUTAGENESIS (20 ONCOGENES vs 20 ESSENTIALS vs 20 TSGs, mass_err=0.0):
   Oncogenes_20   (N=49,261) | CBE ||J_+-||2x1e4=5.110 | SBS2 ||J_--||2x1e4=0.1015 | PR2(0->10% CBE)=71.4%->72.0% | err=0.0e+00
-  Essentials_20  (N=26,506) | CBE ||J_+-||2x1e4=6.134 | SBS2 ||J_--||2x1e4=0.1541 | PR2(0->10% CBE)=64.0%->64.8% | err=0.0e+00
+  Essentials_20  (N=28,141) | CBE ||J_+-||2x1e4=6.010 | SBS2 ||J_--||2x1e4=0.1430 | PR2(0->10% CBE)=63.8%->64.4% | err=0.0e+00
   TSGs_20        (N=74,293) | CBE ||J_+-||2x1e4=3.697 | SBS2 ||J_--||2x1e4=0.1207 | PR2(0->10% CBE)=74.7%->76.0% | err=0.0e+00
 
 ============================================================================================================================
@@ -90,33 +91,33 @@ Human ACTB (Ess)              375 |   +22.32    +8.69   +13.63 |  +8.93 ( +8.93)
 Human POLR2A (Ess)           1970 |   +10.39    +1.71    +8.68 |  +2.33 ( +2.33) |  +2.51 ( +0.39)   |  +0.18/ +1.37
 Human TSG Pool (20g)        24811 |    +5.25    +3.34    +1.90 |  +4.28 ( +4.28) |  +8.04 ( +0.28)   |  +1.82/ +1.75
 Human Oncogene Pool (20g)   16467 |    +7.20    +3.23    +3.96 |  +3.59 ( +3.59) |  +8.46 ( +0.31)   |  +1.05/ +1.98
-Human Essential Pool (20g)   8882 |   +12.62    +5.24    +7.37 | +10.47 (+10.47) |  +6.97 ( +1.00)   |  -0.14/ +3.24
+Human Essential Pool (20g)   9427 |   +12.20    +5.19    +7.01 | +10.14 (+10.14) |  +6.54 ( +0.89)   |  +0.03/ +3.03
 
 ======================================================================================================================================
 [TRACK O2] 12 LIVE TCGA COHORTS (18,000 TARGET SNVs) — 6-OPERATOR ZERO-NMF GLOBAL NNLS ATTRIBUTION (p = 0)
 ======================================================================================================================================
 Cohort     Biology                       n  TCW% |  SBS2  SB13  SBS1  UV7a  Smk4  POLE | R2_NNLS Top Cosine / Top NNLS    
 --------------------------------------------------------------------------------------------------------------------------------------
-TCGA-BLCA  Bladder (APOBEC3 #1)       1500 41.8% | 33.2% 23.8% 14.0% 20.5%  2.9%  5.5% |   54.3% SBS2(+0.63) / SBS2(33%)
-TCGA-CESC  Cervical (HPV + APOBEC3)   1500 35.9% | 25.0% 18.4% 32.3% 11.6% 11.3%  1.4% |   53.9% SBS2(+0.49) / SBS1(32%)
-TCGA-BRCA  Breast (APOBEC3 + SBS1)    1500 25.3% | 21.3% 15.7% 22.9% 15.5% 18.1%  6.5% |   44.2% Smk4(+0.48) / SBS1(23%)
-TCGA-HNSC  Head/Neck (HPV+APOBEC+Smk) 1500 24.3% | 20.2% 15.1% 24.1% 17.9% 20.4%  2.3% |   38.5% Smk4(+0.47) / SBS1(24%)
-TCGA-LUSC  Lung Sq (Smoking + APOBEC) 1500 12.7% |  0.0% 13.2% 13.1% 32.4% 41.3%  0.0% |   33.6% Smk4(+0.53) / Smk4(41%)
-TCGA-LUAD  Lung Ad (Smoking SBS4)     1500  9.7% |  0.0%  9.3% 12.9% 28.7% 48.6%  0.5% |   37.0% Smk4(+0.57) / Smk4(49%)
-TCGA-UCEC  Endometrial (POLE + SBS1)  1500  3.4% |  0.0%  8.6% 39.2%  0.0% 22.6% 29.6% |   45.1% SBS1(+0.44) / SBS1(39%)
-TCGA-COAD  Colon (CpG SBS1 + POLE)    1500  4.0% |  0.0% 13.8% 51.6%  0.0% 23.6% 11.0% |   46.7% SBS1(+0.57) / SBS1(52%)
-TCGA-GBM   Glioblastoma (CpG SBS1)    1500  4.5% |  0.0% 10.6% 48.8%  0.0% 25.6% 15.0% |   54.8% SBS1(+0.59) / SBS1(49%)
-TCGA-PAAD  Pancreas (CpG SBS1)        1500  5.3% |  0.0%  6.8% 47.7%  0.0% 42.5%  2.9% |   42.4% SBS1(+0.49) / SBS1(48%)
-TCGA-LIHC  Liver (Oxidative + SBS1)   1500  5.3% |  0.0% 26.1%  6.9% 25.5% 41.5%  0.0% |   15.5% Smk4(+0.35) / Smk4(42%)
-TCGA-SKCM  Melanoma (UV SBS7a Ctrl)   1500 16.0% |  0.0%  0.0% 11.5% 78.0% 10.5%  0.0% |   45.9% UV7a(+0.67) / UV7a(78%)
+TCGA-BLCA  Bladder (APOBEC3 #1)       1500 41.8% | 33.3% 23.7% 14.1% 20.6%  2.8%  5.5% |   54.4% SBS2(+0.63) / SBS2(33%)
+TCGA-CESC  Cervical (HPV + APOBEC3)   1500 35.9% | 25.1% 18.4% 32.2% 11.6% 11.3%  1.4% |   54.0% SBS2(+0.49) / SBS1(32%)
+TCGA-BRCA  Breast (APOBEC3 + SBS1)    1500 25.3% | 21.5% 15.7% 22.8% 15.5% 18.0%  6.5% |   44.3% Smk4(+0.48) / SBS1(23%)
+TCGA-HNSC  Head/Neck (HPV+APOBEC+Smk) 1500 24.3% | 20.3% 15.0% 24.1% 17.9% 20.3%  2.3% |   38.6% Smk4(+0.47) / SBS1(24%)
+TCGA-LUSC  Lung Sq (Smoking + APOBEC) 1500 12.7% |  0.0% 13.2% 13.0% 32.5% 41.3%  0.0% |   33.7% Smk4(+0.53) / Smk4(41%)
+TCGA-LUAD  Lung Ad (Smoking SBS4)     1500  9.7% |  0.0%  9.4% 12.7% 28.8% 48.4%  0.6% |   37.2% Smk4(+0.57) / Smk4(48%)
+TCGA-UCEC  Endometrial (POLE + SBS1)  1500  3.4% |  0.0%  8.6% 39.2%  0.0% 22.6% 29.6% |   45.2% SBS1(+0.44) / SBS1(39%)
+TCGA-COAD  Colon (CpG SBS1 + POLE)    1500  4.0% |  0.0% 13.8% 51.6%  0.0% 23.6% 11.0% |   46.8% SBS1(+0.57) / SBS1(52%)
+TCGA-GBM   Glioblastoma (CpG SBS1)    1500  4.5% |  0.0% 10.5% 48.8%  0.0% 25.6% 15.0% |   54.9% SBS1(+0.60) / SBS1(49%)
+TCGA-PAAD  Pancreas (CpG SBS1)        1500  5.3% |  0.0%  6.8% 47.7%  0.0% 42.5%  3.0% |   42.7% SBS1(+0.50) / SBS1(48%)
+TCGA-LIHC  Liver (Oxidative + SBS1)   1500  5.3% |  0.0% 26.1%  6.9% 25.4% 41.7%  0.0% |   15.6% Smk4(+0.35) / Smk4(42%)
+TCGA-SKCM  Melanoma (UV SBS7a Ctrl)   1500 16.0% |  0.0%  0.0% 11.3% 78.2% 10.5%  0.0% |   46.0% UV7a(+0.67) / UV7a(78%)
 
 ================================================================================================================================
 [TRACK O5A] REAL TCGA CODING-STRAND ODD SPACE (W_+- + W_--): PAN-TCGA & APOBEC-COHORT (BLCA+CESC+BRCA+HNSC)
 ================================================================================================================================
-  TSG_20_PanTCGA   (n=500) | Stop=67 (13.4%) | C>T/G>A=122/108 | TCW/WGA=27/29 | OddE=49.2% | cos(Odd): CBE=+0.069 SBS1=+0.089 SBS2=+0.044 Smk=+0.078
-  Onco_20_PanTCGA  (n=500) | Stop=11 ( 2.2%) | C>T/G>A= 81/150 | TCW/WGA=17/34 | OddE=48.3% | cos(Odd): CBE=-0.049 SBS1=-0.067 SBS2=+0.013 Smk=+0.046
+  TSG_20_PanTCGA   (n=500) | Stop=67 (13.4%) | C>T/G>A=122/108 | TCW/WGA=27/29 | OddE=49.2% | cos(Odd): CBE=+0.069 SBS1=+0.090 SBS2=+0.044 Smk=+0.077
+  Onco_20_PanTCGA  (n=500) | Stop=11 ( 2.2%) | C>T/G>A= 81/150 | TCW/WGA=17/34 | OddE=48.3% | cos(Odd): CBE=-0.050 SBS1=-0.066 SBS2=+0.013 Smk=+0.046
   TSG_20_APOBEC4   (n=500) | Stop=86 (17.2%) | C>T/G>A=134/108 | TCW/WGA=82/70 | OddE=49.6% | cos(Odd): CBE=+0.037 SBS1=+0.117 SBS2=+0.105 Smk=+0.075
-  Onco_20_APOBEC4  (n=500) | Stop=12 ( 2.4%) | C>T/G>A= 70/196 | TCW/WGA=35/161 | OddE=48.8% | cos(Odd): CBE=+0.011 SBS1=+0.001 SBS2=-0.113 Smk=+0.016
+  Onco_20_APOBEC4  (n=500) | Stop=12 ( 2.4%) | C>T/G>A= 70/196 | TCW/WGA=35/161 | OddE=48.8% | cos(Odd): CBE=+0.011 SBS1=+0.001 SBS2=-0.115 Smk=+0.016
   [FISHER PanTCGA TSG vs ONCO] Stop p=1.14e-11 | Coding C>T vs G>A flip p=1.17e-04 | TCW vs WGA p=1.68e-01
   [FISHER APOBEC4 TSG vs ONCO] Stop p=6.74e-13 | Coding C>T vs G>A flip p=2.67e-11 | TCW vs WGA p=2.67e-12
 
@@ -125,18 +126,18 @@ TCGA-SKCM  Melanoma (UV SBS7a Ctrl)   1500 16.0% |  0.0%  0.0% 11.5% 78.0% 10.5%
 ================================================================================================================================
 Cohort     n_Ori |  G>T / C>A (Ratio)    p(G>T) |  C>T / G>A (Ratio)    p(C>T) |  OddE% | cosOdd Smk    UV7a    SBS2
 --------------------------------------------------------------------------------------------------------------------------------
-TCGA-BLCA   1489 | 108/69  (1.57x)     4.16e-03 | 329/413 (0.80x)     2.29e-03 |  25.2% |     +0.168  -0.048  -0.154
-TCGA-CESC   1484 |  82/66  (1.24x)     2.17e-01 | 417/478 (0.87x)     4.48e-02 |  27.7% |     +0.152  -0.091  -0.164
-TCGA-BRCA   1473 | 124/105 (1.18x)     2.34e-01 | 350/368 (0.95x)     5.26e-01 |  32.2% |     +0.102  +0.035  -0.020
-TCGA-HNSC   1486 | 145/96  (1.51x)     1.93e-03 | 373/346 (1.08x)     3.32e-01 |  35.3% |     +0.171  -0.004  -0.077
-TCGA-LUSC   1481 | 297/159 (1.87x)     1.02e-10 | 239/235 (1.02x)     8.90e-01 |  37.4% |     +0.206  +0.001  -0.051
-TCGA-LUAD   1483 | 405/250 (1.62x)     1.50e-09 | 158/174 (0.91x)     4.10e-01 |  38.4% |     +0.276  -0.040  -0.074
-TCGA-UCEC   1482 | 191/154 (1.24x)     5.24e-02 | 402/411 (0.98x)     7.79e-01 |  26.8% |     +0.143  +0.047  -0.042
+TCGA-BLCA   1489 | 108/69  (1.57x)     4.16e-03 | 329/413 (0.80x)     2.29e-03 |  25.2% |     +0.168  -0.049  -0.154
+TCGA-CESC   1484 |  82/66  (1.24x)     2.17e-01 | 417/478 (0.87x)     4.48e-02 |  27.7% |     +0.151  -0.090  -0.163
+TCGA-BRCA   1473 | 124/105 (1.18x)     2.34e-01 | 350/368 (0.95x)     5.26e-01 |  32.2% |     +0.102  +0.034  -0.019
+TCGA-HNSC   1486 | 145/96  (1.51x)     1.93e-03 | 373/346 (1.08x)     3.32e-01 |  35.3% |     +0.171  -0.003  -0.076
+TCGA-LUSC   1481 | 297/159 (1.87x)     1.02e-10 | 239/235 (1.02x)     8.90e-01 |  37.4% |     +0.207  +0.002  -0.051
+TCGA-LUAD   1483 | 405/250 (1.62x)     1.50e-09 | 158/174 (0.91x)     4.10e-01 |  38.4% |     +0.276  -0.039  -0.075
+TCGA-UCEC   1482 | 191/154 (1.24x)     5.24e-02 | 402/411 (0.98x)     7.79e-01 |  26.8% |     +0.142  +0.047  -0.042
 TCGA-COAD   1483 | 157/119 (1.32x)     2.58e-02 | 435/414 (1.05x)     4.92e-01 |  30.1% |     +0.071  -0.026  -0.051
-TCGA-GBM    1477 | 157/135 (1.16x)     2.19e-01 | 445/462 (0.96x)     5.95e-01 |  26.9% |     +0.086  +0.016  -0.033
-TCGA-PAAD   1485 | 180/130 (1.38x)     5.30e-03 | 446/414 (1.08x)     2.90e-01 |  31.4% |     +0.104  +0.031  -0.036
-TCGA-LIHC   1482 | 187/126 (1.48x)     6.71e-04 | 217/225 (0.96x)     7.39e-01 |  45.1% |     +0.130  +0.041  +0.035
-TCGA-SKCM   1485 |  18/16  (1.12x)     8.64e-01 | 733/576 (1.27x)     1.58e-05 |  19.9% |     +0.042  +0.149  +0.025
+TCGA-GBM    1477 | 157/135 (1.16x)     2.19e-01 | 445/462 (0.96x)     5.95e-01 |  26.9% |     +0.085  +0.016  -0.033
+TCGA-PAAD   1485 | 180/130 (1.38x)     5.30e-03 | 446/414 (1.08x)     2.90e-01 |  31.4% |     +0.105  +0.031  -0.037
+TCGA-LIHC   1482 | 187/126 (1.48x)     6.71e-04 | 217/225 (0.96x)     7.39e-01 |  45.1% |     +0.132  +0.041  +0.035
+TCGA-SKCM   1485 |  18/16  (1.12x)     8.64e-01 | 733/576 (1.27x)     1.58e-05 |  19.9% |     +0.040  +0.148  +0.025
 
 ============================================================================================================================
 [TRACK O5A-SENS] APOBEC4 GENE BREAKDOWN & STRICT ANTI-OVERCLAIM CHECK (EXCLUDING PIK3CA!)
@@ -184,18 +185,18 @@ Zebrafish     Fish      outgroup   11 |   44.3%    3.62   1.102   1.135 |   4.88
 ============================================================================================================================
 Cohort     |  R2(250)  R2(500)  R2(1000)  R2(1500) | Gain 500->Max | Asymp R2_inf LinFit R2
 ----------------------------------------------------------------------------------------------------------------------------
-TCGA-BLCA  |    26.2%    38.1%     47.5%     54.3% |        +16.1pp |        67.5%    0.9987
-TCGA-CESC  |    16.2%    29.6%     44.7%     53.9% |        +24.2pp |       100.0%    0.9975
-TCGA-BRCA  |    16.5%    26.1%     33.8%     44.2% |        +18.1pp |        59.6%    0.9929
-TCGA-HNSC  |     9.7%    19.4%     30.7%     38.5% |        +19.1pp |       100.0%    0.9951
-TCGA-LUSC  |    11.1%    15.4%     25.3%     33.6% |        +18.2pp |        45.3%    0.9645
-TCGA-LUAD  |     9.8%    17.0%     30.2%     37.0% |        +20.0pp |        85.6%    0.9987
-TCGA-UCEC  |    17.9%    25.9%     38.8%     45.1% |        +19.2pp |        61.7%    0.9912
-TCGA-COAD  |    19.2%    27.7%     39.1%     46.7% |        +19.0pp |        61.2%    0.9935
-TCGA-GBM   |    21.0%    28.7%     46.8%     54.8% |        +26.1pp |        73.7%    0.9679
-TCGA-PAAD  |    12.9%    22.4%     35.1%     42.4% |        +20.1pp |        80.0%    0.9999
-TCGA-LIHC  |     4.3%     7.6%     12.1%     15.5% |         +7.9pp |        32.1%    0.9999
-TCGA-SKCM  |    24.5%    30.2%     41.5%     45.9% |        +15.7pp |        52.6%    0.9584
+TCGA-BLCA  |    26.2%    38.3%     47.6%     54.4% |        +16.1pp |        67.8%    0.9986
+TCGA-CESC  |    16.2%    29.6%     44.8%     54.0% |        +24.3pp |       100.0%    0.9976
+TCGA-BRCA  |    16.5%    26.2%     33.9%     44.3% |        +18.2pp |        59.9%    0.9929
+TCGA-HNSC  |     9.8%    19.5%     30.8%     38.6% |        +19.2pp |       100.0%    0.9951
+TCGA-LUSC  |    11.1%    15.5%     25.4%     33.7% |        +18.3pp |        45.4%    0.9635
+TCGA-LUAD  |     9.8%    17.1%     30.3%     37.2% |        +20.2pp |        87.3%    0.9987
+TCGA-UCEC  |    18.0%    26.0%     39.0%     45.2% |        +19.2pp |        61.6%    0.9906
+TCGA-COAD  |    19.1%    27.7%     39.1%     46.8% |        +19.1pp |        61.4%    0.9936
+TCGA-GBM   |    21.0%    28.7%     46.9%     54.9% |        +26.2pp |        73.8%    0.9676
+TCGA-PAAD  |    13.0%    22.5%     35.3%     42.7% |        +20.2pp |        80.5%    0.9999
+TCGA-LIHC  |     4.3%     7.7%     12.2%     15.6% |         +8.0pp |        32.7%    0.9998
+TCGA-SKCM  |    24.5%    30.3%     41.4%     46.0% |        +15.7pp |        52.6%    0.9595
 
 ======================================================================================================================================
 [TRACK O9] 12-COHORT CLINICAL STOP-GAINED MECHANISTIC ATLAS & LIVE THEOREM O1 POLE ONE-STRAND VERIFICATION
@@ -223,38 +224,38 @@ TCGA-SKCM     39 |     3     5     0 |      0      0      8 |      2      7     
 [TRACK O10] THREE-LAYER CHIRAL DIODE DECOUPLER: SYNONYMOUS (PHYSICS) vs MISSENSE vs STOP-GAINED (18,000 LIVE TCGA SNVs)
 ======================================================================================================================================
   [EXACT 60-GENE HUMAN EXOME NEUTRAL BASELINE (50/50 Symmetric Mutagenesis — Anti-Overclaim Control)]:
-    Neutral C>A/G>T: Syn=1.60x | Mis=0.93x | Stop=0.79x
-    Neutral C>G/G>C: Syn=1.28x | Mis=0.92x | Stop=INF!
-    Neutral C>T/G>A: Syn=1.43x | Mis=0.82x | Stop=1.02x
-    Neutral T>A/A>T: Syn=0.88x | Mis=0.84x | Stop=0.67x
-    Neutral T>C/A>G: Syn=1.07x | Mis=0.72x | Stop=INF!
-    Neutral T>G/A>C: Syn=0.57x | Mis=0.87x | Stop=INF!
+    Neutral C>A/G>T: Syn=1.69x | Mis=0.92x | Stop=0.48x
+    Neutral C>G/G>C: Syn=1.33x | Mis=0.86x | Stop=INF!
+    Neutral C>T/G>A: Syn=1.34x | Mis=0.73x | Stop=2.74x
+    Neutral T>A/A>T: Syn=1.19x | Mis=0.77x | Stop=0.68x
+    Neutral T>C/A>G: Syn=1.35x | Mis=0.64x | Stop=0/0
+    Neutral T>G/A>C: Syn=0.86x | Mis=0.78x | Stop=INF!
 Class (Pyr / Pur) |    Synonymous Pyr/Pur (Ratio, p) |      Missense Pyr/Pur (Ratio, p) |     Stop-Gain Pyr/Pur (Ratio, p) | Syn->Stop p
 --------------------------------------------------------------------------------------------------------------------------------------
 C>A / G>T       |       220/150  (1.47x,  3.2e-04) |       702/939  (0.75x,  5.4e-09) |        57/206  (0.28x,  5.6e-21) |    1.93e-12
 C>G / G>C       |        99/68   (1.46x,  2.0e-02) |       404/594  (0.68x,  2.0e-09) |        50/0    ( INF!,  1.8e-15) |    3.77e-10
 C>T / G>A       |      1222/714  (1.71x,  4.6e-31) |      1478/2135 (0.69x,  7.1e-28) |       252/49   (5.14x,  4.5e-34) |    2.38e-12
 T>A / A>T       |        57/55   (1.04x,  9.2e-01) |       181/290  (0.62x,  5.8e-07) |        13/24   (0.54x,  9.9e-02) |    1.28e-01
-T>C / A>G       |       180/142  (1.27x,  3.9e-02) |       280/486  (0.58x,  9.2e-14) |         0/0    ( INF!,  1.0e+00) |    1.00e+00
+T>C / A>G       |       180/142  (1.27x,  3.9e-02) |       280/486  (0.58x,  9.2e-14) |         0/0    (  0/0,  1.0e+00) |    1.00e+00
 T>G / A>C       |        32/21   (1.52x,  1.7e-01) |       160/208  (0.77x,  1.4e-02) |         7/0    ( INF!,  1.6e-02) |    8.46e-02
 
 [COHORT-GROUP DECOUPLER — PURE PHYSICS (SYNONYMOUS) vs SPONTANEOUS CODE DIODE RECTIFICATION (STOP-GAINED)]:
   Cohort Group (Channel)            |       Syn Pyr/Pur (Ratio, p) |  Mis Pyr/Pur (Ratio) |      Stop Pyr/Pur (Ratio, p) |  Rectify p
   --------------------------------------------------------------------------------------------------------------------------------
-  CpG_Clock (COAD+GBM+PAAD) C>T     |  372/197  (1.89x,  1.9e-13) |  443/641  (0.69x) |   72/8    (9.00x,  5.4e-14) |   2.44e-06 | NeuCorr Syn=1.32x Amp=6.67x
-  Smoking   (LUAD+LUSC) C>A         |   71/75   (0.95x,  8.0e-01) |  218/325  (0.67x) |   21/52   (0.40x,  3.7e-04) |   5.77e-03 | NeuCorr Syn=0.59x Amp=0.86x
-  UV_Light  (SKCM) C>T              |  203/96   (2.11x,  5.8e-10) |  257/280  (0.92x) |   23/12   (1.92x,  9.0e-02) |   8.49e-01 | NeuCorr Syn=1.47x Amp=1.27x
-  APOBEC3   (BLCA+CESC) C>T         |  198/148  (1.34x,  8.3e-03) |  218/366  (0.60x) |   55/9    (6.11x,  3.5e-09) |   5.87e-06 | NeuCorr Syn=0.93x Amp=6.39x
-  POLE_Endo (UCEC) C>T              |   92/55   (1.67x,  2.9e-03) |  124/202  (0.61x) |   34/3    (11.33x,  1.2e-07) |   3.23e-04 | NeuCorr Syn=1.17x Amp=9.48x
+  CpG_Clock (COAD+GBM+PAAD) C>T     |  372/197  (1.89x,  1.9e-13) |  443/641  (0.69x) |   72/8    (9.00x,  5.4e-14) |   2.44e-06 | NeuCorr Syn=1.41x Amp=2.33x
+  Smoking   (LUAD+LUSC) C>A         |   71/75   (0.95x,  8.0e-01) |  218/325  (0.67x) |   21/52   (0.40x,  3.7e-04) |   5.77e-03 | NeuCorr Syn=0.56x Amp=1.50x
+  UV_Light  (SKCM) C>T              |  203/96   (2.11x,  5.8e-10) |  257/280  (0.92x) |   23/12   (1.92x,  9.0e-02) |   8.49e-01 | NeuCorr Syn=1.58x Amp=0.44x
+  APOBEC3   (BLCA+CESC) C>T         |  198/148  (1.34x,  8.3e-03) |  218/366  (0.60x) |   55/9    (6.11x,  3.5e-09) |   5.87e-06 | NeuCorr Syn=1.00x Amp=2.23x
+  POLE_Endo (UCEC) C>T              |   92/55   (1.67x,  2.9e-03) |  124/202  (0.61x) |   34/3    (11.33x,  1.2e-07) |   3.23e-04 | NeuCorr Syn=1.25x Amp=3.31x
 
 ======================================================================================================================================
 [TRACK O11A] ZERO-APOBEC MIRROR FLIP TEST: TSG_20 vs ONCO_20 IN PURE CpG-CLOCK TUMORS (COAD+GBM+PAAD, SBS2 = 0.0%)
 ======================================================================================================================================
   TSG_20_CpG3       (n=500) | Stop= 94 (18.8%) | C>T/G>A=178/122 | CpG NCG/CGN=128/72  | cosOdd(SBS1)=+0.128 CBE=+0.044 | mean dKD(all/CTGA)=+0.84/+1.72
-  Onco_20_CpG3      (n=500) | Stop=  9 ( 1.8%) | C>T/G>A= 80/196 | CpG NCG/CGN= 46/64  | cosOdd(SBS1)=-0.067 CBE=-0.053 | mean dKD(all/CTGA)=-0.41/-0.98
-  Onco_noKRAS       (n=357) | Stop=  9 ( 2.5%) | C>T/G>A= 79/119 | CpG NCG/CGN= 46/64  | cosOdd(SBS1)=-0.032 CBE=+0.005 | mean dKD(all/CTGA)=-0.34/+1.00
-  Onco_noKRAS_IDH1  (n=347) | Stop=  9 ( 2.6%) | C>T/G>A= 78/112 | CpG NCG/CGN= 45/57  | cosOdd(SBS1)=-0.026 CBE=+0.003 | mean dKD(all/CTGA)=-0.38/+0.97
-  TSG_noTP53        (n=342) | Stop= 76 (22.2%) | C>T/G>A=128/64  | CpG NCG/CGN= 92/32  | cosOdd(SBS1)=+0.193 CBE=+0.072 | mean dKD(all/CTGA)=+1.01/+1.97
+  Onco_20_CpG3      (n=500) | Stop=  9 ( 1.8%) | C>T/G>A= 80/196 | CpG NCG/CGN= 46/64  | cosOdd(SBS1)=-0.065 CBE=-0.053 | mean dKD(all/CTGA)=-0.41/-0.98
+  Onco_noKRAS       (n=357) | Stop=  9 ( 2.5%) | C>T/G>A= 79/119 | CpG NCG/CGN= 46/64  | cosOdd(SBS1)=-0.029 CBE=+0.005 | mean dKD(all/CTGA)=-0.34/+1.00
+  Onco_noKRAS_IDH1  (n=347) | Stop=  9 ( 2.6%) | C>T/G>A= 78/112 | CpG NCG/CGN= 45/57  | cosOdd(SBS1)=-0.022 CBE=+0.003 | mean dKD(all/CTGA)=-0.38/+0.97
+  TSG_noTP53        (n=342) | Stop= 76 (22.2%) | C>T/G>A=128/64  | CpG NCG/CGN= 92/32  | cosOdd(SBS1)=+0.191 CBE=+0.071 | mean dKD(all/CTGA)=+1.01/+1.97
   Top TSG_CpG3 genes    : TP53(158/18/50:58), APC(106/50/69:3), BRCA2(31/2/4:7), PTEN(29/9/7:7), FBXW7(24/2/9:7), NF1(23/2/5:6)
   Top Onco_CpG3 genes   : KRAS(143/0/1:77), PIK3CA(83/0/7:42), EGFR(48/0/18:8), BRAF(30/0/0:2), RET(25/0/8:9), ALK(24/2/12:4)
   Top Onco_CpG3 drivers : KRAS G12D(54), KRAS G12V(35), BRAF V157E(23), KRAS G13D(16), KRAS G12R(8), EGFR A289V(7)
@@ -274,58 +275,66 @@ T>G / A>C       |        32/21   (1.52x,  1.7e-01) |       160/208  (0.77x,  1.4
 ============================================================================================================================================
 Cohort     Tier           n Stop% | SBS1   A3  UV7  Smk POLE  AID  ROS |  R2_8 OddE% | G>T/C>A C>T/G>A |  Gran    dKD   Anc%
 --------------------------------------------------------------------------------------------------------------------------------------------
-TCGA-PCPG  Benign-like  600  1.8% |   22   20   25   24    0    5    5 |  6.7% 47.6% |   1.15x   1.44x |  79.0  +0.37  +1.6%
-TCGA-THYM  Benign-like  600  3.0% |   54    9    0   31    1    5    0 | 18.5% 42.6% |   1.00x   0.96x |  77.1  +0.71  +7.9%
+TCGA-PCPG  Benign-like  600  1.8% |   22   20   25   24    0    4    5 |  6.8% 47.6% |   1.15x   1.44x |  79.0  +0.37  +1.6%
+TCGA-THYM  Benign-like  600  3.0% |   54    9    0   31    1    5    0 | 18.6% 42.6% |   1.00x   0.96x |  77.1  +0.71  +7.9%
 TCGA-THCA  Indolent     600  2.5% |   28    0   33    0    0   20   19 |  4.5% 50.4% |   1.33x   1.05x |  85.1  -0.54  -9.4%
-TCGA-LGG   Indolent     600  5.0% |   53    0    0   28    9    9    0 | 22.5% 40.1% |   1.20x   0.99x |  79.2  +0.63  +2.1%
-TCGA-UVM   Eye-Ctrl     600  2.8% |   84    0    3    8    0    5    0 | 14.7% 42.3% |   1.05x   1.01x |  72.0  +0.88  +8.3%
-TCGA-OV    Aggressive   600  3.7% |   16   14   15   34    8   13    0 | 12.7% 46.0% |   1.23x   0.88x |  79.5  +0.37  +4.3%
-TCGA-STAD  Aggressive   600  1.5% |   60   21    0   11    0    8    0 | 18.9% 41.9% |   0.89x   0.88x |  76.6  +0.50  -1.5%
-TCGA-DLBC  Lymphoma     600  3.7% |   39    0   14   19    7   20    0 | 13.7% 42.9% |   1.56x   1.03x |  79.1  +0.98 +13.5%
-TCGA-BLCA  Aggressive  1500  4.9% |   14   57   21    3    6    0    0 | 54.3% 25.2% |   1.57x   0.80x |   n/a    n/a    n/a
-TCGA-CESC  Aggressive  1500  4.3% |   32   43   12   11    1    0    0 | 53.9% 27.7% |   1.24x   0.87x |   n/a    n/a    n/a
-TCGA-BRCA  Aggressive  1500  3.7% |   23   37   15   18    6    0    0 | 44.2% 32.2% |   1.18x   0.95x |   n/a    n/a    n/a
-TCGA-HNSC  Aggressive  1500  3.8% |   24   35   18   20    2    0    0 | 38.5% 35.3% |   1.51x   1.08x |   n/a    n/a    n/a
-TCGA-LUSC  Aggressive  1500  4.0% |   13   13   35   33    0    6    0 | 33.7% 37.4% |   1.87x   1.02x |   n/a    n/a    n/a
-TCGA-LUAD  Aggressive  1500  4.1% |   13    9   30   45    1    2    0 | 37.0% 38.4% |   1.62x   0.91x |   n/a    n/a    n/a
-TCGA-UCEC  Aggressive  1500  5.1% |   38    6    0   10   31   14    0 | 46.5% 26.8% |   1.24x   0.98x |   n/a    n/a    n/a
-TCGA-COAD  Aggressive  1500  3.2% |   50   12    0   14   14   11    0 | 47.4% 30.1% |   1.32x   1.05x |   n/a    n/a    n/a
-TCGA-GBM   Aggressive  1500  4.0% |   48   10    0   22   16    4    0 | 54.9% 26.9% |   1.16x   0.96x |   n/a    n/a    n/a
-TCGA-PAAD  Aggressive  1500  2.5% |   46    5    0   29    7   14    0 | 43.5% 31.4% |   1.38x   1.08x |   n/a    n/a    n/a
-TCGA-LIHC  Aggressive  1500  2.5% |    7   25   28   34    0    5    0 | 15.5% 45.1% |   1.48x   0.96x |   n/a    n/a    n/a
-TCGA-SKCM  Aggressive  1500  2.6% |   12    0   77    0    0   12    0 | 46.6% 19.9% |   1.12x   1.27x |   n/a    n/a    n/a
+TCGA-LGG   Indolent     600  5.0% |   53    0    0   29    9    9    0 | 22.6% 40.1% |   1.20x   0.99x |  79.2  +0.63  +2.1%
+TCGA-UVM   Eye-Ctrl     600  2.8% |   84    0    3    8    0    5    0 | 14.8% 42.3% |   1.05x   1.01x |  72.0  +0.88  +8.3%
+TCGA-OV    Aggressive   600  3.7% |   15   14   15   34    8   13    0 | 12.8% 46.0% |   1.23x   0.88x |  79.5  +0.37  +4.3%
+TCGA-STAD  Aggressive   600  1.5% |   60   20    0   11    0    8    0 | 19.0% 41.9% |   0.89x   0.88x |  76.6  +0.50  -1.5%
+TCGA-DLBC  Lymphoma     600  3.7% |   39    0   14   19    8   20    0 | 13.7% 42.9% |   1.56x   1.03x |  79.1  +0.98 +13.5%
+TCGA-BLCA  Aggressive  1500  4.9% |   14   57   21    3    6    0    0 | 54.4% 25.2% |   1.57x   0.80x |   n/a    n/a    n/a
+TCGA-CESC  Aggressive  1500  4.3% |   32   44   12   11    1    0    0 | 54.0% 27.7% |   1.24x   0.87x |   n/a    n/a    n/a
+TCGA-BRCA  Aggressive  1500  3.7% |   23   37   15   18    6    0    0 | 44.3% 32.2% |   1.18x   0.95x |   n/a    n/a    n/a
+TCGA-HNSC  Aggressive  1500  3.8% |   24   35   18   20    2    0    0 | 38.6% 35.3% |   1.51x   1.08x |   n/a    n/a    n/a
+TCGA-LUSC  Aggressive  1500  4.0% |   13   13   35   33    0    6    0 | 33.8% 37.4% |   1.87x   1.02x |   n/a    n/a    n/a
+TCGA-LUAD  Aggressive  1500  4.1% |   13    9   30   45    1    2    0 | 37.2% 38.4% |   1.62x   0.91x |   n/a    n/a    n/a
+TCGA-UCEC  Aggressive  1500  5.1% |   38    6    0   10   32   14    0 | 46.6% 26.8% |   1.24x   0.98x |   n/a    n/a    n/a
+TCGA-COAD  Aggressive  1500  3.2% |   50   12    0   14   14   11    0 | 47.5% 30.1% |   1.32x   1.05x |   n/a    n/a    n/a
+TCGA-GBM   Aggressive  1500  4.0% |   48   10    0   22   16    4    0 | 55.0% 26.9% |   1.16x   0.96x |   n/a    n/a    n/a
+TCGA-PAAD  Aggressive  1500  2.5% |   46    5    0   29    7   14    0 | 43.7% 31.4% |   1.38x   1.08x |   n/a    n/a    n/a
+TCGA-LIHC  Aggressive  1500  2.5% |    7   25   28   35    0    5    0 | 15.7% 45.1% |   1.48x   0.96x |   n/a    n/a    n/a
+TCGA-SKCM  Aggressive  1500  2.6% |   11    0   77    0    0   12    0 | 46.6% 19.9% |   1.12x   1.27x |   n/a    n/a    n/a
 
 [TRACK O12 BENIGN/INDOLENT (n=4) vs AGGRESSIVE (n=14) CONTRASTS]:
   Stop-Gained % (TSG/NMD Knockout): Agg med 3.77% vs Benign/Ind med 2.75% (r_rb=+0.250, p=4.896e-01)
-  8-Op Zero-NMF R^2 (Structured)  : Agg med 43.8% vs Benign/Ind med 12.6% (r_rb=+0.821, p=1.176e-02)
+  8-Op Zero-NMF R^2 (Structured)  : Agg med 44.0% vs Benign/Ind med 12.7% (r_rb=+0.821, p=1.176e-02)
   Odd Strand-Asymmetry Energy %   : Agg med 31.8% vs Benign/Ind med 45.1% (r_rb=-0.821, p=1.176e-02)
-  [BRAIN TWIN]   LGG (Indolent) Stop=5.0%, SBS1=53%, R2=22.5%  vs  GBM (Lethal) Stop=4.0%, SBS1=48%, R2=54.9%
-  [MELANOMA TWIN] UVM (Eye/Non-UV) UV7a=2.7%, C>T/G>A=1.01x  vs  SKCM (Skin/UV) UV7a=76.6%, C>T/G>A=1.27x
-  [IMMUNE ENZYME] DLBC (B-Cell Lymphoma) AID_SBS84=19.6%, Stop=3.7%, Grantham=79.1
+  [BRAIN TWIN]   LGG (Indolent) Stop=5.0%, SBS1=53%, R2=22.6%  vs  GBM (Lethal) Stop=4.0%, SBS1=48%, R2=55.0%
+  [MELANOMA TWIN] UVM (Eye/Non-UV) UV7a=2.9%, C>T/G>A=1.01x  vs  SKCM (Skin/UV) UV7a=76.8%, C>T/G>A=1.27x
+  [IMMUNE ENZYME] DLBC (B-Cell Lymphoma) AID_SBS84=19.7%, Stop=3.7%, Grantham=79.1
 
 [TRACK O12-EQ600] EQUAL-SAMPLE CONTROL (EXACT DETERMINISTIC n = 600 PREFIX FOR ALL 20 COHORTS — ZERO SAMPLE-SIZE BIAS!):
-  Matched n=600 R^2_8: PCPG=6.7%, THYM=18.5%, THCA=4.5%, LGG=22.5%, UVM=14.7%, OV=12.7%, STAD=18.9%, DLBC=13.7%, BLCA=43.3%, CESC=33.2%, BRCA=28.6%, HNSC=21.7%, LUSC=17.8%, LUAD=21.6%, UCEC=29.2%, COAD=29.7%, GBM=33.5%, PAAD=27.3%, LIHC=8.8%, SKCM=33.4%
+  Matched n=600 R^2_8: PCPG=6.8%, THYM=18.6%, THCA=4.5%, LGG=22.6%, UVM=14.8%, OV=12.8%, STAD=19.0%, DLBC=13.7%, BLCA=43.4%, CESC=33.2%, BRCA=28.7%, HNSC=21.8%, LUSC=17.9%, LUAD=21.7%, UCEC=29.3%, COAD=29.6%, GBM=33.5%, PAAD=27.4%, LIHC=8.9%, SKCM=33.4%
   [EQUAL-n=600 CONTRAST Agg(14) vs Benign/Ind(4)]:
-    Matched R^2_8(600) : Agg med 27.9% vs Benign/Ind med 12.6% (r_rb=+0.679, p=4.641e-02)
+    Matched R^2_8(600) : Agg med 28.1% vs Benign/Ind med 12.7% (r_rb=+0.679, p=4.641e-02)
     Matched OddE%(600) : Agg med 39.5% vs Benign/Ind med 45.1% (r_rb=-0.643, p=6.144e-02)
     Matched Stop%(600) : Agg med 3.50% vs Benign/Ind med 2.75% (r_rb=+0.286, p=4.248e-01)
 
 ========================================================================================================================================
 [TRACK O13A] THE GUARDIAN TRAP & IMMUNE-BLINDNESS GENE ATLAS (15 DNA_Repair + 15 Immune_Vis vs 60 Core Genes = 90 RefSeq Genes)
 ========================================================================================================================================
-Gene Class     n |  MedGC3  MedCpG | Med Q/100 Med CBE*/100 Med A3*/100 | TCA O/E CGA O/E
-------------------------------------------------------------------------------------------------------
-TSG_20        20 |   36.9%   0.324 |      4.56         5.23        2.90 |   1.086   1.059
-DNA_Repair_15 15 |   54.7%   0.408 |      4.46         5.30        2.09 |   1.109   1.052
-Immune_Vis_15 15 |   65.5%   0.443 |      5.52         6.08        1.79 |   1.166   1.064
-Oncogene_20   20 |   47.0%   0.447 |      4.38         4.84        1.66 |   1.012   1.292
-Essential_20  20 |   53.9%   0.414 |      3.15         3.84        0.92 |   1.133   1.148
-  [MW DNA_Repair vs Essential] CBE_Q_per_100cod       : 4.46 vs 3.15 (r_rb=+0.640, p=9.44e-04)
-  [MW DNA_Repair vs Essential] CBE_total_per_100cod   : 5.30 vs 3.84 (r_rb=+0.627, p=1.24e-03)
-  [MW DNA_Repair vs Essential] APOBEC_stops_per_100cod: 2.09 vs 0.92 (r_rb=+0.600, p=2.84e-03)
-  [MW Immune_Vis vs Essential] CBE_Q_per_100cod       : 5.52 vs 3.15 (r_rb=+0.657, p=1.09e-03)
-  [MW Immune_Vis vs Essential] CBE_total_per_100cod   : 6.08 vs 3.84 (r_rb=+0.537, p=7.66e-03)
-  [MW Immune_Vis vs Essential] APOBEC_stops_per_100cod: 1.79 vs 0.92 (r_rb=+0.490, p=1.49e-02)
+Gene Class     n |  MedGC3  MedCpG | Med Q/100 Med CBE*/100 Med W/100 Q+CGA+W Med A3*/100 | TCA O/E CGA O/E
+------------------------------------------------------------------------------------------------------------------------
+TSG_20        20 |   36.9%   0.324 |      4.56         5.23      0.80    6.07        2.90 |   1.086   1.059
+DNA_Repair_15 15 |   57.4%   0.408 |      4.47         5.24      1.18    6.51        1.90 |   1.134   1.006
+Immune_Vis_15 15 |   65.5%   0.443 |      5.52         6.08      2.14    7.37        1.79 |   1.166   1.064
+Oncogene_20   20 |   47.0%   0.447 |      4.38         4.84      1.11    6.22        1.66 |   1.012   1.292
+Essential_20  20 |   58.5%   0.414 |      3.31         3.94      0.89    4.62        0.92 |   1.119   1.152
+  [MW DNA_Repair vs Essential] CBE_Q_per_100cod       : 4.47 vs 3.31 (r_rb=+0.620, p=2.05e-03)
+  [MW DNA_Repair vs Essential] CBE_total_per_100cod   : 5.24 vs 3.94 (r_rb=+0.580, p=3.04e-03)
+  [MW DNA_Repair vs Essential] APOBEC_stops_per_100cod: 1.90 vs 0.92 (r_rb=+0.633, p=1.63e-03)
+  [MW Immune_Vis vs Essential] CBE_Q_per_100cod       : 5.52 vs 3.31 (r_rb=+0.633, p=1.63e-03)
+  [MW Immune_Vis vs Essential] CBE_total_per_100cod   : 6.08 vs 3.94 (r_rb=+0.513, p=9.46e-03)
+  [MW Immune_Vis vs Essential] APOBEC_stops_per_100cod: 1.79 vs 0.92 (r_rb=+0.540, p=7.27e-03)
+  [STATIC TGG DOUBLE STOP-VISE (Immune_Vis_15, 1-codon Trp G>A->TGA/TAG)]:
+    Immune_vs_TSG                          : 2.14 vs 0.80 (n=15/20, r_rb=+0.760, p=5.28e-05)
+    Immune_vs_Essential                    : 2.14 vs 0.89 (n=15/20, r_rb=+0.747, p=2.01e-04)
+    Immune_vs_Oncogene                     : 2.14 vs 1.11 (n=15/20, r_rb=+0.633, p=1.63e-03)
+    Immune_vs_DNA_Repair                   : 2.14 vs 1.18 (n=15/15, r_rb=+0.449, p=3.67e-02)
+    GC3ge50_Immune_vs_Essential            : 2.46 vs 0.90 (n=11/13, r_rb=+0.832, p=2.17e-04)
+    GC3ge50_Immune_vs_AllNonImmune         : 2.46 vs 1.01 (n=11/39, r_rb=+0.716, p=1.37e-04)
+    TransStops_Q_CGA_W_Immune_vs_Essential : 7.37 vs 4.62 (n=15/20, r_rb=+0.660, p=6.16e-04)
   [MHC-I ARMOR CHECK] HLA-A/B/C (n=3): med GC3=75.5%, A3*/100=1.10, Q/100=6.03  vs  B2M/JAK1/CASP8/NLRC5/IFNGR (n=12): med GC3=59.5%, A3*/100=1.96, Q/100=4.73
 
 ========================================================================================================================================
@@ -335,11 +344,11 @@ Pan-TCGA Panel     n |  Stop% |   C>T/G>A  CpG N/C  TCW/WGA | cosOdd S1      S2 
 ----------------------------------------------------------------------------------------------------------------------------
 Immune_Vis_15    500 |   3.8% |  124/129   45/62    29/30   |    +0.002  +0.000 |     77.6  +0.76  +7.6%
     Top genes: NLRC5(99/2/33:27), JAK1(56/4/11:16), STAT1(49/1/16:9), CASP8(43/3/13:10), ERAP1(35/1/7:4), TAP2(30/0/5:14)
-DNA_Repair_15    500 |   3.4% |  134/122   61/52    25/26   |    +0.034  +0.034 |     78.6  +0.34  +4.1%
+DNA_Repair_15    500 |   3.4% |  134/122   61/52    25/26   |    +0.032  +0.035 |     78.6  +0.34  +4.1%
     Top genes: ATR(95/1/17:23), POLE(94/0/34:14), POLD1(50/1/18:13), LIG4(46/6/12:8), MSH6(40/6/7:7), PMS2(35/0/5:14)
-TSG_20_Pan       500 |  13.4% |  122/108   66/42    27/29   |    +0.089  +0.044 |     87.8  +0.77  +7.6%
+TSG_20_Pan       500 |  13.4% |  122/108   66/42    27/29   |    +0.090  +0.044 |     87.8  +0.77  +7.6%
     Top genes: TP53(162/17/32:44), NF1(46/3/13:6), PTEN(37/4/1:8), APC(34/11/16:6), ARID1A(33/11/15:5), RB1(23/5/7:3)
-Onco_20_Pan      500 |   2.2% |   81/150   35/39    17/34   |    -0.067  +0.013 |     96.1  -0.30  +3.2%
+Onco_20_Pan      500 |   2.2% |   81/150   35/39    17/34   |    -0.066  +0.013 |     96.1  -0.30  +3.2%
     Top genes: KRAS(85/0/4:31), PIK3CA(58/0/3:26), BRAF(45/0/2:3), EGFR(35/1/9:9), NRAS(28/1/0:8), CTNNB1(26/0/5:7)
   [IMMUNE-BLINDNESS CHECK] Immune_Vis vs Onco: Stop p=1.94e-01 | C>T/G>A flip p=2.35e-03 | Grantham p=2.60e-06
   [COPYING-FAILURE CHECK]  DNA_Repair vs Onco: Stop p=3.38e-01 | C>T/G>A flip p=1.73e-04
@@ -373,6 +382,9 @@ TCGA-SKCM  Aggressive  1485 |      -0.8478  1343/84     1.3e-292 |       +0.0027
 --------------------------------------------------------------------------------------------------------------
   [UNIVERSAL MIDDLE-ZIPPER MELTING LAW]: 20/20 cancer/tumor cohorts melt H-bonds (dSW < 0; sign-test p = 1.91e-06)
   [BENIGN/INDOLENT vs AGGRESSIVE dSW]  : Agg med -0.546 vs Benign/Ind med -0.453 (r_rb=-0.321, p=3.817e-01)
+  [BENIGN/INDOLENT vs AGGRESSIVE dRY]  : Agg(14) med -0.0505 vs Benign/Ind(4) med +0.0287 (r_rb=-0.964, AUC=0.982, p=1.307e-03)
+    dRY controls (n_ben=4 caveat; TC-NER G>T / R->Y): noTHCA(3) r_rb=-0.952 (p=5.882e-03) | AllNonBen(16) vs Ben(4) r_rb=-0.969 (p=8.256e-04)
+    dRY by layer: Syn +0.0550 vs +0.0620 (p=4.418e-01) | Mis -0.0814 vs +0.0147 (r_rb=-0.714, p=3.464e-02)
 
 [TRACK O14B] 1-BIT PROTON ORDER PARAMETER (dKM = +1 on C>T, -1 on G>A) & MIDDLE-ZIPPER MELTING (dSW) ACROSS 8 FUNCTIONAL GENE PANELS:
   Panel               n | dSW (H-Bond)   p(Melt) | dRY (Steric) | dKM (Proton!)   KM + / -    p(dKM)
@@ -391,10 +403,11 @@ TCGA-SKCM  Aggressive  1485 |      -0.8478  1343/84     1.3e-292 |       +0.0027
   [1-BIT dKM FLIP Pan_Immune_vs_Onco  ] +0.0000 vs -0.1760 | Fisher(+/-) p=1.77e-03 | MW p=1.41e-03
   [1-BIT dKM FLIP Pan_Repair_vs_Onco  ] +0.0580 vs -0.1760 | Fisher(+/-) p=2.68e-05 | MW p=2.37e-05
 
-[TRACK O14C] THREE-LAYER MIDDLE-STRAND INTERFACE ACROSS 18,000 TCGA SNVs (Synonymous -> Missense -> Stop-Gained):
-  syn   (n= 2960): mean dSW = -0.6524 | mean dRY = +0.0385 | mean dKM = +0.1686
-  mis   (n= 7857): mean dSW = -0.5244 | mean dRY = -0.0743 | mean dKM = -0.0677
-  stop  (n=  658): mean dSW = -0.8465 | mean dRY = -0.1565 | mean dKM = +0.4012
+[TRACK O14C] THREE-LAYER MIDDLE-STRAND INTERFACE (18k TCGA SNVs vs SPECTRUM-MATCHED 50/50 NEUTRAL 60-GENE EXOME):
+  syn   (n= 2960): Obs dSW = -0.6524 | dRY = +0.0385 | dKM = +0.1686  ||  Neu(50/50): dSW=-0.6360, dRY=+0.0414, dKM=+0.0828
+  mis   (n= 7857): Obs dSW = -0.5244 | dRY = -0.0743 | dKM = -0.0677  ||  Neu(50/50): dSW=-0.5310, dRY=-0.0322, dKM=-0.0524
+  stop  (n=  658): Obs dSW = -0.8465 | dRY = -0.1565 | dKM = +0.4012  ||  Neu(50/50): dSW=-0.8438, dRY=-0.0870, dKM=+0.2926
+  [20-COHORT LAYER HIERARCHY (Code Geometry + Somatic Amplification)]: dSW(Stop<Syn<Mis<0) = 20/20 | dKM V-dipole(Syn>Mis<Stop) = 20/20 (Stop>0: 20/20, Syn>=0: 20/20, Mis<0: 18/20)
 
 ========================================================================================================================================
 [TRACK O15A] ZERO-PARAMETER (p = 0) PER-GENE 1-BIT CLASSIFIER (20 TSG vs 20 ONCOGENE, STRICTLY DISJOINT APOBEC4 + CpG3)
@@ -447,7 +460,7 @@ TCGA-SKCM  Aggressive  1485 |      -0.8478  1343/84     1.3e-292 |       +0.0027
     1-Bit dKM (All, p=0, NO codons!) : AUC = 0.677 (p=7.13e-02) | Natural dKM>0 Acc = 61.1%
     1-Bit dKM (Missense-ONLY, 0 stop): AUC = 0.474 (p=8.14e-01, n=16+17)
     Classic Stop-Gained % (Baseline) : AUC = 0.787 (p=2.98e-03)
-  [ROC-AUC INDEPENDENT Pan-TCGA (n>=5)   | TSG=19, Onco=20]:
+  [ROC-AUC EXPANDED Pan-TCGA (n>=5)      | TSG=19, Onco=20]:
     1-Bit dKM (All, p=0, NO codons!) : AUC = 0.682 (p=5.38e-02) | Natural dKM>0 Acc = 64.1%
     1-Bit dKM (Missense-ONLY, 0 stop): AUC = 0.515 (p=8.99e-01, n=16+17)
     Classic Stop-Gained % (Baseline) : AUC = 0.807 (p=5.99e-04)
@@ -468,11 +481,11 @@ TCGA-SKCM  Aggressive  1485 |      -0.8478  1343/84     1.3e-292 |       +0.0027
   By cohort (ABE% of Stops): BLCA=40%, CESC=57%, BRCA=43%, HNSC=44%, LUSC=28%, LUAD=11%, UCEC=49%, COAD=44%, GBM=57%, PAAD=68%, LIHC=38%, SKCM=90%
 
 ============================================================================================================================
-[ALL DONE in 107.2 s] Onco-Torus Package v1.2.2 Sealed!
+[ALL DONE in 76.9 s] Onco-Torus Package v1.2.4 Sealed!
   Full Run Log  : /Volumes/Мои документы/onko/results_onco/ONCO_TORUS_FULL_RUN_LOG.txt
-  JSON Results  : /Volumes/Мои документы/onko/results_onco/onco_torus_probe_v12_1_results.json
+  JSON Results  : /Volumes/Мои документы/onko/results_onco/onco_torus_probe_v12_4_results.json
   Master Report : /Volumes/Мои документы/onko/results_onco/ONCO_TORUS_MASTER_REPORT.md
-  SHA-256 Proof : /Volumes/Мои документы/onko/results_onco/onco_verification_receipt.json (script=2a620d88036fe078)
+  SHA-256 Proof : /Volumes/Мои документы/onko/results_onco/onco_verification_receipt.json (script=c3cc9268f8f5b5e1)
   Figure (300d) : /Volumes/Мои документы/onko/results_onco/figures/fig_O1_tcga_zero_nmf_and_chiral.png
   Figure (300d) : /Volumes/Мои документы/onko/results_onco/figures/fig_O2_60genes_and_d12_control.png
   Figure (300d) : /Volumes/Мои документы/onko/results_onco/figures/fig_O3_comparative_animals_peto.png

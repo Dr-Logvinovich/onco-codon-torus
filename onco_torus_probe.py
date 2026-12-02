@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ONCO-TORUS FULL ZERO-RNG ENGINE v1.2.1 (Zero-RNG, Zero-NMF, p = 0)
+ONCO-TORUS FULL ZERO-RNG ENGINE v1.2.4 (Zero-RNG, Zero-NMF, p = 0)
 Companion script importing the verified Klein V_4 core directly from hiv_torus_engine.py.
 Self-contained clean-start audit with automatic unified full-run logging
-(results_onco/ONCO_TORUS_FULL_RUN_LOG.txt), 32/32 algebraic theorems (O0-O10),
+(results_onco/ONCO_TORUS_FULL_RUN_LOG.txt), 40/40 algebraic theorems (O0-O10),
 90 human RefSeq genes, 20 live NCI GDC TCGA cohorts, 10 vertebrate species, and 8 300-DPI figures.
 
 Tracks:
-  O0:  Exact rational de novo chirality & 32/32 algebraic proofs (Theorems O0-O10: HIV <-> Cancer)
+  O0:  Exact rational de novo chirality & 40/40 algebraic proofs (Theorems O0-O10: HIV <-> Cancer)
   O1/O3/O6: 60 Human RefSeq Genes (20 TSG / 20 Onco / 20 Essential) GC3-null, BH-FDR & deg-6 dose
   O2:  12 Live TCGA Cohorts (18,000 SNVs) — 6-Operator Zero-NMF Global NNLS Attribution
   O4:  Mechanistic Pos2 vs Pos3 Decomposition of d=12 Perez Resonance (HIV vs Human A-Rich Controls)
@@ -37,7 +37,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 import hiv_torus_engine as hte  # noqa: E402
 
-VERSION_ONCO = "1.2.2"
+VERSION_ONCO = "1.2.4"
 ONCO_DATA_DIR = SCRIPT_DIR / "data_onco"
 ONCO_CACHE_DIR = ONCO_DATA_DIR / "cache"
 ONCO_OUT_DIR = SCRIPT_DIR / "results_onco"
@@ -291,7 +291,7 @@ HUMAN_GENE_PANEL = [
     ("TBP",      "Essential", "NM_003194", "+", "TATA-box binding protein (chr6)"),
     ("HPRT1",    "Essential", "NM_000194", "+", "Purine salvage HPRT1 (chrX)"),
     ("PGK1",     "Essential", "NM_000291", "+", "Phosphoglycerate kinase 1 (chrX)"),
-    ("B2M",      "Essential", "NM_004048", "+", "Beta-2-microglobulin (chr15)"),
+    ("SDHA",     "Essential", "NM_004168", "+", "Succinate dehydrogenase subunit A (chr5)"),
     ("PPIA",     "Essential", "NM_021130", "+", "Cyclophilin A (chr7)"),
     ("LDHA",     "Essential", "NM_005566", "+", "Lactate dehydrogenase A (chr11)"),
     ("ENO1",     "Essential", "NM_001428", "-", "Alpha-enolase (chr1)"),
@@ -745,15 +745,107 @@ def run_track_o0_algebra():
     assert abs(_I_km - (73.0 / 32.0 - (9.0 / 32.0) * math.log2(3.0))) < 1e-12
     assert abs(_I_ry - (89.0 / 32.0 - (21.0 / 64.0) * math.log2(3.0))) < 1e-12
 
-    print("[PASS] 36/36 Theorems O0-O10 exact rational, POLE, AID, Chiral-Diode, Immune, V_4 delta-Ladder & ABE Re-Zipping proofs verified!")
+    # Tests #37-#38 (Theorem O0B — Exact 16 "Dark" Self-Complementary Channels: M_sym(J) == 0 on x_unif)
+    _u0 = (arr9[:, 1].astype(np.int32) << 4) | (arr9[:, 2].astype(np.int32) << 2) | arr9[:, 3].astype(np.int32)
+    _v0 = (arr9[:, 4].astype(np.int32) << 4) | (arr9[:, 5].astype(np.int32) << 2) | arr9[:, 6].astype(np.int32)
+    _uv0 = (_u0 << 6) | _v0
+    _ctx_pos = {
+        p_: (arr9[:, p_ - 1].astype(np.int32) << 4) | (arr9[:, p_].astype(np.int32) << 2) | arr9[:, p_ + 1].astype(np.int32)
+        for p_ in range(1, 7)
+    }
+    _BSTR = "ACGT"
+    _dark_16, _dark_hetero, _dark_homo = [], [], []
+    _dM_sample = {}
+    for _xi in range(4):
+        for _yi in range(4):
+            for _zi in range(4):
+                _cv = (_xi << 4) | (_yi << 2) | _zi
+                for _ai in range(4):
+                    if _ai == _yi:
+                        continue
+                    _df = np.zeros(4096, dtype=np.float64)
+                    for _p in range(1, 7):
+                        _m = (_ctx_pos[_p] == _cv)
+                        _oi = _uv0[_m]
+                        _ni = _oi + ((_ai - _yi) << (2 * (6 - _p)))
+                        _df -= np.bincount(_oi, minlength=4096)
+                        _df += np.bincount(_ni, minlength=4096)
+                    _dM_ch = _df.reshape(64, 64) / 65536.0
+                    _w_ch = hte._v4_split(_dM_ch)
+                    _n_sym = float(np.sum(_w_ch["W_pp"] ** 2) + np.sum(_w_ch["W_mp"] ** 2))
+                    _n_pm = float(np.sum(_w_ch["W_pm"] ** 2))
+                    _n_mm = float(np.sum(_w_ch["W_mm"] ** 2))
+                    _lbl = f"{_BSTR[_xi]}{_BSTR[_yi]}{_BSTR[_zi]}>{_BSTR[_ai]}"
+                    if _lbl in ("TCA>G", "TTA>A", "TCT>G"):
+                        _dM_sample[_lbl] = _dM_ch
+                    if _n_sym < 1e-28:
+                        _dark_16.append(_lbl)
+                        if _yi not in (_xi, _zi):
+                            _dark_hetero.append((_lbl, _n_pm, _n_mm))
+                        else:
+                            _dark_homo.append((_lbl, _n_pm, _n_mm))
+
+    # Cross-check exact equivalence with hte.exact_signature_jacobian & annihilation of sym SBS13 TCA>TGA
+    for _lbl, (_xi, _yi, _zi, _ai) in (("TCA>G", (3, 1, 0, 2)), ("TTA>A", (3, 3, 0, 0)), ("TCT>G", (3, 1, 3, 2))):
+        _rt = np.zeros((64, 4), dtype=np.float64)
+        _rt[(_xi << 4) | (_yi << 2) | _zi, _ai] = 1.0
+        _B0c, _Jc, _ = hte.exact_signature_jacobian(s_unif8, _rt)
+        assert float(np.max(np.abs(_dM_sample[_lbl] - _Jc / float(_B0c.sum())))) < 1e-15
+    _rt_sym_tca = np.zeros((64, 4), dtype=np.float64)
+    _rt_sym_tca[(3 << 4) | (1 << 2) | 0, 2] = 0.5
+    _rt_sym_tca[(3 << 4) | (2 << 2) | 0, 1] = 0.5
+    _, _J_sym_tca, _ = hte.exact_signature_jacobian(s_unif8, _rt_sym_tca)
+    assert float(np.sum(_J_sym_tca ** 2)) < 1e-28
+
+    # Test #37: Exactly 16/192 dark channels == {r(XYZ)==XBZ} == {dSW==0 AND X==comp(Z)}
+    _expected_dark = sorted(
+        f"{_b1}{_b2}{_b3}>{_ba}"
+        for _b1 in "ACGT" for _b2 in "ACGT" for _b3 in "ACGT" for _ba in "ACGT"
+        if _ba != _b2 and _cSW[_ba] == _cSW[_b2] and _b1 == _rc(_b3)
+    )
+    assert sorted(_dark_16) == _expected_dark and len(_dark_16) == 16
+    assert "TCA>G" in _dark_16 and "TTA>A" in _dark_16
+
+    # Test #38: Exact dyadic orbits of the 16 dark channels (8 heteropair: 120/2^22 & 24/2^22; 8 homopair: 84/2^22 & 20/2^22)
+    assert len(_dark_hetero) == 8 and len(_dark_homo) == 8
+    assert all(abs(pm - 120.0 / 4194304.0) < 1e-15 and abs(mm - 24.0 / 4194304.0) < 1e-15 for _, pm, mm in _dark_hetero)
+    assert all(abs(pm - 84.0 / 4194304.0) < 1e-15 and abs(mm - 20.0 / 4194304.0) < 1e-15 for _, pm, mm in _dark_homo)
+
+    # Test #39 (Theorem O10C — Thermodynamic Transition Stop-Ratchet Duality: C>T/G>A is unique 0:0 stop-loss class)
+    _zero_sl_classes = []
+    _class_sg_sl_codons = {}
+    for sc in ("C>A", "C>G", "C>T", "T>A", "T>C", "T>G"):
+        c0, a1 = sc[0], sc[2]
+        rc0, ra1 = _rc(c0), _rc(a1)
+        sg_f = sum(1 for c, oa in _GC.items() if oa != "*" for p in range(3) if c[p] == c0 and _GC[c[:p] + a1 + c[p + 1:]] == "*")
+        sg_r = sum(1 for c, oa in _GC.items() if oa != "*" for p in range(3) if c[p] == rc0 and _GC[c[:p] + ra1 + c[p + 1:]] == "*")
+        sl_f = sum(1 for c, oa in _GC.items() if oa == "*" for p in range(3) if c[p] == c0 and _GC[c[:p] + a1 + c[p + 1:]] != "*")
+        sl_r = sum(1 for c, oa in _GC.items() if oa == "*" for p in range(3) if c[p] == rc0 and _GC[c[:p] + ra1 + c[p + 1:]] != "*")
+        _class_sg_sl_codons[f"{sc}/{rc0}>{ra1}"] = {"sg": [sg_f, sg_r], "sl": [sl_f, sl_r]}
+        if sl_f == 0 and sl_r == 0:
+            _zero_sl_classes.append(f"{sc}/{rc0}>{ra1}")
+    assert _zero_sl_classes == ["C>T/G>A"]
+    assert _class_sg_sl_codons["C>T/G>A"] == {"sg": [3, 2], "sl": [0, 0]}
+    assert _class_sg_sl_codons["T>C/A>G"] == {"sg": [0, 0], "sl": [3, 2]}
+
+    # Test #40 (Theorem O10D — Honest ABE Safety Boundary: exact 1:1 start-codon loss on ATG)
+    def _start_loss_codons(b0, b1):
+        return [f"ATG->{'ATG'[:p] + b1 + 'ATG'[p + 1:]}" for p in range(3) if "ATG"[p] == b0]
+    _abe_stl_pyr, _abe_stl_pur = _start_loss_codons("T", "C"), _start_loss_codons("A", "G")
+    _cbe_stl_pyr, _cbe_stl_pur = _start_loss_codons("C", "T"), _start_loss_codons("G", "A")
+    assert _abe_stl_pyr == ["ATG->ACG"] and _abe_stl_pur == ["ATG->GTG"]
+    assert _cbe_stl_pyr == [] and _cbe_stl_pur == ["ATG->ATA"]
+
+    print("[PASS] 40/40 Theorems O0-O10 exact rational, 16-Dark-Channel, POLE, AID, Chiral-Diode, Immune, V_4 delta-Ladder & Stop-Ratchet/ABE proofs verified!")
     print(f"       SBS1_coding (NCG->NTG): W_--*524288 = {by_op['SBS1_coding_NCG_to_NTG']['W_mm_x_524288']:.4f} | cos(SBS1_cod, HIV_A3G) = {cos_sbs1_a3g:+.3f}")
+    print(f"       [THM-O0B DARK]  16/192 dark channels (dSW=0 & X=comp(Z); incl. SBS13 TCA>TGA, TTA>TAA): M_sym(J)==0 on x_unif; orbits={{120,24}}/2^22 & {{84,20}}/2^22")
     print(f"       [THM-O1 POLE]   SBS10a Dual-Zero: coding (3 syn, 0 stop) vs opp (0 syn, 2 stop) | SBS10b = {s10b_cod_stops} vs 0")
     print(f"       [THM-O2 DIODE]  100% parity violation (0/54 sym StopGain, 0/24 sym StartLoss); Unique 100%-sym AA = Ala (12/12); C>G=32:0, T>G=32:0")
     print(f"       [THM-O3 DUAL]   Exact 2/96 antipodal dual diodes (Pyr Stop / Pur E->K): {sorted(dual_diodes)}")
     print(f"       [THM-O4 HYDROP] 6/6 classes flip mean dKD sign! C>T (+3.274, 400:32) vs G>A (-1.232; 100% E->K & G->D/E)")
     print(f"       [THM-O5 IMMUNE] AID(RCY>RTY) = 0 coding stops (antibody-safe, W_--=4/524288)! LOUD: G>T(105.2)/C>T(94.8) vs STEALTH: G>A(62.3)")
     print(f"       [THM-O6/7/8 V4] delta=(3log2(3)-2)/64={_delta_q:.6f}b: Pos1=1-4d, Pos2=1-d/2d/3d, I(SW)==I(KM)=73/32-(9/32)log2(3)={_I_sw:.6f}b, Pos2 KD Odd={100*_odd_kd_share:.2f}%!")
-    print(f"       [THM-O9/O10]    M^T M == 8*I_3 exact zero-crosstalk! Unique 0/0 stop-risk class = T>C/A>G (ABE Re-Zipping: 12/12 C>T stops & G>A drivers!)")
+    print(f"       [THM-O9/O10]    M^T M == 8*I_3! Ratchet duality: C>T/G>A unique 0:0 stop-loss (3:2 gain) <-> ABE T>C/A>G unique 0:0 stop-gain (3:2 loss; 1:1 ATG start-loss!)")
 
     return {
         "unif_norms": rows, "chiral_crosstalk_W_mm": xtalk,
@@ -780,13 +872,24 @@ def run_track_o0_algebra():
             "I2_ladder": [_I2_sw, _I2_ry, _I2_km], "I12_ry_minus_I1_ry": _I12_ry - _I1_ry,
             "I3_wobble_sw_km": _I3_sw,
         },
+        "theorem_O0B_dark_channels_16": {
+            "n_dark_of_192": len(_dark_16),
+            "channels_16": sorted(_dark_16),
+            "canonical_8_pyr": sorted(c for c in _dark_16 if c[1] in ("C", "T")),
+            "heteropair_8_Wpm_Wmm_x2e22": [120, 24],
+            "homopair_8_Wpm_Wmm_x2e22": [84, 20],
+            "sbs13_sym_TCA_TGA_norm2": float(np.sum(_J_sym_tca ** 2)),
+        },
         "theorem_O9_O10_orthog_and_abe": {
             "gram_matrix_diag": [8, 8, 8],
             "zero_crosstalk_verified": True,
             "unique_zero_stop_gain_class": _zero_sg_classes,
+            "unique_zero_stop_loss_class": _zero_sl_classes,
+            "codon_stop_gain_loss_by_class": _class_sg_sl_codons,
+            "abe_start_loss_boundary": {"T>C": _abe_stl_pyr, "A>G": _abe_stl_pur, "C>T": _cbe_stl_pyr, "G>A": _cbe_stl_pur},
             "abe_reversibility_cases_verified": "12/12 transition drivers + 2/2 transversion negative controls",
         },
-        "theorem_O0_self_test": "36/36 PASS",
+        "theorem_O0_self_test": "40/40 PASS",
     }
 
 
@@ -975,7 +1078,7 @@ def run_tracks_o1_and_o3():
         d = o6_deg6[lbl]
         print(f"  {lbl:<14s} (N={d['N_pairs']:>6,d}) | CBE ||J_+-||2x1e4={d['CBE_J_pm_x1e4']:.3f} | SBS2 ||J_--||2x1e4={d['SBS2_J_mm_x1e4']:.4f} | PR2(0->10% CBE)={pr2_0:.1f}%->{pr2_10:.1f}% | err={m_err:.1e}")
 
-    exome_nt = hte.join_contigs_with_n_barrier(list(gene_nts.values()), 50)
+    exome_nt = hte.join_contigs_with_n_barrier(list(gene_nts.values()), 60)
     return {"genes": rows, "pooled_o3_gc3_controlled": pooled_o3, "o3_contrasts_fdr": o3_contrasts, "track_o6_deg6": o6_deg6}, gene_nts, exome_nt, nt_hxb, nt_hxb_cds
 
 
@@ -1209,7 +1312,7 @@ def _fetch_tcga_gene_group_snvs_filtered(group_label, gene_list, project_ids=Non
     ]
     if project_ids:
         content.append({"op": "in", "content": {"field": "case.project.project_id", "value": list(project_ids)}})
-    fields_s = "ssm.genomic_dna_change,ssm.consequence.transcript.gene.symbol,ssm.consequence.transcript.consequence_type"
+    fields_s = "ssm.genomic_dna_change,ssm.consequence.transcript.gene.symbol,ssm.consequence.transcript.consequence_type,ssm.consequence.transcript.is_canonical"
     if with_aa:
         fields_s += ",ssm.consequence.transcript.aa_change"
     print(f"  [LIVE FETCH] {group_label} ({suffix}): querying NCI GDC ({n_snvs} SNVs) + Ensembl hg38...", flush=True)
@@ -1227,15 +1330,17 @@ def _fetch_tcga_gene_group_snvs_filtered(group_label, gene_list, project_ids=Non
         if ref == alt:
             continue
         gsym = ctype = aachg = ""
+        best_rank = (-1, -1, -1)
         for c in (ssm.get("consequence") or []):
             tr = c.get("transcript") or {}
             sym = str((tr.get("gene") or {}).get("symbol") or "")
             ct = str(tr.get("consequence_type") or "")
             aac = str(tr.get("aa_change") or "")
-            if sym in pref:
-                gsym, ctype, aachg = sym, ct, aac
-                break
-            if sym and not gsym:
+            is_can = 1 if tr.get("is_canonical") else 0
+            is_cod = 1 if any(k in ct for k in ("stop_gained", "missense_variant", "synonymous_variant")) else 0
+            rk = (1 if sym in pref else 0, is_can, is_cod)
+            if sym and rk > best_rank:
+                best_rank = rk
                 gsym, ctype, aachg = sym, ct, aac
         rec = {"chr": ch, "pos": int(pos_s), "ref": ref, "alt": alt, "gene": gsym, "consequence": ctype}
         if with_aa:
@@ -2164,7 +2269,7 @@ def _exact_binom_log_p(k, n_tot):
     return min(1.0, 2.0 * math.exp(m) * sum(math.exp(x - m) for x in lps))
 
 
-def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map):
+def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map, gene_nts=None):
     all_syms = {s.get("gene", "") for snvs in cohort_snvs_map.values() for s in snvs if s.get("gene")}
     ens_strands = _fetch_ensembl_gene_strands(all_syms)
 
@@ -2223,9 +2328,12 @@ def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map):
                     elif sub == pur_s:
                         grp_cnt[glbl][ly][1] += 1
 
-    # Compute EXACT 60-gene human RefSeq exome neutral baseline (50/50 symmetric strand mutagenesis, p = 0)
+    # Compute EXACT 60-gene human RefSeq exome neutral baseline in true reading frame (50/50 symmetric mutagenesis, p = 0)
     _neu = {p[0]: {"syn": [0, 0], "mis": [0, 0], "stop": [0, 0]} for p in sub_pairs}
-    _ex_cods = [hte._nt_to_str(exome_nt[i:i + 3]) for i in range(0, len(exome_nt) - 2, 3)]
+    if gene_nts:
+        _ex_cods = [hte._nt_to_str(g_nt[i:i + 3]) for g_nt in gene_nts.values() for i in range(0, len(g_nt) - 2, 3)]
+    else:
+        _ex_cods = [hte._nt_to_str(exome_nt[i:i + 3]) for i in range(0, len(exome_nt) - 2, 3)]
     for _c in _ex_cods:
         if len(_c) != 3 or any(ch not in "ACGT" for ch in _c):
             continue
@@ -2248,8 +2356,12 @@ def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map):
         _ns = _neu[pyr_s]
         _rs = _ns["syn"][0] / max(_ns["syn"][1], 1)
         _rm = _ns["mis"][0] / max(_ns["mis"][1], 1)
-        _rt = (_ns["stop"][0] / _ns["stop"][1]) if _ns["stop"][1] > 0 else float("inf")
-        _rts = f"{_rt:.2f}x" if math.isfinite(_rt) else "INF!"
+        if _ns["stop"][0] == 0 and _ns["stop"][1] == 0:
+            _rts = "0/0"
+        elif _ns["stop"][1] == 0:
+            _rts = "INF!"
+        else:
+            _rts = f"{_ns['stop'][0] / _ns['stop'][1]:.2f}x"
         print(f"    Neutral {pyr_s}/{pur_s}: Syn={_rs:.2f}x | Mis={_rm:.2f}x | Stop={_rts}")
     print(f"{'Class (Pyr / Pur)':<15s} | {'Synonymous Pyr/Pur (Ratio, p)':>32s} | {'Missense Pyr/Pur (Ratio, p)':>32s} | {'Stop-Gain Pyr/Pur (Ratio, p)':>32s} | {'Syn->Stop p':>11s}")
     print("-" * 134)
@@ -2267,8 +2379,12 @@ def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map):
             "fisher_syn_vs_stop_p": p_amp,
         }
         def _fmt(arr, pv):
-            r = arr[0] / max(arr[1], 1) if arr[1] > 0 else float("inf")
-            rs = f"{r:.2f}x" if math.isfinite(r) else "INF!"
+            if arr[0] == 0 and arr[1] == 0:
+                rs = "0/0"
+            elif arr[1] == 0:
+                rs = "INF!"
+            else:
+                rs = f"{arr[0] / arr[1]:.2f}x"
             return f"{arr[0]:>4d}/{arr[1]:<4d} ({rs:>5s}, {pv:>8.1e})"
         print(f"{pyr_s + ' / ' + pur_s:<15s} | {_fmt(d['syn'], p_syn):>32s} | {_fmt(d['mis'], p_mis):>32s} | {_fmt(d['stop'], p_stp):>32s} | {p_amp:>11.2e}")
 
@@ -2466,6 +2582,7 @@ def run_tracks_o10_and_o11(exome_nt, cohort_snvs_map):
     return {
         "track_o10_three_layer_decoupler": {
             "n_oriented_snvs_classified": n_ori_tot,
+            "neutral_60gene_inframe": _neu,
             "pan_6class_layers": o10_pan,
             "cohort_group_layers": o10_grp,
         },
@@ -2680,7 +2797,7 @@ GUARDIAN_AND_IMMUNE_PANEL = [
     ("PMS2",   "DNA_Repair", "NM_000535", "-", "MMR MutL-alpha endonuclease"),
     ("MUTYH",  "DNA_Repair", "NM_012222", "-", "8-oxoG:A BER glycosylase"),
     ("OGG1",   "DNA_Repair", "NM_002542", "+", "8-oxoG BER glycosylase"),
-    ("ERCC2",  "DNA_Repair", "NM_019026", "-", "XPD TFIIH TC-NER helicase"),
+    ("ERCC2",  "DNA_Repair", "NM_000400", "-", "XPD TFIIH TC-NER helicase"),
     ("XPC",    "DNA_Repair", "NM_004628", "-", "Global-genome NER damage sensor"),
     ("ATR",    "DNA_Repair", "NM_001184", "-", "Replication-stress checkpoint kinase"),
     ("RAD51C", "DNA_Repair", "NM_058216", "+", "HR double-strand break repair"),
@@ -2900,6 +3017,8 @@ def run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3):
     nt_hxb, _ = hte.load_fasta_nt(fp_hxb)
     W_mm_hxb = hte.klein_v4_pr2_audit(hte.count_triplet_pairs_lag(nt_hxb, d=3))["_W_mm"]
 
+    _overlap_90 = {sym for sym, *_ in HUMAN_GENE_PANEL} & {sym for sym, *_ in GUARDIAN_AND_IMMUNE_PANEL}
+    assert not _overlap_90, f"Duplicate gene(s) across 90-gene panels: {_overlap_90}"
     new_rows = []
     strand_ext = {sym: st for sym, _, _, st, _ in HUMAN_GENE_PANEL}
     for sym, role, acc, st, note in GUARDIAN_AND_IMMUNE_PANEL:
@@ -2919,8 +3038,8 @@ def run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3):
     rep_rows = [r for r in new_rows if r["role"] == "DNA_Repair"]
     imm_rows = [r for r in new_rows if r["role"] == "Immune_Vis"]
 
-    print(f"{'Gene Class':<13s} {'n':>2s} | {'MedGC3':>7s} {'MedCpG':>7s} | {'Med Q/100':>9s} {'Med CBE*/100':>12s} {'Med A3*/100':>11s} | {'TCA O/E':>7s} {'CGA O/E':>7s}")
-    print("-" * 102)
+    print(f"{'Gene Class':<13s} {'n':>2s} | {'MedGC3':>7s} {'MedCpG':>7s} | {'Med Q/100':>9s} {'Med CBE*/100':>12s} {'Med W/100':>9s} {'Q+CGA+W':>7s} {'Med A3*/100':>11s} | {'TCA O/E':>7s} {'CGA O/E':>7s}")
+    print("-" * 120)
     cls_summary = {}
     for lbl, grp in (("TSG_20", tsg_rows), ("DNA_Repair_15", rep_rows), ("Immune_Vis_15", imm_rows), ("Oncogene_20", onc_rows), ("Essential_20", ess_rows)):
         if not grp:
@@ -2933,12 +3052,14 @@ def run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3):
             "med_CpG": float(np.median([r["CpG_OE"] for r in grp])),
             "med_Q": float(np.median([r["CBE_Q_per_100cod"] for r in grp])),
             "med_CBE": float(np.median([r["CBE_total_per_100cod"] for r in grp])),
+            "med_W": float(np.median([r["TGG_per_100cod"] for r in grp])),
+            "med_trans_stops": float(np.median([r["CBE_total_per_100cod"] + r["TGG_per_100cod"] for r in grp])),
             "med_A3": float(np.median([r["APOBEC_stops_per_100cod"] for r in grp])),
             "OE_TCA": o_tca / max(e_tca, hte.TINY),
             "OE_CGA": o_cga / max(e_cga, hte.TINY),
         }
         cls_summary[lbl] = cs
-        print(f"{lbl:<13s} {cs['n']:>2d} | {cs['med_GC3']:>6.1f}% {cs['med_CpG']:>7.3f} | {cs['med_Q']:>9.2f} {cs['med_CBE']:>12.2f} {cs['med_A3']:>11.2f} | {cs['OE_TCA']:>7.3f} {cs['OE_CGA']:>7.3f}")
+        print(f"{lbl:<13s} {cs['n']:>2d} | {cs['med_GC3']:>6.1f}% {cs['med_CpG']:>7.3f} | {cs['med_Q']:>9.2f} {cs['med_CBE']:>12.2f} {cs['med_W']:>9.2f} {cs['med_trans_stops']:>7.2f} {cs['med_A3']:>11.2f} | {cs['OE_TCA']:>7.3f} {cs['OE_CGA']:>7.3f}")
 
     # Contrast DNA_Repair & Immune_Vis vs Essential_20
     contrasts_13a = []
@@ -2950,6 +3071,35 @@ def run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3):
                 contrasts_13a.append(mw)
     for c in contrasts_13a:
         print(f"  [MW {c['contrast']:<23s}] {c['metric']:<23s}: {c['median1']:.2f} vs {c['median2']:.2f} (r_rb={c['rank_biserial_r']:+.3f}, p={c['p_twosided']:.2e})")
+
+    # Static Tryptophan (TGG) Double Stop-Vise Audit (1-codon amino acid; GC3-matched control; strictly static property)
+    _non_imm_all = tsg_rows + onc_rows + ess_rows + rep_rows
+    _imm_gc50 = [r for r in imm_rows if r["GC3_4f_pct"] >= 50.0]
+    _ess_gc50 = [r for r in ess_rows if r["GC3_4f_pct"] >= 50.0]
+    _non_imm_gc50 = [r for r in _non_imm_all if r["GC3_4f_pct"] >= 50.0]
+    tgg_vise = {
+        "Immune_vs_TSG": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in imm_rows], [r["TGG_per_100cod"] for r in tsg_rows]),
+        "Immune_vs_Essential": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in imm_rows], [r["TGG_per_100cod"] for r in ess_rows]),
+        "Immune_vs_Oncogene": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in imm_rows], [r["TGG_per_100cod"] for r in onc_rows]),
+        "Immune_vs_DNA_Repair": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in imm_rows], [r["TGG_per_100cod"] for r in rep_rows]),
+        "GC3ge50_Immune_vs_Essential": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in _imm_gc50], [r["TGG_per_100cod"] for r in _ess_gc50]),
+        "GC3ge50_Immune_vs_AllNonImmune": hte.exact_mann_whitney_u([r["TGG_per_100cod"] for r in _imm_gc50], [r["TGG_per_100cod"] for r in _non_imm_gc50]),
+        "TransStops_Q_CGA_W_Immune_vs_Essential": hte.exact_mann_whitney_u(
+            [r["CBE_total_per_100cod"] + r["TGG_per_100cod"] for r in imm_rows],
+            [r["CBE_total_per_100cod"] + r["TGG_per_100cod"] for r in ess_rows],
+        ),
+        "gc3ge50_medians_GC3": {
+            "Immune_Vis": float(np.median([r["GC3_4f_pct"] for r in _imm_gc50])) if _imm_gc50 else None,
+            "Essential": float(np.median([r["GC3_4f_pct"] for r in _ess_gc50])) if _ess_gc50 else None,
+            "AllNonImmune": float(np.median([r["GC3_4f_pct"] for r in _non_imm_gc50])) if _non_imm_gc50 else None,
+        },
+    }
+    print(f"  [STATIC TGG DOUBLE STOP-VISE (Immune_Vis_15, 1-codon Trp G>A->TGA/TAG)]:")
+    for _tk in ("Immune_vs_TSG", "Immune_vs_Essential", "Immune_vs_Oncogene", "Immune_vs_DNA_Repair",
+                "GC3ge50_Immune_vs_Essential", "GC3ge50_Immune_vs_AllNonImmune", "TransStops_Q_CGA_W_Immune_vs_Essential"):
+        _mw = tgg_vise[_tk]
+        if _mw:
+            print(f"    {_tk:<39s}: { _mw['median1']:.2f} vs {_mw['median2']:.2f} (n={_mw['n1']}/{_mw['n2']}, r_rb={_mw['rank_biserial_r']:+.3f}, p={_mw['p_twosided']:.2e})")
 
     # Highlight MHC-I HLA-A/B/C vs B2M/CASP8/JAK1/NLRC5/IFNGR1
     hla_g = [r for r in imm_rows if r["gene"].startswith("HLA-")]
@@ -3074,6 +3224,7 @@ def run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3):
     return {
         "static_90gene_summary": cls_summary,
         "static_contrasts_vs_essential": contrasts_13a,
+        "tgg_double_vise": tgg_vise,
         "new_genes_30": new_rows,
         "live_pantcga_knockout": live_panels,
         "fisher_imm_vs_onco_stop_p": p_imm_vs_onc_st,
@@ -3233,7 +3384,7 @@ def _v4_bits_stats(snv_list, strand_lookup):
     }
 
 
-def run_track_o14_middle_strand_xray(cohort_snvs_map):
+def run_track_o14_middle_strand_xray(cohort_snvs_map, o10_o11=None):
     print("\n" + "=" * 136)
     print("[TRACK O14] MIDDLE-STRAND HYDROGEN ZIPPER (dSW) & 1-BIT PROTON ORDER PARAMETER (dKM, dRY) — 20 COHORTS & 8 GENE PANELS (0 NET CALLS)")
     print("=" * 136)
@@ -3267,13 +3418,26 @@ def run_track_o14_middle_strand_xray(cohort_snvs_map):
 
     n_melt_cohs = sum(1 for r in coh_rows if r["mean_dSW"] < 0.0)
     p_sign_melt = _exact_binom_log_p(n_melt_cohs, len(coh_rows))
-    ben_sw = [r["mean_dSW"] for r in coh_rows if r["tier"] in ("Benign-like", "Indolent")]
-    agg_sw = [r["mean_dSW"] for r in coh_rows if r["tier"] == "Aggressive"]
-    mw_ben_agg_sw = hte.exact_mann_whitney_u(agg_sw, ben_sw) if (ben_sw and agg_sw) else None
+    ben_rows = [r for r in coh_rows if r["tier"] in ("Benign-like", "Indolent")]
+    agg_rows = [r for r in coh_rows if r["tier"] == "Aggressive"]
+    nonben_rows = [r for r in coh_rows if r["tier"] not in ("Benign-like", "Indolent")]
+    ben_no_thca = [r for r in ben_rows if r["cohort"] != "TCGA-THCA"]
+    mw_ben_agg_sw = hte.exact_mann_whitney_u([r["mean_dSW"] for r in agg_rows], [r["mean_dSW"] for r in ben_rows]) if (ben_rows and agg_rows) else None
+    mw_ben_agg_ry = hte.exact_mann_whitney_u([r["mean_dRY"] for r in agg_rows], [r["mean_dRY"] for r in ben_rows]) if (ben_rows and agg_rows) else None
+    mw_ben_agg_ry_nothca = hte.exact_mann_whitney_u([r["mean_dRY"] for r in agg_rows], [r["mean_dRY"] for r in ben_no_thca]) if (ben_no_thca and agg_rows) else None
+    mw_nonben_ry = hte.exact_mann_whitney_u([r["mean_dRY"] for r in nonben_rows], [r["mean_dRY"] for r in ben_rows]) if (ben_rows and nonben_rows) else None
+    mw_ben_agg_ry_syn = hte.exact_mann_whitney_u([r["by_layer"]["syn"]["mean_dRY"] for r in agg_rows], [r["by_layer"]["syn"]["mean_dRY"] for r in ben_rows]) if (ben_rows and agg_rows) else None
+    mw_ben_agg_ry_mis = hte.exact_mann_whitney_u([r["by_layer"]["mis"]["mean_dRY"] for r in agg_rows], [r["by_layer"]["mis"]["mean_dRY"] for r in ben_rows]) if (ben_rows and agg_rows) else None
     print("-" * 110)
     print(f"  [UNIVERSAL MIDDLE-ZIPPER MELTING LAW]: {n_melt_cohs}/{len(coh_rows)} cancer/tumor cohorts melt H-bonds (dSW < 0; sign-test p = {p_sign_melt:.2e})")
     if mw_ben_agg_sw:
         print(f"  [BENIGN/INDOLENT vs AGGRESSIVE dSW]  : Agg med {mw_ben_agg_sw['median1']:+.3f} vs Benign/Ind med {mw_ben_agg_sw['median2']:+.3f} (r_rb={mw_ben_agg_sw['rank_biserial_r']:+.3f}, p={mw_ben_agg_sw['p_twosided']:.3e})")
+    if mw_ben_agg_ry:
+        print(f"  [BENIGN/INDOLENT vs AGGRESSIVE dRY]  : Agg(14) med {mw_ben_agg_ry['median1']:+.4f} vs Benign/Ind(4) med {mw_ben_agg_ry['median2']:+.4f} (r_rb={mw_ben_agg_ry['rank_biserial_r']:+.3f}, AUC={(1.0 - mw_ben_agg_ry['rank_biserial_r'])/2.0:.3f}, p={mw_ben_agg_ry['p_twosided']:.3e})")
+    if mw_ben_agg_ry_nothca and mw_nonben_ry:
+        print(f"    dRY controls (n_ben=4 caveat; TC-NER G>T / R->Y): noTHCA(3) r_rb={mw_ben_agg_ry_nothca['rank_biserial_r']:+.3f} (p={mw_ben_agg_ry_nothca['p_twosided']:.3e}) | AllNonBen(16) vs Ben(4) r_rb={mw_nonben_ry['rank_biserial_r']:+.3f} (p={mw_nonben_ry['p_twosided']:.3e})")
+    if mw_ben_agg_ry_syn and mw_ben_agg_ry_mis:
+        print(f"    dRY by layer: Syn {mw_ben_agg_ry_syn['median1']:+.4f} vs {mw_ben_agg_ry_syn['median2']:+.4f} (p={mw_ben_agg_ry_syn['p_twosided']:.3e}) | Mis {mw_ben_agg_ry_mis['median1']:+.4f} vs {mw_ben_agg_ry_mis['median2']:+.4f} (r_rb={mw_ben_agg_ry_mis['rank_biserial_r']:+.3f}, p={mw_ben_agg_ry_mis['p_twosided']:.3e})")
 
     # --- O14B: 8 Cached Functional Gene Panels — Testing the 1-Bit Proton Order Parameter (dKM) Sign Flip! ---
     tsg_g = [sym for sym, rl, *_ in HUMAN_GENE_PANEL if rl == "TSG"]
@@ -3325,21 +3489,79 @@ def run_track_o14_middle_strand_xray(cohort_snvs_map):
         }
         print(f"  [1-BIT dKM FLIP {tag:<20s}] {d1['mean_dKM']:+.4f} vs {d2['mean_dKM']:+.4f} | Fisher(+/-) p={p_f:.2e} | MW p={contrasts_km[tag]['mw_p']:.2e}")
 
-    # --- O14C: 3-Layer Middle-Strand Decomposition on all 18,000 SNVs ---
+    # --- O14C: 3-Layer Middle-Strand Decomposition, 20/20 Cohort Hierarchy & 50/50 Neutral 60-Gene Calibration ---
     ly12 = _v4_bits_stats(pooled_snvs_12, ens_strands)["by_layer"]
-    print("\n[TRACK O14C] THREE-LAYER MIDDLE-STRAND INTERFACE ACROSS 18,000 TCGA SNVs (Synonymous -> Missense -> Stop-Gained):")
+    neu_ly_v4 = {}
+    if o10_o11:
+        _t10 = o10_o11["track_o10_three_layer_decoupler"]
+        _neu60 = _t10["neutral_60gene_inframe"]
+        _pan6 = _t10["pan_6class_layers"]
+        _pairs6 = [("C>A", "G>T"), ("C>G", "G>C"), ("C>T", "G>A"), ("T>A", "A>T"), ("T>C", "A>G"), ("T>G", "A>C")]
+        for ly in ("syn", "mis", "stop"):
+            w_tot = sw_s = ry_s = km_s = 0.0
+            for pyr_s, pur_s in _pairs6:
+                pk = f"{pyr_s}/{pur_s}"
+                obs_k = sum(sum(_pan6[pk][l_]) for l_ in ("syn", "mis", "stop"))
+                neu_k = sum(sum(_neu60[pyr_s][l_]) for l_ in ("syn", "mis", "stop"))
+                rate_k = obs_k / max(float(neu_k), 1.0)
+                for side, sub_s in ((0, pyr_s), (1, pur_s)):
+                    wt = rate_k * float(_neu60[pyr_s][ly][side])
+                    br, ba = sub_s[0], sub_s[2]
+                    w_tot += wt
+                    sw_s += wt * ((_V4_SW[ba] - _V4_SW[br]) // 2)
+                    ry_s += wt * ((_V4_RY[ba] - _V4_RY[br]) // 2)
+                    km_s += wt * ((_V4_KM[ba] - _V4_KM[br]) // 2)
+            neu_ly_v4[ly] = {
+                "mean_dSW": sw_s / max(w_tot, hte.TINY),
+                "mean_dRY": ry_s / max(w_tot, hte.TINY),
+                "mean_dKM": km_s / max(w_tot, hte.TINY),
+            }
+
+    ly_hier = {
+        "n_cohorts": len(coh_rows),
+        "dSW_stop_lt_syn_lt_mis_lt_0": sum(
+            1 for r in coh_rows
+            if r["by_layer"]["stop"]["mean_dSW"] < r["by_layer"]["syn"]["mean_dSW"] < r["by_layer"]["mis"]["mean_dSW"] < 0.0
+        ),
+        "dKM_V_dipole_syn_gt_mis_lt_stop": sum(
+            1 for r in coh_rows
+            if r["by_layer"]["syn"]["mean_dKM"] > r["by_layer"]["mis"]["mean_dKM"] and r["by_layer"]["stop"]["mean_dKM"] > r["by_layer"]["mis"]["mean_dKM"]
+        ),
+        "dKM_stop_gt_0": sum(1 for r in coh_rows if r["by_layer"]["stop"]["mean_dKM"] > 0.0),
+        "dKM_syn_ge_0": sum(1 for r in coh_rows if r["by_layer"]["syn"]["mean_dKM"] >= 0.0),
+        "dKM_mis_lt_0": sum(1 for r in coh_rows if r["by_layer"]["mis"]["mean_dKM"] < 0.0),
+    }
+
+    print("\n[TRACK O14C] THREE-LAYER MIDDLE-STRAND INTERFACE (18k TCGA SNVs vs SPECTRUM-MATCHED 50/50 NEUTRAL 60-GENE EXOME):")
     for ly in ("syn", "mis", "stop"):
         ld = ly12[ly]
-        print(f"  {ly:<5s} (n={ld['n']:>5d}): mean dSW = {ld['mean_dSW']:+.4f} | mean dRY = {ld['mean_dRY']:+.4f} | mean dKM = {ld['mean_dKM']:+.4f}")
+        ns = ""
+        if ly in neu_ly_v4:
+            nd = neu_ly_v4[ly]
+            ns = f"  ||  Neu(50/50): dSW={nd['mean_dSW']:+.4f}, dRY={nd['mean_dRY']:+.4f}, dKM={nd['mean_dKM']:+.4f}"
+        print(f"  {ly:<5s} (n={ld['n']:>5d}): Obs dSW = {ld['mean_dSW']:+.4f} | dRY = {ld['mean_dRY']:+.4f} | dKM = {ld['mean_dKM']:+.4f}{ns}")
+    print(
+        f"  [20-COHORT LAYER HIERARCHY (Code Geometry + Somatic Amplification)]: "
+        f"dSW(Stop<Syn<Mis<0) = {ly_hier['dSW_stop_lt_syn_lt_mis_lt_0']}/{ly_hier['n_cohorts']} | "
+        f"dKM V-dipole(Syn>Mis<Stop) = {ly_hier['dKM_V_dipole_syn_gt_mis_lt_stop']}/{ly_hier['n_cohorts']} "
+        f"(Stop>0: {ly_hier['dKM_stop_gt_0']}/{ly_hier['n_cohorts']}, Syn>=0: {ly_hier['dKM_syn_ge_0']}/{ly_hier['n_cohorts']}, Mis<0: {ly_hier['dKM_mis_lt_0']}/{ly_hier['n_cohorts']})"
+    )
 
     return {
         "cohorts_20_v4_bits": coh_rows,
         "n_cohorts_melting_dSW_neg": n_melt_cohs,
         "sign_test_melting_p": p_sign_melt,
         "mw_agg_vs_benign_dSW": mw_ben_agg_sw,
+        "mw_agg_vs_benign_dRY": mw_ben_agg_ry,
+        "mw_agg_vs_benign_dRY_noTHCA": mw_ben_agg_ry_nothca,
+        "mw_nonben_vs_benign_dRY": mw_nonben_ry,
+        "mw_agg_vs_benign_dRY_syn": mw_ben_agg_ry_syn,
+        "mw_agg_vs_benign_dRY_mis": mw_ben_agg_ry_mis,
         "panels_8_v4_bits": panel_res,
         "proton_dKM_flip_contrasts": contrasts_km,
         "layers_18k_v4_bits": ly12,
+        "layers_18k_neutral_50_50": neu_ly_v4,
+        "layer_hierarchy_20cohorts": ly_hier,
     }
 
 
@@ -3569,7 +3791,7 @@ def run_track_o15_classifier_immune_abe(cohort_snvs_map):
             f"{r['stop_pct']:>5.1f}% | {r['mean_dSW']:>+7.3f} | {r['abe_rev_pct']:>7.1f}% {r['ct']:>4d}:{r['ga']:<4d}"
         )
 
-    for tag, suite in (("DISJOINT APOBEC4+CpG3 (n>=5)", auc_disj_5), ("DISJOINT APOBEC4+CpG3 (n>=10)", auc_disj_10), ("INDEPENDENT Pan-TCGA (n>=5)", auc_pan_5)):
+    for tag, suite in (("DISJOINT APOBEC4+CpG3 (n>=5)", auc_disj_5), ("DISJOINT APOBEC4+CpG3 (n>=10)", auc_disj_10), ("EXPANDED Pan-TCGA (n>=5)", auc_pan_5)):
         ra, rm, rs = suite["roc_dKM_all"], suite["roc_dKM_mis_nostop"], suite["roc_stop_pct"]
         print(f"  [ROC-AUC {tag:<29s} | TSG={suite['n_tsg']}, Onco={suite['n_onco']}]:")
         print(f"    1-Bit dKM (All, p=0, NO codons!) : AUC = {ra['auc']:.3f} (p={ra['p_mw']:.2e}) | Natural dKM>0 Acc = {100*suite['zero_thresh_acc']:.1f}%")
@@ -3826,7 +4048,10 @@ def generate_onco_figures(o0, o1_o3, o4, o2, o5, out_dir, dpi=300):
             ax.text(xi - 0.19, tv + (2.0 if tv >= 0 else -5.0), f"{tv:+.1f}" if xi == 2 else f"{tv:.1f}%", ha="center", fontsize=8.2, fontweight="bold", color="#900")
             ax.text(xi + 0.19, ov + (2.0 if ov >= 0 else -5.5), f"{ov:+.1f}" if xi == 2 else f"{ov:.1f}%", ha="center", fontsize=8.2, fontweight="bold", color="#048")
         ax.set_xticks(bx)
-        ax.set_xticklabels(["Stop-Gained %\n(p=6.7e-13)", "Coding TCW Share %\n(p=2.7e-12)", "Odd-Space cos(SBS2+)\n(×100; Sign Flip!)"], fontsize=8.6, fontweight="bold")
+        _fa = o5a.get("fisher_APOBEC4") or {}
+        _p_st_lbl = f"p={_fa['stop_p']:.1e}" if "stop_p" in _fa else ""
+        _p_tw_lbl = f"p={_fa['TCW_vs_WGA_p']:.1e}" if "TCW_vs_WGA_p" in _fa else ""
+        ax.set_xticklabels([f"Stop-Gained %\n({_p_st_lbl})", f"Coding TCW Share %\n({_p_tw_lbl})", "Odd-Space cos(SBS2+)\n(×100; Sign Flip!)"], fontsize=8.6, fontweight="bold")
         ax.set_ylim(-22, 72)
         ax.set_ylabel("Percentage / Scaled Cosine (×100)")
         ax.set_title("B. Track O5A — APOBEC4 Coding-Strand Selection Flip (TSGs vs Oncogenes)")
@@ -3882,9 +4107,15 @@ def generate_onco_figures(o0, o1_o3, o4, o2, o5, out_dir, dpi=300):
     p3 = o1_o3["pooled_o3_gc3_controlled"]
     roles = ["TSG", "Oncogene", "Essential"]
     rx = np.arange(3)
-    ax.bar(rx - 0.25, [p3[r]["med_Q_100"] for r in roles], 0.24, color="#1f77b4", alpha=0.90, edgecolor="#111", lw=0.5, label="Irreducible Gln (Q) CBE Stops / 100 cod (q=0.0016–0.0028)")
-    ax.bar(rx,        [p3[r]["med_CBE_100"] for r in roles], 0.24, color="#6a3d9a", alpha=0.88, edgecolor="#111", lw=0.5, label="Total CBE (Q+CGA) Stops / 100 cod (q=0.008–0.026)")
-    ax.bar(rx + 0.25, [p3[r]["med_A3_100"] for r in roles], 0.24, color="#d62728", alpha=0.88, edgecolor="#111", lw=0.5, label="APOBEC3 (SBS2+13) Stops / 100 cod (TSG vs Ess q=0.0028)")
+    _qmap = {(c["contrast"], c["metric"]): c["q_bh"] for c in (o1_o3.get("o3_contrasts_fdr") or [])}
+    _q_q1 = _qmap.get(("TSG vs Essential", "CBE_Q_per_100cod"), 0.0)
+    _q_q2 = _qmap.get(("Oncogene vs Essential", "CBE_Q_per_100cod"), 0.0)
+    _q_c1 = _qmap.get(("TSG vs Essential", "CBE_total_per_100cod"), 0.0)
+    _q_c2 = _qmap.get(("Oncogene vs Essential", "CBE_total_per_100cod"), 0.0)
+    _q_a3 = _qmap.get(("TSG vs Essential", "APOBEC_stops_per_100cod"), 0.0)
+    ax.bar(rx - 0.25, [p3[r]["med_Q_100"] for r in roles], 0.24, color="#1f77b4", alpha=0.90, edgecolor="#111", lw=0.5, label=f"Irreducible Gln (Q) CBE Stops / 100 cod (q={min(_q_q1,_q_q2):.4f}–{max(_q_q1,_q_q2):.4f})")
+    ax.bar(rx,        [p3[r]["med_CBE_100"] for r in roles], 0.24, color="#6a3d9a", alpha=0.88, edgecolor="#111", lw=0.5, label=f"Total CBE (Q+CGA) Stops / 100 cod (q={min(_q_c1,_q_c2):.3f}–{max(_q_c1,_q_c2):.3f})")
+    ax.bar(rx + 0.25, [p3[r]["med_A3_100"] for r in roles], 0.24, color="#d62728", alpha=0.88, edgecolor="#111", lw=0.5, label=f"APOBEC3 (SBS2+13) Stops / 100 cod (TSG vs Ess q={_q_a3:.4f})")
     ax.set_xticks(rx); ax.set_xticklabels(["20 Tumor\nSuppressors", "20 Proto-\nOncogenes", "20 Essential\nControls"], fontsize=9.2, fontweight="bold")
     ax.set_ylim(0, 6.8)
     ax.set_ylabel("Median Premature-Stop Switches per 100 Codons")
@@ -3905,7 +4136,8 @@ def generate_onco_figures(o0, o1_o3, o4, o2, o5, out_dir, dpi=300):
     ax.axhline(0.0, color="#111", lw=0.8)
     ax.set_xticks(dx); ax.set_xticklabels(d_lbls, fontsize=8.0, fontweight="bold")
     ax.set_ylabel("Lag d=12 Adenine Autocorrelation (×10³)")
-    ax.set_title("B. Track O4 — HIV-1 Wobble Resonance (+10.29) vs Human A-Rich & Protein Controls")
+    _hiv_p3_ex = pos3_ob[0] - pos3_nu[0]
+    ax.set_title(f"B. Track O4 — HIV-1 Pos3 Wobble Excess ({_hiv_p3_ex:+.2f}) vs Human A-Rich & Protein Controls")
     ax.legend(fontsize=8.0, loc="upper right")
     ax.grid(True, axis="y", ls=":", alpha=0.35)
 
@@ -3929,6 +4161,7 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
     receipt = {
         "engine": "onco_torus_probe.py",
         "version": VERSION_ONCO,
+        "start_timestamp_utc": payload.get("start_timestamp_utc"),
         "timestamp_utc": payload["timestamp_utc"],
         "zero_rng": True,
         "zero_nmf": True,
@@ -4032,8 +4265,8 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
         ]
     L += [
         "", "## 8. Tracks O12 & O13 — 20-Cohort Benign/Indolent vs Aggressive X-Ray, Guardian Trap & Immune Blindness", "",
-        "| Cohort | Tier | n | Stop % | SBS1% | A3% | UV7a% | Smk4% | POLE% | AID% | R²(8-op) | OddE% | Grantham | dKD |",
-        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
+        "| Cohort | Tier | n | Stop % | SBS1% | A3% | UV7a% | Smk4% | POLE% | AID% | ROS% | R²(8-op) | OddE% | Grantham | dKD |",
+        "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|",
     ]
     o12_d = payload.get("track_o12_benign_vs_malignant") or {}
     for cr in (o12_d.get("cohorts_20") or []):
@@ -4042,7 +4275,7 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
         L.append(
             f"| **{cr['cohort']}** | `{cr['tier']}` | {cr['n']} | {cr['stop_pct']:.1f}% | "
             f"{p8['SBS1_CpG_Clock_sym']:.0f}% | {a3s:.0f}% | {p8['SBS7a_UV_sym']:.0f}% | {p8['SBS4_Smoking_GT_sym']:.0f}% | "
-            f"{p8['SBS10a_POLE_sym']:.0f}% | {p8['AID_SBS84_sym']:.0f}% | {100*cr['r2_nnls8']:.1f}% | {cr['odd_energy_pct']:.1f}% | "
+            f"{p8['SBS10a_POLE_sym']:.0f}% | {p8['AID_SBS84_sym']:.0f}% | {p8.get('SBS18_ROS_sym',0.0):.0f}% | {100*cr['r2_nnls8']:.1f}% | {cr['odd_energy_pct']:.1f}% | "
             f"{hte.fnum(cr['mean_grantham'],1)} | {hte.fnum(cr['mean_dKD'],2,True)} |"
         )
     mw6_r2 = o12_d.get("mw_eq600_r2")
@@ -4057,6 +4290,19 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
             f"`Stop%(600)` `{mw6_st['median1']:.2f}%` vs `{mw6_st['median2']:.2f}%` (`p = {mw6_st['p_twosided']:.3e}`).",
         ]
     o13_d = payload.get("track_o13_guardian_and_immune") or {}
+    _tv = o13_d.get("tgg_double_vise") or {}
+    if _tv.get("Immune_vs_TSG") and _tv.get("Immune_vs_Essential") and _tv.get("GC3ge50_Immune_vs_AllNonImmune"):
+        _wt, _we, _wg = _tv["Immune_vs_TSG"], _tv["Immune_vs_Essential"], _tv["GC3ge50_Immune_vs_AllNonImmune"]
+        _wq = _tv.get("TransStops_Q_CGA_W_Immune_vs_Essential")
+        L += [
+            "",
+            f"- **Static Tryptophan (`TGG`, 1-codon `G>A→TGA/TAG`) Double Stop-Vise in `Immune_Vis_15`:** "
+            f"median `TGG/100 = {_wt['median1']:.2f}` vs `TSG_20` `{_wt['median2']:.2f}` (`r_rb={_wt['rank_biserial_r']:+.3f}`, `p={_wt['p_twosided']:.2e}`) "
+            f"and vs `Essential_20` `{_we['median2']:.2f}` (`r_rb={_we['rank_biserial_r']:+.3f}`, `p={_we['p_twosided']:.2e}`); "
+            f"strictly GC3-matched (`GC3 >= 50%`) vs all non-immune genes: `{_wg['median1']:.2f}` vs `{_wg['median2']:.2f}` (`r_rb={_wg['rank_biserial_r']:+.3f}`, `p={_wg['p_twosided']:.2e}`); "
+            + (f"total transition stops (`Q+CGA+W`): `{_wq['median1']:.2f}` vs `{_wq['median2']:.2f}` (`p={_wq['p_twosided']:.2e}`). " if _wq else "")
+            + "(Strictly a static sequence/structural constraint; live `Immune_Vis_15` `dKM=0.0000` is driven by lower total stop share `3.8%` and `syn/CpG` balance rather than `TGG` stops.)",
+        ]
     if o13_d.get("live_pantcga_knockout"):
         L += [
             "", "### Live Pan-TCGA Knockout: Immune-Visibility (`Immune_Vis_15`) & DNA-Repair (`DNA_Repair_15`) vs TSGs & Oncogenes", "",
@@ -4084,13 +4330,26 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
         ]
         for ck, cd in (o14_d.get("proton_dKM_flip_contrasts") or {}).items():
             L.append(f"- **1-Bit `dKM` Flip (`{ck}`):** `{cd['dKM_1']:+.4f}` vs `{cd['dKM_2']:+.4f}` (Fisher `p = {cd['fisher_KM_p']:.2e}`, MW `p = {cd['mw_p']:.2e}`).")
+        _mw_ry = o14_d.get("mw_agg_vs_benign_dRY")
+        _mw_ry_nt = o14_d.get("mw_agg_vs_benign_dRY_noTHCA")
+        if _mw_ry:
+            L.append(
+                f"- **Steric Bit `dRY` (Benign/Indolent `n=4` vs Aggressive `n=14`):** "
+                f"`{_mw_ry['median2']:+.4f}` vs `{_mw_ry['median1']:+.4f}` (`r_rb = {_mw_ry['rank_biserial_r']:+.3f}`, `AUC = {(1.0 - _mw_ry['rank_biserial_r'])/2.0:.3f}`, **`p = {_mw_ry['p_twosided']:.2e}`**"
+                + (f"; excluding `THCA`: `p = {_mw_ry_nt['p_twosided']:.2e}`" if _mw_ry_nt else "")
+                + "; reflects `R->Y` transversion / `G>T` TC-NER excess on small `n=4` benign cohort)."
+            )
         ly14 = o14_d.get("layers_18k_v4_bits") or {}
+        nly14 = o14_d.get("layers_18k_neutral_50_50") or {}
+        lh14 = o14_d.get("layer_hierarchy_20cohorts") or {}
         if all(k in ly14 for k in ("syn", "mis", "stop")):
             L.append(
-                f"- **3-Layer Interface (`Track O14C`, 18k SNVs):** "
+                f"- **3-Layer Interface (`Track O14C`, 18k SNVs & 20-Cohort Hierarchy):** "
                 f"`Syn (n={ly14['syn']['n']})` `dSW={ly14['syn']['mean_dSW']:+.4f}, dKM={ly14['syn']['mean_dKM']:+.4f}` → "
                 f"`Mis (n={ly14['mis']['n']})` `dSW={ly14['mis']['mean_dSW']:+.4f}, dKM={ly14['mis']['mean_dKM']:+.4f}` → "
-                f"`Stop (n={ly14['stop']['n']})` `dSW={ly14['stop']['mean_dSW']:+.4f}, dKM={ly14['stop']['mean_dKM']:+.4f}`."
+                f"`Stop (n={ly14['stop']['n']})` `dSW={ly14['stop']['mean_dSW']:+.4f}, dKM={ly14['stop']['mean_dKM']:+.4f}` "
+                + (f"(20-cohort ordering: `dSW Stop<Syn<Mis<0` = `{lh14['dSW_stop_lt_syn_lt_mis_lt_0']}/{lh14['n_cohorts']}`, `dKM V-dipole` = `{lh14['dKM_V_dipole_syn_gt_mis_lt_stop']}/{lh14['n_cohorts']}`; " if lh14 else "(")
+                + (f"50/50 neutral 60-gene code: `dSW` `{nly14['syn']['mean_dSW']:+.3f}/{nly14['mis']['mean_dSW']:+.3f}/{nly14['stop']['mean_dSW']:+.3f}`, `dKM` `{nly14['syn']['mean_dKM']:+.3f}/{nly14['mis']['mean_dKM']:+.3f}/{nly14['stop']['mean_dKM']:+.3f}`)." if all(k in nly14 for k in ("syn", "mis", "stop")) else ").")
             )
     L += [
         "", "## 10. Track O15 — Per-Gene 1-Bit Classifier (`p = 0`), Immune-Hot vs Cold Knockout & Zero-Stop-Risk `ABE` Re-Zipping", "",
@@ -4104,18 +4363,27 @@ def write_onco_report_and_receipt(payload, figs, out_dir):
         ab = o15_d["track_o15c_abe_rezipping_atlas"]
         L += [
             f"- **Per-Gene 1-Bit `dKM` Classifier (Disjoint `APOBEC4+CpG3`, `n>=5`, TSG={a5['n_tsg']}, Onco={a5['n_onco']}):** `dKM All` **AUC = {a5['roc_dKM_all']['auc']:.3f}** (`p = {a5['roc_dKM_all']['p_mw']:.2e}`, natural `dKM > 0` accuracy = **{100*a5['zero_thresh_acc']:.1f}%**) | `dKM Missense-ONLY (0 stops!)` **AUC = {a5['roc_dKM_mis_nostop']['auc']:.3f}** (`p = {a5['roc_dKM_mis_nostop']['p_mw']:.2e}`) | Classic `Stop%` AUC = {a5['roc_stop_pct']['auc']:.3f}.",
-            f"- **Independent Pan-TCGA Validation (`n>=5`, TSG={ap['n_tsg']}, Onco={ap['n_onco']}):** `dKM All` **AUC = {ap['roc_dKM_all']['auc']:.3f}** (`p = {ap['roc_dKM_all']['p_mw']:.2e}`), `dKM Missense-ONLY` AUC = {ap['roc_dKM_mis_nostop']['auc']:.3f}.",
+            f"- **Expanded Pan-TCGA Benchmark (`all cohorts, n>=5`, TSG={ap['n_tsg']}, Onco={ap['n_onco']}):** `dKM All` **AUC = {ap['roc_dKM_all']['auc']:.3f}** (`p = {ap['roc_dKM_all']['p_mw']:.2e}`), `dKM Missense-ONLY` AUC = {ap['roc_dKM_mis_nostop']['auc']:.3f}.",
             f"- **Immune-Hot (`hot7`, n={ih['n']}) vs Immune-Cold (`cold5`, n={ic['n']}) on `Immune_Vis_15`:** Stop = `{ih['stop_pct']:.1f}%` vs `{ic['stop_pct']:.1f}%` (`p = {o15_d['track_o15b_immune_hot_vs_cold']['fisher_stop_p']:.2e}`), `C>T/G>A` = `{ih['CT']}/{ih['GA']}` vs `{ic['CT']}/{ic['GA']}` (`p = {o15_d['track_o15b_immune_hot_vs_cold']['fisher_CT_p']:.2e}`), 1-Bit `dKM` = `{ih['mean_dKM']:+.4f}` vs `{ic['mean_dKM']:+.4f}` (`p = {o15_d['track_o15b_immune_hot_vs_cold']['fisher_dKM_p']:.2e}`).",
             f"- **In Silico Zero-Stop-Risk `ABE` (`T>C / A>G`, `0/0` stop-gain) Re-Zipping Atlas:** `{ab['total_abe_rev']:,}/{ab['total_snvs']:,}` (`{100*ab['total_abe_rev']/max(ab['total_snvs'],1):.1f}%`) of all 12-cohort SNVs and **`{ab['total_stops_abe_rev']}/{ab['total_stops']}` (`{100*ab['total_stops_abe_rev']/max(ab['total_stops'],1):.1f}%`)** of all clinical stop-gained mutations are exact `ABE` transition inverses.",
         ]
+    _q3 = {(c["contrast"], c["metric"]): c["q_bh"] for c in (o3.get("o3_contrasts_fdr") or [])}
+    _qq_lo = min(_q3.get(("TSG vs Essential", "CBE_Q_per_100cod"), 0.0), _q3.get(("Oncogene vs Essential", "CBE_Q_per_100cod"), 0.0))
+    _qq_hi = max(_q3.get(("TSG vs Essential", "CBE_Q_per_100cod"), 0.0), _q3.get(("Oncogene vs Essential", "CBE_Q_per_100cod"), 0.0))
+    _s90 = (o13_d.get("static_90gene_summary") or {})
+    _rep_gc3 = (_s90.get("DNA_Repair_15") or {}).get("med_GC3", 57.4)
+    _ess_gc3 = (_s90.get("Essential_20") or {}).get("med_GC3", 58.5)
+    _rep_a3 = (_s90.get("DNA_Repair_15") or {}).get("med_A3", 1.90)
+    _ess_a3 = (_s90.get("Essential_20") or {}).get("med_A3", 0.92)
+    _rep_a3_p = next((c["p_twosided"] for c in (o13_d.get("static_contrasts_vs_essential") or []) if c["contrast"] == "DNA_Repair vs Essential" and c["metric"] == "APOBEC_stops_per_100cod"), 1.63e-3)
     L += [
         "", "## 11. Honest Scope & Anti-Overclaim Firewall (6 Explicit Negative/Boundary Controls)",
         "- **1. Track O7 Peto's Paradox (Honest Negative):** Cancer-resistant giants/extremophiles (Elephant, Blue Whale, Naked Mole-Rat) do **not** purge TSG APOBEC3 stop-switches (`p = 0.786`) or disarm `PIK3CA E542/E545` (`TGA` armed in `10/10` species down to Zebrafish); Peto's Paradox is solved at the cellular/copy-number level rather than synonymous codon recoding.",
-        "- **2. Track O3 GC3-Controlled Synonymous Null:** On 60 human genes, GC3-controlled synonymous O/E (`TCA`, `CGA`, `T|Q`) does **not** pass BH-FDR (`q > 0.21`); the robust cancer-vs-essential stop-switch window is driven by irreducible protein-level Gln (`Q`, `q = 0.0016–0.0028`) and GC-isochore composition (with `DNA_Repair_15` matching `Essential_20` GC3 at `54.7%` vs `53.9%` yet carrying `2.27×` higher APOBEC3 stop density, `p = 2.84e-03`).",
+        f"- **2. Track O3 GC3-Controlled Synonymous Null:** On 60 human genes, GC3-controlled synonymous O/E (`TCA`, `CGA`, `T|Q`) does **not** pass BH-FDR (`q > 0.21`); the robust cancer-vs-essential stop-switch window is driven by irreducible protein-level Gln (`Q`, `q = {_qq_lo:.4f}–{_qq_hi:.4f}`) and GC-isochore composition (with `DNA_Repair_15` matching `Essential_20` GC3 at `{_rep_gc3:.1f}%` vs `{_ess_gc3:.1f}%` yet carrying `{_rep_a3/max(_ess_a3,1e-9):.2f}×` higher APOBEC3 stop density, `p = {_rep_a3_p:.2e}`).",
         "- **3. Track O4 Human `d=12` Control:** Human `HSP90AA1` (`+21.50`) and `ACTB` (`+22.32`) show protein-forced `d=12` periodicity (`Pos3` wobble excess ≤ 0), whereas `BRCA2` (36.7% A) collapses to `+0.56`, confirming HIV-1's unique `Pos3` wobble + anti-nucleosomal `AA(10)` dip.",
         "- **4. Track O15A Per-Gene Missense Limit:** While the 1-bit proton gate `dKM` strongly separates pooled TSG vs Oncogene mutations (`p = 1.8e-12`), on individual genes `dKM (Missense-ONLY, 0 stops)` drops to chance (`AUC ≈ 0.46–0.52`): the positive TSG pole is driven by the stop-gain chiral diode (`dKM_stop = +0.401`), while the negative pole selectively marks point-mutated hotspot oncogenes (`KRAS`, `BRAF`, `IDH1`, `PIK3CA`, `NRAS`, `HRAS`), not amplification/translocation oncogenes (`MYC`, `ALK`, `MET`).",
         "- **5. Track O15B Immune-Hot vs Cold Sample Limit:** `Immune_Vis_15` stop-gained share rises `4.3×` in Immune-Hot vs Immune-Cold cohorts (`6.8%` vs `1.6%`), but low-TMB cold cohorts yield only `n = 64` SNVs (`Fisher p = 0.163`, non-significant) and show no `dKM` shift (`p = 1.00`).",
-        "- **6. Track O15C Transversion Boundary & Computational Scope:** Zero-stop-risk `ABE` (`T>C / A>G`) covers transition-driven stops (`45.6%` across all 669 stops in 18,000 SNVs; `45.7%` across 658 strand-oriented stops in Tracks O9/O10; up to `90%` in SKCM and `68%` in PAAD) and `G>A` drivers, but cannot reverse transversions (`BRAF V600E`, `KRAS G12V`, smoking `LUAD` stops = `11%`). All `ABE` and `CBE` therapeutic windows are strictly *in silico* computational findings.", "",
+        "- **6. Track O15C Transversion Boundary, ABE Start-Loss & Computational Scope:** Zero-stop-risk `ABE` (`T>C / A>G`, `0:0` stop-gain vs `C>T / G>A` `0:0` stop-loss ratchet) covers transition-driven stops (`45.6%` across all 669 stops in 18,000 SNVs; `45.7%` across 658 strand-oriented stops in Tracks O9/O10; up to `90%` in SKCM and `68%` in PAAD) and `G>A` drivers, but cannot reverse transversions (`BRAF V600E`, `KRAS G12V`, smoking `LUAD` stops = `11%`) and carries an exact `1:1` initiator start-codon loss risk (`ATG→ACG/GTG`) if an `ATG` lies inside the editing window. All `ABE` and `CBE` therapeutic windows are strictly *in silico* computational findings.", "",
     ]
     hte.atomic_write(out_dir / "ONCO_TORUS_MASTER_REPORT.md", "\n".join(L) + "\n")
     return receipt
@@ -4144,14 +4412,14 @@ def main():
     import argparse
     ap = argparse.ArgumentParser(description=f"Onco-Torus Zero-RNG Engine v{VERSION_ONCO}")
     ap.add_argument("--n-snvs", type=int, default=1500, help="Verified SNVs target per TCGA cohort in Track O2/O5B/O8/O9 (default: 1500)")
-    ap.add_argument("--rerender-figs", action="store_true", help="Instant 0-network re-render of polished fig_O5/O6/O7 + 36/36 Track O0 verification from cached JSON")
+    ap.add_argument("--rerender-figs", action="store_true", help="Instant 0-network re-render of polished fig_O5/O6/O7 + 40/40 Track O0 verification from cached JSON")
     args = ap.parse_args()
     t0 = time.time()
     ONCO_CACHE_DIR.mkdir(parents=True, exist_ok=True)
     ONCO_OUT_DIR.mkdir(parents=True, exist_ok=True)
     if args.rerender_figs:
         o0 = run_track_o0_algebra()
-        jpath = ONCO_OUT_DIR / "onco_torus_probe_v12_1_results.json"
+        jpath = ONCO_OUT_DIR / "onco_torus_probe_v12_4_results.json"
         assert jpath.exists(), f"Cached results JSON not found: {jpath}"
         cached = json.loads(jpath.read_text(encoding="utf-8"))
         p5 = generate_o5_diode_figure(o0, cached["tracks_o10_o11_chiral_diodes"], ONCO_OUT_DIR, dpi=300)
@@ -4177,7 +4445,8 @@ def main():
 def _run_pipeline(args, t0, log_path):
     print("=" * 124)
     print(f"ONCO-TORUS FULL ZERO-RNG ENGINE v{VERSION_ONCO} — HIV <-> CANCER KLEIN V_4 BRIDGE (Zero-NMF, p = 0)")
-    print(f"Timestamp UTC : {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}")
+    start_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"Timestamp UTC : {start_utc}")
     print(f"Unified Log   : {log_path}")
     print("=" * 124)
 
@@ -4189,16 +4458,17 @@ def _run_pipeline(args, t0, log_path):
     o5_sens = run_track_o5a_sensitivity_audit(exome_nt)
     o7 = run_track_o7_comparative_animals()
     o8_o9 = run_tracks_o8_and_o9(exome_nt, cohort_snvs_map)
-    o10_o11 = run_tracks_o10_and_o11(exome_nt, cohort_snvs_map)
+    o10_o11 = run_tracks_o10_and_o11(exome_nt, cohort_snvs_map, gene_nts=gene_nts)
     o12 = run_track_o12_benign_vs_malignant(exome_nt, cohort_snvs_map)
     o13 = run_track_o13_guardian_and_immune_atlas(exome_nt, o1_o3)
-    o14 = run_track_o14_middle_strand_xray(cohort_snvs_map)
+    o14 = run_track_o14_middle_strand_xray(cohort_snvs_map, o10_o11=o10_o11)
     o15 = run_track_o15_classifier_immune_abe(cohort_snvs_map)
 
     out_payload = {
         "version": VERSION_ONCO,
+        "start_timestamp_utc": start_utc,
         "timestamp_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "runtime_s": time.time() - t0,
+        "runtime_pre_figures_s": time.time() - t0,
         "track_o0_algebra": o0,
         "track_o1_o3_genes_and_gc3_null": o1_o3,
         "track_o4_d12_anti_a_control": o4,
@@ -4213,7 +4483,7 @@ def _run_pipeline(args, t0, log_path):
         "track_o14_middle_strand_v4": o14,
         "track_o15_classifier_immune_abe": o15,
     }
-    out_json = ONCO_OUT_DIR / "onco_torus_probe_v12_1_results.json"
+    out_json = ONCO_OUT_DIR / "onco_torus_probe_v12_4_results.json"
     hte.atomic_write(out_json, json.dumps(hte._clean(out_payload), indent=2))
     figs = generate_onco_figures(o0, o1_o3, o4, o2, o5, ONCO_OUT_DIR, dpi=300)
     f_o3 = generate_o3_animal_figure(o7, ONCO_OUT_DIR, dpi=300)

@@ -1,0 +1,92 @@
+>Feature ref|NM_000400.4|
+1	4108	gene
+			gene	ERCC2
+			gene_syn	COFS2
+			gene_syn	CXPD
+			gene_syn	EM9
+			gene_syn	TFIIH
+			gene_syn	TTD
+			gene_syn	TTD1
+			gene_syn	XPD
+			gene_desc	ERCC excision repair 2, TFIIH core complex helicase subunit
+			db_xref	GeneID:2068
+			db_xref	HGNC:HGNC:3434
+			db_xref	MIM:126340
+1	38	exon
+			inference	alignment:Splign:2.1.0
+34	2316	CDS
+			product	general transcription and DNA repair factor IIH helicase subunit XPD isoform 1
+			product	xeroderma pigmentosum complementary group D
+			product	TFIIH basal transcription factor complex helicase XPD subunit
+			product	TFIIH subunit XPD
+			product	DNA 5'-3' helicase XPD
+			product	excision repair cross-complementing rodent repair deficiency, complementation group 2
+			product	xeroderma pigmentosum group D-complementing protein
+			product	TFIIH basal transcription factor complex 80 kDa subunit
+			product	BTF2 p80
+			product	TFIIH p80
+			product	TFIIH 80 kDa subunit
+			product	DNA excision repair protein ERCC-2
+			product	DNA repair protein complementing XP-D cells
+			product	basic transcription factor 2 80 kDa subunit
+			product	excision repair cross-complementation group 2
+			product	general transcription and DNA repair factor IIH helicase subunit XPD
+			EC_number	5.6.2.3
+			protein_id	ref|NP_000391.1|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS33049.1
+39	138	exon
+			inference	alignment:Splign:2.1.0
+139	216	exon
+			inference	alignment:Splign:2.1.0
+217	279	exon
+			inference	alignment:Splign:2.1.0
+280	393	exon
+			inference	alignment:Splign:2.1.0
+394	510	exon
+			inference	alignment:Splign:2.1.0
+511	627	exon
+			inference	alignment:Splign:2.1.0
+628	751	exon
+			inference	alignment:Splign:2.1.0
+752	848	exon
+			inference	alignment:Splign:2.1.0
+849	982	exon
+			inference	alignment:Splign:2.1.0
+983	1151	exon
+			inference	alignment:Splign:2.1.0
+1152	1270	exon
+			inference	alignment:Splign:2.1.0
+1271	1340	exon
+			inference	alignment:Splign:2.1.0
+1341	1410	exon
+			inference	alignment:Splign:2.1.0
+1411	1512	exon
+			inference	alignment:Splign:2.1.0
+1513	1576	exon
+			inference	alignment:Splign:2.1.0
+1577	1698	exon
+			inference	alignment:Splign:2.1.0
+1699	1791	exon
+			inference	alignment:Splign:2.1.0
+1792	1864	exon
+			inference	alignment:Splign:2.1.0
+1865	1935	exon
+			inference	alignment:Splign:2.1.0
+1936	2079	exon
+			inference	alignment:Splign:2.1.0
+2080	2223	exon
+			inference	alignment:Splign:2.1.0
+2224	4108	exon
+			inference	alignment:Splign:2.1.0
+2333	2338	regulatory
+			note	hexamer: CATAAA
+			regulatory_class	polyA_signal_sequence
+2351	2351	polyA_site
+			note	major polyA site
+4088	4093	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+4108	4108	polyA_site
+			note	major polyA site
+
