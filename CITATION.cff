@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use the Onco-Torus Framework, code, or cached datasets, please cite this work."
+title: "The Onco-Torus Framework: Exact Klein V4 Chirality, Genetic-Code Chiral Diodes, Zero-NMF Somatic Attribution, and the Middle-Strand Proton Interface Across 20 Human Cancer Cohorts"
+type: software
+version: "1.2.2"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/Dr-Logvinovich/onco-codon-torus"
+authors:
+  - family-names: "Logvinovich"
+    given-names: "Victor"
+    orcid: "https://orcid.org/0009-0007-2040-6955"
+    email: "lomakez@icloud.com"
+  - family-names: "Perez"
+    given-names: "Jean-Claude"
+    orcid: "https://orcid.org/0000-0001-6446-2042"
+    email: "jeanclaudeperez2@gmail.com"
+keywords:
+  - codon-torus
+  - klein-four-group
+  - cancer-genomics
+  - mutational-signatures
+  - tcga
+  - zero-rng
+  - zero-nmf
+  - apobec3
+  - base-editing
+  - bioinformatics
