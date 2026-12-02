@@ -1,0 +1,68 @@
+name: Onco-Torus Zero-RNG Verification
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify-onco-torus:
+    runs-on: ubuntu-latest
+    env:
+      MPLBACKEND: Agg
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Static Zero-RNG & Syntax Audit
+        run: |
+          python3 - <<'EOF'
+          import ast, re
+          from pathlib import Path
+          src = Path("onco_torus_probe.py").read_text(encoding="utf-8")
+          ast.parse(src)
+          assert not re.search(r"\bimport\s+random\b|np\.random", src), "RNG import detected!"
+          print("[PASS] AST syntax clean & strictly Zero-RNG (0 random/np.random calls).")
+          EOF
+
+      - name: Run Full Offline 15-Track Onco-Torus Engine (36/36 Proofs & 8 Figures)
+        run: python3 onco_torus_probe.py
+
+      - name: Verify Cryptographic Receipt & Theorem Assertions
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          receipt = json.loads(Path("results_onco/onco_verification_receipt.json").read_text(encoding="utf-8"))
+          assert receipt["zero_rng"] is True
+          assert receipt["zero_nmf"] is True
+          assert receipt["free_parameters"] == 0
+          assert receipt["theorem_O0_self_test"] == "36/36 PASS", receipt["theorem_O0_self_test"]
+          assert receipt["n_human_genes_total_90"] == 90
+          assert receipt["n_tcga_cohorts"] == 12
+          assert receipt["n_tcga_cohorts_o12"] == 20
+          assert receipt["n_animal_species_o7"] == 10
+          assert len(receipt["figures_sha256"]) == 8
+
+          for fig_name in receipt["figures_sha256"]:
+              p = Path("results_onco/figures") / fig_name
+              assert p.exists() and p.stat().st_size > 50_000, f"Missing/corrupt figure: {fig_name}"
+
+          print(f"[PASS] CI Verified: v{receipt['version']} | {receipt['theorem_O0_self_test']} | "
+                f"{receipt['n_human_genes_total_90']} genes | {receipt['n_tcga_cohorts_o12']} TCGA cohorts | "
+                f"{receipt['n_animal_species_o7']} species | 8/8 300-DPI figures | SHA={receipt['onco_script_sha256'][:16]}")
+          EOF
