@@ -1,0 +1,27 @@
+{
+  "engine": "onco_torus_probe.py",
+  "version": "1.2.2",
+  "timestamp_utc": "2026-12-02T16:38:07Z",
+  "zero_rng": true,
+  "zero_nmf": true,
+  "free_parameters": 0,
+  "onco_script_sha256": "2a620d88036fe07833de900cdc426d7141a8799562b28dc26e434f7428627aad",
+  "hiv_core_sha256": "d9123b945a47d09544224efdf9797bf1275739f89595f012ea84f5e0bd8d6a55",
+  "theorem_O0_self_test": "36/36 PASS",
+  "n_human_genes_audited": 60,
+  "n_tcga_cohorts": 12,
+  "n_tcga_snvs_o2": 18000,
+  "n_animal_species_o7": 10,
+  "n_tcga_cohorts_o12": 20,
+  "n_human_genes_total_90": 90,
+  "figures_sha256": {
+    "fig_O1_tcga_zero_nmf_and_chiral.png": "8a152aa1d3e70f7ef09e41b2dd8891500c8f35656ae2eb4fb9da12b37e46ca36",
+    "fig_O2_60genes_and_d12_control.png": "4e0ab4d57dfc2790821c311d91269972cb0a6b2715a2989e3ed9b3541b8290c9",
+    "fig_O3_comparative_animals_peto.png": "25698b4ba89823da9e03486216b7eb6deddaed045403d2740acf9aeb55434f83",
+    "fig_O4_scale12_r2_and_pole_stops.png": "39cb2835454ad449775175f4055c20ace2afbad436cfbebb3c6b0a3d5e816f9a",
+    "fig_O5_chiral_diode_decoupler.png": "2dfd6acefab016d8cdfcf3715f9677c35c11f46acbd80937752e208cc14f729d",
+    "fig_O6_benign_vs_cancer_and_immune_xray.png": "bef28d5027e30703340fd26e3c1f30a956b8a202ec9899fdbc816968ebeb02b5",
+    "fig_O7_middle_strand_v4_interface.png": "dd8fd41a9cecea9d604fb609e16d39632eb772cb0d8470ca27494f7a06d1c235",
+    "fig_O8_gene_roc_and_immune_hot.png": "9dbdd5cfb2934ef27a72e977f19f746d72a1ef8ab76c4d200e6dd076a17aff13"
+  }
+}
