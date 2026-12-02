@@ -32,37 +32,61 @@ jobs:
           python3 - <<'EOF'
           import ast, re
           from pathlib import Path
-          src = Path("onco_torus_probe.py").read_text(encoding="utf-8")
-          ast.parse(src)
-          assert not re.search(r"\bimport\s+random\b|np\.random", src), "RNG import detected!"
-          print("[PASS] AST syntax clean & strictly Zero-RNG (0 random/np.random calls).")
+
+          for fname in ("onco_torus_probe.py", "hiv_torus_engine.py"):
+              src = Path(fname).read_text(encoding="utf-8")
+              tree = ast.parse(src, filename=fname)
+              for node in ast.walk(tree):
+                  if isinstance(node, ast.Import):
+                      for alias in node.names:
+                          assert alias.name not in ("random", "secrets", "numpy.random"), f"RNG import in {fname}: {alias.name}"
+                  elif isinstance(node, ast.ImportFrom):
+                      mod = node.module or ""
+                      assert not (mod == "random" or mod.startswith("numpy.random") or mod == "secrets"), f"RNG import in {fname}: {mod}"
+              assert not re.search(r"\bnp\.random\b|\bnumpy\.random\b", src), f"np.random call detected in {fname}!"
+          print("[PASS] AST syntax clean & strictly Zero-RNG across onco_torus_probe.py and hiv_torus_engine.py.")
           EOF
 
-      - name: Run Full Offline 15-Track Onco-Torus Engine (36/36 Proofs & 8 Figures)
+      - name: Run Full Offline 16-Track Onco-Torus Engine (40/40 Proofs & 8 Figures)
         run: python3 onco_torus_probe.py
 
       - name: Verify Cryptographic Receipt & Theorem Assertions
         run: |
           python3 - <<'EOF'
-          import json
+          import hashlib, json
           from pathlib import Path
 
           receipt = json.loads(Path("results_onco/onco_verification_receipt.json").read_text(encoding="utf-8"))
+          assert receipt["version"] == "1.2.4", receipt["version"]
           assert receipt["zero_rng"] is True
           assert receipt["zero_nmf"] is True
           assert receipt["free_parameters"] == 0
-          assert receipt["theorem_O0_self_test"] == "36/36 PASS", receipt["theorem_O0_self_test"]
+          assert receipt["theorem_O0_self_test"] == "40/40 PASS", receipt["theorem_O0_self_test"]
           assert receipt["n_human_genes_total_90"] == 90
           assert receipt["n_tcga_cohorts"] == 12
           assert receipt["n_tcga_cohorts_o12"] == 20
           assert receipt["n_animal_species_o7"] == 10
           assert len(receipt["figures_sha256"]) == 8
 
-          for fig_name in receipt["figures_sha256"]:
+          actual_script_sha = hashlib.sha256(Path("onco_torus_probe.py").read_bytes()).hexdigest()
+          assert actual_script_sha.startswith(receipt["onco_script_sha256"]), (
+              f"Script SHA mismatch: {actual_script_sha} vs {receipt['onco_script_sha256']}"
+          )
+
+          results_json = Path("results_onco/onco_torus_probe_v12_4_results.json")
+          assert results_json.exists() and results_json.stat().st_size > 10_000, "Missing/empty v1.2.4 results JSON"
+          json.loads(results_json.read_text(encoding="utf-8"))
+
+          for fig_name, expected_sha in receipt["figures_sha256"].items():
               p = Path("results_onco/figures") / fig_name
               assert p.exists() and p.stat().st_size > 50_000, f"Missing/corrupt figure: {fig_name}"
+              actual_fig_sha = hashlib.sha256(p.read_bytes()).hexdigest()
+              assert actual_fig_sha.startswith(expected_sha), f"Figure SHA mismatch for {fig_name}"
 
-          print(f"[PASS] CI Verified: v{receipt['version']} | {receipt['theorem_O0_self_test']} | "
-                f"{receipt['n_human_genes_total_90']} genes | {receipt['n_tcga_cohorts_o12']} TCGA cohorts | "
-                f"{receipt['n_animal_species_o7']} species | 8/8 300-DPI figures | SHA={receipt['onco_script_sha256'][:16]}")
+          print(
+              f"[PASS] CI Verified: v{receipt['version']} | {receipt['theorem_O0_self_test']} | "
+              f"{receipt['n_human_genes_total_90']} genes | {receipt['n_tcga_cohorts_o12']} TCGA cohorts | "
+              f"{receipt['n_animal_species_o7']} species | 8/8 300-DPI figures (SHA verified) | "
+              f"SHA={receipt['onco_script_sha256'][:16]}"
+          )
           EOF
