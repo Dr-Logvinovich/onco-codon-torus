@@ -1,0 +1,57 @@
+>Feature ref|NM_001228.5|
+1	2889	gene
+			gene	CASP8
+			gene_syn	ALPS2B
+			gene_syn	CAP4
+			gene_syn	Casp-8
+			gene_syn	FLICE
+			gene_syn	MACH
+			gene_syn	MCH5
+			gene_desc	caspase 8
+			db_xref	GeneID:841
+			db_xref	HGNC:HGNC:1509
+			db_xref	MIM:601763
+1	160	exon
+			inference	alignment:Splign:2.1.0
+161	257	exon
+			inference	alignment:Splign:2.1.0
+254	256	misc_feature
+			note	upstream in-frame stop codon
+258	588	exon
+			inference	alignment:Splign:2.1.0
+284	1774	CDS
+			product	caspase-8 isoform 1 precursor
+			product	caspase 8, apoptosis-related cysteine protease
+			product	FADD-homologous ICE/CED-3-like protease
+			product	MACH-alpha-1/2/3 protein
+			product	MACH-beta-1/2/3/4 protein
+			product	FADD-like ICE
+			product	apoptotic protease Mch-5
+			product	apoptotic cysteine protease
+			product	caspase 8, apoptosis-related cysteine peptidase
+			product	ICE-like apoptotic protease 5
+			product	MORT1-associated ced-3 homolog
+			EC_number	3.4.22.61
+			protein_id	ref|NP_001219.2|
+			note	isoform 1 precursor is encoded by transcript variant 1
+			db_xref	CCDS:CCDS42799.1
+589	684	exon
+			inference	alignment:Splign:2.1.0
+685	790	exon
+			inference	alignment:Splign:2.1.0
+791	929	exon
+			inference	alignment:Splign:2.1.0
+930	994	exon
+			inference	alignment:Splign:2.1.0
+995	1136	exon
+			inference	alignment:Splign:2.1.0
+1137	1638	exon
+			inference	alignment:Splign:2.1.0
+1639	2889	exon
+			inference	alignment:Splign:2.1.0
+2868	2873	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2889	2889	polyA_site
+			note	major polyA site
+

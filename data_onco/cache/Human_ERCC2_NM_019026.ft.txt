@@ -1,0 +1,61 @@
+>Feature ref|NM_019026.6|
+1	1912	gene
+			gene	TMCO1
+			gene_syn	CFSMR1
+			gene_syn	HP10122
+			gene_syn	PCIA3
+			gene_syn	PNAS-136
+			gene_syn	TMCC4
+			gene_desc	transmembrane and coiled-coil domains 1
+			db_xref	GeneID:54499
+			db_xref	HGNC:HGNC:18188
+			db_xref	MIM:614123
+1	187	exon
+			inference	alignment:Splign:2.1.0
+118	684	CDS
+			product	calcium load-activated calcium channel isoform a
+			product	transmembrane and coiled-coil domains 4
+			product	putative membrane protein
+			product	transmembrane and coiled-coil domain-containing protein 1
+			product	xenogeneic cross-immune protein PCIA3
+			product	CLAC channel
+			product	calcium load-activated calcium channel
+			product	Ca(2+) load-activated Ca(2+) channel
+			product	GEL complex subunit TMCO1
+			protein_id	ref|NP_061899.3|
+			note	isoform a is encoded by transcript variant 1
+			db_xref	CCDS:CCDS1251.3
+188	265	exon
+			inference	alignment:Splign:2.1.0
+266	325	exon
+			inference	alignment:Splign:2.1.0
+326	372	exon
+			inference	alignment:Splign:2.1.0
+373	440	exon
+			inference	alignment:Splign:2.1.0
+441	585	exon
+			inference	alignment:Splign:2.1.0
+586	1912	exon
+			inference	alignment:Splign:2.1.0
+1133	1138	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1166	1166	polyA_site
+			note	major polyA site
+1241	1246	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1264	1264	polyA_site
+1427	1432	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1437	1437	polyA_site
+1674	1679	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1696	1696	polyA_site
+1886	1891	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1912	1912	polyA_site
+

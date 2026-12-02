@@ -1,0 +1,55 @@
+>Feature ref|NM_006297.3|
+1	2052	gene
+			gene	XRCC1
+			gene_syn	RCC
+			gene_syn	SCAR26
+			gene_desc	X-ray repair cross complementing 1
+			db_xref	GeneID:7515
+			db_xref	HGNC:HGNC:12828
+			db_xref	MIM:194360
+1	120	exon
+			inference	alignment:Splign:2.1.0
+70	1971	CDS
+			product	DNA repair protein XRCC1
+			product	X-ray repair cross-complementing protein 1
+			product	X-ray repair complementing defective repair in Chinese hamster cells 1
+			protein_id	ref|NP_006288.2|
+			db_xref	CCDS:CCDS12624.1
+121	213	exon
+			inference	alignment:Splign:2.1.0
+214	324	exon
+			inference	alignment:Splign:2.1.0
+325	483	exon
+			inference	alignment:Splign:2.1.0
+484	558	exon
+			inference	alignment:Splign:2.1.0
+559	670	exon
+			inference	alignment:Splign:2.1.0
+671	780	exon
+			inference	alignment:Splign:2.1.0
+781	892	exon
+			inference	alignment:Splign:2.1.0
+893	1151	exon
+			inference	alignment:Splign:2.1.0
+1152	1268	exon
+			inference	alignment:Splign:2.1.0
+1269	1362	exon
+			inference	alignment:Splign:2.1.0
+1363	1495	exon
+			inference	alignment:Splign:2.1.0
+1496	1550	exon
+			inference	alignment:Splign:2.1.0
+1551	1690	exon
+			inference	alignment:Splign:2.1.0
+1691	1781	exon
+			inference	alignment:Splign:2.1.0
+1782	1857	exon
+			inference	alignment:Splign:2.1.0
+1858	2052	exon
+			inference	alignment:Splign:2.1.0
+2031	2036	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2052	2052	polyA_site
+			note	major polyA site
+

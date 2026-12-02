@@ -1,0 +1,42 @@
+>Feature ref|NM_002116.8|
+1	1535	gene
+			gene	HLA-A
+			gene_syn	HLAA
+			gene_desc	major histocompatibility complex, class I, A
+			db_xref	GeneID:3105
+			db_xref	HGNC:HGNC:4931
+			db_xref	MIM:142800
+1	95	exon
+			inference	alignment:Splign:2.1.0
+23	1120	CDS
+			product	HLA class I histocompatibility antigen, A alpha chain isoform A*03:01:01:01 precursor
+			product	HLA class I histocompatibility antigen, A-1 alpha chain
+			product	MHC class I antigen HLA-A heavy chain
+			product	leukocyte antigen class I-A
+			protein_id	ref|NP_002107.3|
+			note	isoform A*03:01:01:01 precursor is encoded by transcript variant 1 (A*03:01:01:01)
+			db_xref	CCDS:CCDS34373.1
+96	365	exon
+			inference	alignment:Splign:2.1.0
+366	641	exon
+			inference	alignment:Splign:2.1.0
+642	917	exon
+			inference	alignment:Splign:2.1.0
+918	1034	exon
+			inference	alignment:Splign:2.1.0
+1035	1067	exon
+			inference	alignment:Splign:2.1.0
+1068	1115	exon
+			inference	alignment:Splign:2.1.0
+1116	1535	exon
+			inference	alignment:Splign:2.1.0
+1414	1419	regulatory
+			note	hexamer: ATTAAA
+			regulatory_class	polyA_signal_sequence
+1438	1438	polyA_site
+			note	major polyA site
+1515	1520	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1535	1535	polyA_site
+

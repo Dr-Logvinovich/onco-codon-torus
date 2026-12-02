@@ -1,0 +1,76 @@
+>Feature ref|NM_002227.4|
+1	5092	gene
+			gene	JAK1
+			gene_syn	AIIDE
+			gene_syn	JAK1A
+			gene_syn	JAK1B
+			gene_syn	JTK3
+			gene_desc	Janus kinase 1
+			db_xref	GeneID:3716
+			db_xref	HGNC:HGNC:6190
+			db_xref	MIM:147795
+1	217	exon
+			inference	alignment:Splign:2.1.0
+218	300	exon
+			inference	alignment:Splign:2.1.0
+292	294	misc_feature
+			note	upstream in-frame stop codon
+295	3759	CDS
+			product	tyrosine-protein kinase JAK1 isoform 1
+			product	tyrosine-protein kinase JAK1
+			EC_number	2.7.10.2
+			protein_id	ref|NP_002218.2|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS41346.1
+301	499	exon
+			inference	alignment:Splign:2.1.0
+500	623	exon
+			inference	alignment:Splign:2.1.0
+624	777	exon
+			inference	alignment:Splign:2.1.0
+778	941	exon
+			inference	alignment:Splign:2.1.0
+942	1284	exon
+			inference	alignment:Splign:2.1.0
+1285	1470	exon
+			inference	alignment:Splign:2.1.0
+1471	1628	exon
+			inference	alignment:Splign:2.1.0
+1629	1752	exon
+			inference	alignment:Splign:2.1.0
+1753	1942	exon
+			inference	alignment:Splign:2.1.0
+1943	2049	exon
+			inference	alignment:Splign:2.1.0
+2050	2193	exon
+			inference	alignment:Splign:2.1.0
+2194	2281	exon
+			inference	alignment:Splign:2.1.0
+2282	2409	exon
+			inference	alignment:Splign:2.1.0
+2410	2545	exon
+			inference	alignment:Splign:2.1.0
+2546	2697	exon
+			inference	alignment:Splign:2.1.0
+2698	2848	exon
+			inference	alignment:Splign:2.1.0
+2849	2943	exon
+			inference	alignment:Splign:2.1.0
+2944	3136	exon
+			inference	alignment:Splign:2.1.0
+3137	3261	exon
+			inference	alignment:Splign:2.1.0
+3262	3434	exon
+			inference	alignment:Splign:2.1.0
+3435	3552	exon
+			inference	alignment:Splign:2.1.0
+3553	3663	exon
+			inference	alignment:Splign:2.1.0
+3664	5092	exon
+			inference	alignment:Splign:2.1.0
+5071	5076	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+5092	5092	polyA_site
+			note	major polyA site
+

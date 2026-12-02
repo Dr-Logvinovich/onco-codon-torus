@@ -1,0 +1,46 @@
+>Feature ref|NM_005514.8|
+1	1536	gene
+			gene	HLA-B
+			gene_syn	AS
+			gene_syn	B-4901
+			gene_syn	HLAB
+			gene_desc	major histocompatibility complex, class I, B
+			db_xref	GeneID:3106
+			db_xref	HGNC:HGNC:4932
+			db_xref	MIM:142830
+1	94	exon
+			inference	alignment:Splign:2.1.0
+22	1110	CDS
+			product	major histocompatibility complex, class I, B precursor
+			product	HLA class I histocompatibility antigen, B alpha chain
+			product	MHC HLA-B cell surface glycoprotein
+			product	MHC class I antigen HLA-B heavy chain
+			product	MHC HLA-B transmembrane glycoprotein
+			product	MHC class I antigen SHCHA
+			product	leukocyte antigen class I-B
+			product	MHC class I molecule
+			product	MHC class 1 antigen
+			product	HLA class I antigen HLA-B
+			product	MHC class I antigen HLA-B alpha chain
+			protein_id	ref|NP_005505.2|
+			db_xref	CCDS:CCDS34394.1
+95	364	exon
+			inference	alignment:Splign:2.1.0
+365	640	exon
+			inference	alignment:Splign:2.1.0
+641	916	exon
+			inference	alignment:Splign:2.1.0
+917	1033	exon
+			inference	alignment:Splign:2.1.0
+1034	1066	exon
+			inference	alignment:Splign:2.1.0
+1067	1114	exon
+			inference	alignment:Splign:2.1.0
+1115	1536	exon
+			inference	alignment:Splign:2.1.0
+1514	1519	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1536	1536	polyA_site
+			note	major polyA site
+

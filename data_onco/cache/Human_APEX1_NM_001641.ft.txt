@@ -1,0 +1,47 @@
+>Feature ref|NM_001641.4|
+1	1453	gene
+			gene	APEX1
+			gene_syn	APE
+			gene_syn	APE1
+			gene_syn	APEN
+			gene_syn	APEX
+			gene_syn	APX
+			gene_syn	HAP1
+			gene_syn	REF1
+			gene_desc	apurinic/apyrimidinic endodeoxyribonuclease 1
+			db_xref	GeneID:328
+			db_xref	HGNC:HGNC:587
+			db_xref	MIM:107748
+1	169	exon
+			inference	alignment:Splign:2.1.0
+166	168	misc_feature
+			note	upstream in-frame stop codon
+170	295	exon
+			inference	alignment:Splign:2.1.0
+238	1194	CDS
+			product	DNA repair nuclease/redox regulator APEX1
+			product	AP endonuclease class I
+			product	deoxyribonuclease (apurinic or apyrimidinic)
+			product	AP lyase
+			product	DNA-(apurinic or apyrimidinic site) lyase
+			product	apurinic/apyrimidinic (abasic) endonuclease
+			product	protein REF-1
+			product	apurinic-apyrimidinic endonuclease 1
+			product	redox factor-1
+			product	APEX nuclease (multifunctional DNA repair enzyme) 1
+			product	DNA-(apurinic or apyrimidinic site) endonuclease
+			EC_number	3.1.11.2
+			protein_id	ref|NP_001632.2|
+			db_xref	CCDS:CCDS9550.1
+296	483	exon
+			inference	alignment:Splign:2.1.0
+484	676	exon
+			inference	alignment:Splign:2.1.0
+677	1453	exon
+			inference	alignment:Splign:2.1.0
+1434	1439	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1453	1453	polyA_site
+			note	major polyA site
+

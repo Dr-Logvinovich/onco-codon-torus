@@ -1,0 +1,30 @@
+>Feature ref|NM_004048.4|
+1	943	gene
+			gene	B2M
+			gene_syn	AMYLD6
+			gene_syn	IMD43
+			gene_syn	MHC1D4
+			gene_desc	beta-2-microglobulin
+			db_xref	GeneID:567
+			db_xref	HGNC:HGNC:914
+			db_xref	MIM:109700
+1	97	exon
+			inference	alignment:Splign:2.1.0
+31	390	CDS
+			product	beta-2-microglobulin precursor
+			product	beta-2-microglobin
+			product	beta chain of MHC class I molecules
+			protein_id	ref|NP_004039.1|
+			db_xref	CCDS:CCDS10113.1
+98	376	exon
+			inference	alignment:Splign:2.1.0
+377	404	exon
+			inference	alignment:Splign:2.1.0
+405	943	exon
+			inference	alignment:Splign:2.1.0
+925	930	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+943	943	polyA_site
+			note	major polyA site
+

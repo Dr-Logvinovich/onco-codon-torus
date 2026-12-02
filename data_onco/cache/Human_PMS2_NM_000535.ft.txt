@@ -1,0 +1,70 @@
+>Feature ref|NM_000535.7|
+1	5093	gene
+			gene	PMS2
+			gene_syn	HNPCC4
+			gene_syn	LYNCH4
+			gene_syn	MLH4
+			gene_syn	MMRCS4
+			gene_syn	PMS-2
+			gene_syn	PMSL2
+			gene_desc	PMS1 homolog 2, mismatch repair system component
+			db_xref	GeneID:5395
+			db_xref	HGNC:HGNC:9122
+			db_xref	MIM:600259
+1	53	exon
+			inference	alignment:Splign:2.1.0
+31	2619	CDS
+			product	mismatch repair endonuclease PMS2 isoform a
+			product	mismatch repair endonuclease PMS2
+			product	PMS1 protein homolog 2
+			product	DNA mismatch repair protein PMS2
+			product	PMS2 postmeiotic segregation increased 2
+			product	PMS1 homolog 2, mismatch repair protein
+			protein_id	ref|NP_000526.2|
+			note	isoform a is encoded by transcript variant 1
+			db_xref	CCDS:CCDS5343.1
+54	193	exon
+			inference	alignment:Splign:2.1.0
+194	280	exon
+			inference	alignment:Splign:2.1.0
+281	383	exon
+			inference	alignment:Splign:2.1.0
+384	567	exon
+			inference	alignment:Splign:2.1.0
+568	735	exon
+			inference	alignment:Splign:2.1.0
+736	833	exon
+			inference	alignment:Splign:2.1.0
+834	933	exon
+			inference	alignment:Splign:2.1.0
+934	1018	exon
+			inference	alignment:Splign:2.1.0
+1019	1174	exon
+			inference	alignment:Splign:2.1.0
+1175	2036	exon
+			inference	alignment:Splign:2.1.0
+2037	2204	exon
+			inference	alignment:Splign:2.1.0
+2205	2305	exon
+			inference	alignment:Splign:2.1.0
+2306	2475	exon
+			inference	alignment:Splign:2.1.0
+2476	5093	exon
+			inference	alignment:Splign:2.1.0
+2728	2733	regulatory
+			note	hexamer: AATACA
+			regulatory_class	polyA_signal_sequence
+2751	2751	polyA_site
+			note	major polyA site
+2777	2777	polyA_site
+			note	major polyA site
+4846	4851	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+4868	4868	polyA_site
+5064	5069	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+5093	5093	polyA_site
+			note	major polyA site
+

@@ -1,0 +1,128 @@
+>Feature ref|NM_001184.4|
+1	8158	gene
+			gene	ATR
+			gene_syn	FCTCS
+			gene_syn	FRP1
+			gene_syn	MEC1
+			gene_syn	SCKL
+			gene_syn	SCKL1
+			gene_desc	ATR checkpoint kinase
+			db_xref	GeneID:545
+			db_xref	HGNC:HGNC:882
+			db_xref	MIM:601215
+1	88	exon
+			inference	alignment:Splign:2.1.0
+6	8	misc_feature
+			note	upstream in-frame stop codon
+30	7964	CDS
+			product	serine/threonine-protein kinase ATR isoform 1
+			product	MEC1, mitosis entry checkpoint 1, homolog
+			product	FRAP-related protein-1
+			product	ataxia telangiectasia and Rad3-related protein
+			product	ATR serine/threonine kinase
+			EC_number	2.7.11.1
+			protein_id	ref|NP_001175.2|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS3124.1
+89	180	exon
+			inference	alignment:Splign:2.1.0
+181	321	exon
+			inference	alignment:Splign:2.1.0
+322	1199	exon
+			inference	alignment:Splign:2.1.0
+1200	1378	exon
+			inference	alignment:Splign:2.1.0
+1379	1570	exon
+			inference	alignment:Splign:2.1.0
+1571	1761	exon
+			inference	alignment:Splign:2.1.0
+1762	1914	exon
+			inference	alignment:Splign:2.1.0
+1915	2107	exon
+			inference	alignment:Splign:2.1.0
+2108	2370	exon
+			inference	alignment:Splign:2.1.0
+2371	2561	exon
+			inference	alignment:Splign:2.1.0
+2562	2662	exon
+			inference	alignment:Splign:2.1.0
+2663	2834	exon
+			inference	alignment:Splign:2.1.0
+2835	3005	exon
+			inference	alignment:Splign:2.1.0
+3006	3200	exon
+			inference	alignment:Splign:2.1.0
+3201	3386	exon
+			inference	alignment:Splign:2.1.0
+3387	3479	exon
+			inference	alignment:Splign:2.1.0
+3480	3610	exon
+			inference	alignment:Splign:2.1.0
+3611	3754	exon
+			inference	alignment:Splign:2.1.0
+3755	3848	exon
+			inference	alignment:Splign:2.1.0
+3849	3974	exon
+			inference	alignment:Splign:2.1.0
+3975	4181	exon
+			inference	alignment:Splign:2.1.0
+4182	4295	exon
+			inference	alignment:Splign:2.1.0
+4296	4411	exon
+			inference	alignment:Splign:2.1.0
+4412	4532	exon
+			inference	alignment:Splign:2.1.0
+4533	4670	exon
+			inference	alignment:Splign:2.1.0
+4671	4881	exon
+			inference	alignment:Splign:2.1.0
+4882	5060	exon
+			inference	alignment:Splign:2.1.0
+5061	5225	exon
+			inference	alignment:Splign:2.1.0
+5226	5317	exon
+			inference	alignment:Splign:2.1.0
+5318	5409	exon
+			inference	alignment:Splign:2.1.0
+5410	5587	exon
+			inference	alignment:Splign:2.1.0
+5588	5767	exon
+			inference	alignment:Splign:2.1.0
+5768	5927	exon
+			inference	alignment:Splign:2.1.0
+5928	6107	exon
+			inference	alignment:Splign:2.1.0
+6108	6250	exon
+			inference	alignment:Splign:2.1.0
+6251	6348	exon
+			inference	alignment:Splign:2.1.0
+6349	6581	exon
+			inference	alignment:Splign:2.1.0
+6582	6716	exon
+			inference	alignment:Splign:2.1.0
+6717	6926	exon
+			inference	alignment:Splign:2.1.0
+6927	7070	exon
+			inference	alignment:Splign:2.1.0
+7071	7221	exon
+			inference	alignment:Splign:2.1.0
+7222	7378	exon
+			inference	alignment:Splign:2.1.0
+7379	7532	exon
+			inference	alignment:Splign:2.1.0
+7533	7684	exon
+			inference	alignment:Splign:2.1.0
+7685	7790	exon
+			inference	alignment:Splign:2.1.0
+7791	8158	exon
+			inference	alignment:Splign:2.1.0
+8056	8061	regulatory
+			note	hexamer: CATAAA
+			regulatory_class	polyA_signal_sequence
+8077	8077	polyA_site
+			note	major polyA site
+8137	8142	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+8158	8158	polyA_site
+

@@ -1,0 +1,51 @@
+>Feature ref|NM_004343.4|
+1	1901	gene
+			gene	CALR
+			gene_syn	CALR1
+			gene_syn	cC1qR
+			gene_syn	CRT
+			gene_syn	HEL-S-99n
+			gene_syn	RO
+			gene_syn	SSA
+			gene_desc	calreticulin
+			db_xref	GeneID:811
+			db_xref	HGNC:HGNC:1455
+			db_xref	MIM:109091
+1	162	exon
+			inference	alignment:Splign:2.1.0
+36	38	misc_feature
+			note	upstream in-frame stop codon
+72	1325	CDS
+			product	calreticulin precursor
+			product	Sicca syndrome antigen A (autoantigen Ro; calreticulin)
+			product	CRP55
+			product	ERp60
+			product	HACBP
+			product	grp60
+			product	calregulin
+			product	endoplasmic reticulum resident protein 60
+			product	epididymis secretory sperm binding protein Li 99n
+			protein_id	ref|NP_004334.1|
+			db_xref	CCDS:CCDS12288.1
+163	264	exon
+			inference	alignment:Splign:2.1.0
+265	468	exon
+			inference	alignment:Splign:2.1.0
+469	563	exon
+			inference	alignment:Splign:2.1.0
+564	773	exon
+			inference	alignment:Splign:2.1.0
+774	887	exon
+			inference	alignment:Splign:2.1.0
+888	1031	exon
+			inference	alignment:Splign:2.1.0
+1032	1124	exon
+			inference	alignment:Splign:2.1.0
+1125	1901	exon
+			inference	alignment:Splign:2.1.0
+1885	1890	regulatory
+			note	hexamer: ATTAAA
+			regulatory_class	polyA_signal_sequence
+1901	1901	polyA_site
+			note	major polyA site
+

@@ -1,0 +1,44 @@
+>Feature ref|NM_002117.6|
+1	1542	gene
+			gene	HLA-C
+			gene_syn	D6S204
+			gene_syn	HLA-JY3
+			gene_syn	HLAC
+			gene_syn	HLC-C
+			gene_syn	MHC
+			gene_syn	PSORS1
+			gene_desc	major histocompatibility complex, class I, C
+			db_xref	GeneID:3107
+			db_xref	HGNC:HGNC:4933
+			db_xref	MIM:142840
+1	94	exon
+			inference	alignment:Splign:2.1.0
+22	1122	CDS
+			product	HLA class I histocompatibility antigen, C alpha chain precursor
+			product	HLA class I histocompatibility antigen, C alpha chain
+			product	MHC class I antigen heavy chain HLA-C
+			product	major histocompatibility antigen HLA-C
+			product	human leukocyte antigen-C alpha chain
+			product	HLA-C antigen
+			protein_id	ref|NP_002108.4|
+			db_xref	CCDS:CCDS34393.1
+95	364	exon
+			inference	alignment:Splign:2.1.0
+365	640	exon
+			inference	alignment:Splign:2.1.0
+641	916	exon
+			inference	alignment:Splign:2.1.0
+917	1036	exon
+			inference	alignment:Splign:2.1.0
+1037	1069	exon
+			inference	alignment:Splign:2.1.0
+1070	1117	exon
+			inference	alignment:Splign:2.1.0
+1118	1542	exon
+			inference	alignment:Splign:2.1.0
+1517	1522	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1542	1542	polyA_site
+			note	major polyA site
+

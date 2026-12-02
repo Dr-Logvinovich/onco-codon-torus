@@ -1,0 +1,45 @@
+>Feature ref|NM_000416.3|
+1	2074	gene
+			gene	IFNGR1
+			gene_syn	CD119
+			gene_syn	IFNGR
+			gene_syn	IMD27A
+			gene_syn	IMD27B
+			gene_desc	interferon gamma receptor 1
+			db_xref	GeneID:3459
+			db_xref	HGNC:HGNC:5439
+			db_xref	MIM:107470
+1	143	exon
+			inference	alignment:Splign:2.1.0
+59	1528	CDS
+			product	interferon gamma receptor 1 isoform 1 precursor
+			product	antiviral protein, type 2
+			product	CD119 antigen
+			product	AVP, type 2
+			product	interferon-gamma receptor alpha chain
+			product	immune interferon receptor 1
+			product	IFN-gamma-R-alpha
+			product	CDw119
+			product	IFN-gamma-R1
+			product	IFN-gamma receptor 1
+			protein_id	ref|NP_000407.1|
+			note	isoform 1 precursor is encoded by transcript variant 1
+			db_xref	CCDS:CCDS5185.1
+144	258	exon
+			inference	alignment:Splign:2.1.0
+259	431	exon
+			inference	alignment:Splign:2.1.0
+432	604	exon
+			inference	alignment:Splign:2.1.0
+605	791	exon
+			inference	alignment:Splign:2.1.0
+792	919	exon
+			inference	alignment:Splign:2.1.0
+920	2074	exon
+			inference	alignment:Splign:2.1.0
+2055	2060	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2074	2074	polyA_site
+			note	major polyA site
+

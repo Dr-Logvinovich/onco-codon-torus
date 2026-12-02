@@ -1,0 +1,58 @@
+>Feature ref|NM_012222.3|
+1	1891	gene
+			gene	MUTYH
+			gene_syn	MYH
+			gene_desc	mutY DNA glycosylase
+			db_xref	GeneID:4595
+			db_xref	HGNC:HGNC:7527
+			db_xref	MIM:604933
+1	222	exon
+			inference	alignment:Splign:2.1.0
+109	111	misc_feature
+			note	upstream in-frame stop codon
+187	1827	CDS
+			product	adenine DNA glycosylase isoform 1
+			product	A/G-specific adenine DNA glycosylase
+			product	mutY-like protein
+			product	adenine DNA glycosylase
+			product	mutY homolog
+			EC_number	3.2.2.31
+			protein_id	ref|NP_036354.1|
+			note	isoform 1 is encoded by transcript variant alpha1
+			db_xref	CCDS:CCDS520.1
+223	343	exon
+			inference	alignment:Splign:2.1.0
+344	525	exon
+			inference	alignment:Splign:2.1.0
+526	565	exon
+			inference	alignment:Splign:2.1.0
+566	639	exon
+			inference	alignment:Splign:2.1.0
+640	681	exon
+			inference	alignment:Splign:2.1.0
+682	753	exon
+			inference	alignment:Splign:2.1.0
+754	867	exon
+			inference	alignment:Splign:2.1.0
+868	965	exon
+			inference	alignment:Splign:2.1.0
+966	1110	exon
+			inference	alignment:Splign:2.1.0
+1111	1174	exon
+			inference	alignment:Splign:2.1.0
+1175	1363	exon
+			inference	alignment:Splign:2.1.0
+1364	1500	exon
+			inference	alignment:Splign:2.1.0
+1501	1653	exon
+			inference	alignment:Splign:2.1.0
+1654	1695	exon
+			inference	alignment:Splign:2.1.0
+1696	1891	exon
+			inference	alignment:Splign:2.1.0
+1867	1872	regulatory
+			note	hexamer: AGTAAA
+			regulatory_class	polyA_signal_sequence
+1891	1891	polyA_site
+			note	major polyA site
+

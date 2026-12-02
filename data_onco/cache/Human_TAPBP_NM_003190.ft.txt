@@ -1,0 +1,44 @@
+>Feature ref|NM_003190.5|
+1	3450	gene
+			gene	TAPBP
+			gene_syn	MHC1D3
+			gene_syn	NGS17
+			gene_syn	TAPA
+			gene_syn	TPN
+			gene_syn	TPSN
+			gene_desc	TAP binding protein
+			db_xref	GeneID:6892
+			db_xref	HGNC:HGNC:11566
+			db_xref	MIM:601962
+1	74	exon
+			inference	alignment:Splign:2.1.0
+20	22	misc_feature
+			note	upstream in-frame stop codon
+38	1384	CDS
+			product	tapasin isoform 1 precursor
+			product	TAP-associated protein
+			product	NGS-17
+			product	TAP binding protein (tapasin)
+			protein_id	ref|NP_003181.3|
+			note	isoform 1 precursor is encoded by transcript variant 1
+			db_xref	CCDS:CCDS34426.1
+75	245	exon
+			inference	alignment:Splign:2.1.0
+246	506	exon
+			inference	alignment:Splign:2.1.0
+507	905	exon
+			inference	alignment:Splign:2.1.0
+906	1247	exon
+			inference	alignment:Splign:2.1.0
+1248	1337	exon
+			inference	alignment:Splign:2.1.0
+1338	1372	exon
+			inference	alignment:Splign:2.1.0
+1373	3450	exon
+			inference	alignment:Splign:2.1.0
+3423	3428	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+3450	3450	polyA_site
+			note	major polyA site
+

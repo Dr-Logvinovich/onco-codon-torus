@@ -1,0 +1,85 @@
+>Feature ref|NM_002691.4|
+1	3436	gene
+			gene	POLD1
+			gene_syn	CDC2
+			gene_syn	CRCS10
+			gene_syn	IMD120
+			gene_syn	MDPL
+			gene_syn	POLD
+			gene_desc	DNA polymerase delta 1, catalytic subunit
+			db_xref	GeneID:5424
+			db_xref	HGNC:HGNC:9175
+			db_xref	MIM:174761
+1	44	exon
+			inference	alignment:Splign:2.1.0
+37	39	misc_feature
+			note	upstream in-frame stop codon
+45	247	exon
+			inference	alignment:Splign:2.1.0
+46	3369	CDS
+			product	DNA polymerase delta catalytic subunit isoform 1
+			product	CDC2 homolog
+			product	DNA polymerase subunit delta p125
+			product	3'-5' exodeoxyribonuclease
+			product	polymerase (DNA directed), delta 1, catalytic subunit 125kDa
+			product	polymerase (DNA) delta 1, catalytic subunit
+			EC_number	2.7.7.7
+			protein_id	ref|NP_002682.2|
+			note	isoform 1 is encoded by transcript variant 2
+			db_xref	CCDS:CCDS12795.1
+248	361	exon
+			inference	alignment:Splign:2.1.0
+362	508	exon
+			inference	alignment:Splign:2.1.0
+509	634	exon
+			inference	alignment:Splign:2.1.0
+635	803	exon
+			inference	alignment:Splign:2.1.0
+804	885	exon
+			inference	alignment:Splign:2.1.0
+886	1015	exon
+			inference	alignment:Splign:2.1.0
+1016	1182	exon
+			inference	alignment:Splign:2.1.0
+1183	1287	exon
+			inference	alignment:Splign:2.1.0
+1288	1428	exon
+			inference	alignment:Splign:2.1.0
+1429	1539	exon
+			inference	alignment:Splign:2.1.0
+1540	1731	exon
+			inference	alignment:Splign:2.1.0
+1732	1820	exon
+			inference	alignment:Splign:2.1.0
+1821	1937	exon
+			inference	alignment:Splign:2.1.0
+1938	2051	exon
+			inference	alignment:Splign:2.1.0
+2052	2199	exon
+			inference	alignment:Splign:2.1.0
+2200	2295	exon
+			inference	alignment:Splign:2.1.0
+2296	2433	exon
+			inference	alignment:Splign:2.1.0
+2434	2609	exon
+			inference	alignment:Splign:2.1.0
+2610	2762	exon
+			inference	alignment:Splign:2.1.0
+2763	2865	exon
+			inference	alignment:Splign:2.1.0
+2866	2998	exon
+			inference	alignment:Splign:2.1.0
+2999	3112	exon
+			inference	alignment:Splign:2.1.0
+3113	3165	exon
+			inference	alignment:Splign:2.1.0
+3166	3263	exon
+			inference	alignment:Splign:2.1.0
+3264	3436	exon
+			inference	alignment:Splign:2.1.0
+3414	3419	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+3436	3436	polyA_site
+			note	major polyA site
+

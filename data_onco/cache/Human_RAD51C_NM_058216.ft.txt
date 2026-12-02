@@ -1,0 +1,47 @@
+>Feature ref|NM_058216.3|
+1	2562	gene
+			gene	RAD51C
+			gene_syn	BROVCA3
+			gene_syn	FANCO
+			gene_syn	R51H3
+			gene_syn	RAD51L2
+			gene_desc	RAD51 paralog C
+			db_xref	GeneID:5889
+			db_xref	HGNC:HGNC:9820
+			db_xref	MIM:602774
+1	187	exon
+			inference	alignment:Splign:2.1.0
+43	1173	CDS
+			product	DNA repair protein RAD51 homolog 3 isoform 1
+			product	yeast RAD51 homolog 3
+			product	DNA repair protein RAD51 homolog 3
+			product	RAD51-like protein 2
+			protein_id	ref|NP_478123.1|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS11611.1
+188	446	exon
+			inference	alignment:Splign:2.1.0
+447	613	exon
+			inference	alignment:Splign:2.1.0
+614	747	exon
+			inference	alignment:Splign:2.1.0
+748	879	exon
+			inference	alignment:Splign:2.1.0
+880	946	exon
+			inference	alignment:Splign:2.1.0
+947	1007	exon
+			inference	alignment:Splign:2.1.0
+1008	1068	exon
+			inference	alignment:Splign:2.1.0
+1069	2562	exon
+			inference	alignment:Splign:2.1.0
+1257	1262	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1282	1282	polyA_site
+			note	major polyA site
+2539	2544	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2562	2562	polyA_site
+

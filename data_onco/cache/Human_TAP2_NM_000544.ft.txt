@@ -1,0 +1,65 @@
+>Feature ref|NM_000544.3|
+1	5679	gene
+			gene	TAP2
+			gene_syn	ABC18
+			gene_syn	ABCB3
+			gene_syn	APT2
+			gene_syn	D6S217E
+			gene_syn	MHC1D2
+			gene_syn	PSF-2
+			gene_syn	PSF2
+			gene_syn	RING11
+			gene_desc	transporter 2, ATP binding cassette subfamily B member
+			db_xref	GeneID:6891
+			db_xref	HGNC:HGNC:44
+			db_xref	MIM:170261
+1	118	exon
+			inference	alignment:Splign:2.1.0
+117	119	misc_feature
+			note	upstream in-frame stop codon
+119	615	exon
+			inference	alignment:Splign:2.1.0
+123	2234	CDS
+			product	antigen peptide transporter 2 isoform 1
+			product	antigen peptide transporter 2
+			product	peptide supply factor 2
+			product	peptide transporter PSF2
+			product	ABC transporter, MHC 2
+			product	ATP-binding cassette, sub-family B (MDR/TAP), member 3
+			product	transporter 2, ABC (ATP binding cassette)
+			product	really interesting new gene 11 protein
+			product	peptide transporter involved in antigen processing 2
+			product	transporter 2, ATP-binding cassette, sub-family B (MDR/TAP)
+			EC_number	7.4.2.14
+			protein_id	ref|NP_000535.3|
+			note	isoform 1 is encoded by transcript variant 1, B allele
+616	730	exon
+			inference	alignment:Splign:2.1.0
+731	861	exon
+			inference	alignment:Splign:2.1.0
+862	1067	exon
+			inference	alignment:Splign:2.1.0
+1068	1265	exon
+			inference	alignment:Splign:2.1.0
+1266	1394	exon
+			inference	alignment:Splign:2.1.0
+1395	1583	exon
+			inference	alignment:Splign:2.1.0
+1584	1757	exon
+			inference	alignment:Splign:2.1.0
+1758	1917	exon
+			inference	alignment:Splign:2.1.0
+1918	2054	exon
+			inference	alignment:Splign:2.1.0
+2055	5679	exon
+			inference	alignment:Splign:2.1.0
+2181	2183	misc_feature
+			note	an allele exists in which this codon (cag) is tag, a stop codon.
+2600	2600	polyA_site
+			evidence	experimental
+5645	5650	regulatory
+			regulatory_class	polyA_signal_sequence
+5669	5669	polyA_site
+			evidence	experimental
+5679	5679	polyA_site
+

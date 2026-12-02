@@ -1,0 +1,64 @@
+>Feature ref|NM_000593.6|
+1	2685	gene
+			gene	TAP1
+			gene_syn	ABC17
+			gene_syn	ABCB2
+			gene_syn	APT1
+			gene_syn	D6S114E
+			gene_syn	MHC1D1
+			gene_syn	PSF-1
+			gene_syn	PSF1
+			gene_syn	RING4
+			gene_syn	TAP1*0102N
+			gene_syn	TAP1N
+			gene_desc	transporter 1, ATP binding cassette subfamily B member
+			db_xref	GeneID:6890
+			db_xref	HGNC:HGNC:43
+			db_xref	MIM:170260
+1	666	exon
+			inference	alignment:Splign:2.1.0
+69	2315	CDS
+			product	antigen peptide transporter 1 isoform 1
+			product	antigen peptide transporter 1
+			product	transporter, ATP-binding cassette, major histocompatibility complex, 1
+			product	ABC transporter, MHC 1
+			product	peptide supply factor 1
+			product	ATP-binding cassette, sub-family B (MDR/TAP), member 2
+			product	transporter 1, ATP-binding cassette, sub-family B (MDR/TAP)
+			product	transporter associated with antigen processing
+			product	peptide transporter PSF1
+			product	peptide transporter TAP1
+			product	really interesting new gene 4 protein
+			product	ATP-binding cassette sub-family B member 2
+			product	peptide transporter involved in antigen processing 1
+			product	transporter 1 ATP-binding cassette sub-family B
+			EC_number	7.4.2.14
+			protein_id	ref|NP_000584.3|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS4758.2
+667	781	exon
+			inference	alignment:Splign:2.1.0
+782	912	exon
+			inference	alignment:Splign:2.1.0
+913	1118	exon
+			inference	alignment:Splign:2.1.0
+1119	1316	exon
+			inference	alignment:Splign:2.1.0
+1317	1445	exon
+			inference	alignment:Splign:2.1.0
+1446	1634	exon
+			inference	alignment:Splign:2.1.0
+1635	1808	exon
+			inference	alignment:Splign:2.1.0
+1809	1971	exon
+			inference	alignment:Splign:2.1.0
+1972	2108	exon
+			inference	alignment:Splign:2.1.0
+2109	2685	exon
+			inference	alignment:Splign:2.1.0
+2666	2671	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2685	2685	polyA_site
+			note	major polyA site
+

@@ -1,0 +1,42 @@
+>Feature ref|NM_005534.4|
+1	1699	gene
+			gene	IFNGR2
+			gene_syn	AF-1
+			gene_syn	IFGR2
+			gene_syn	IFNGT1
+			gene_syn	IMD28
+			gene_desc	interferon gamma receptor 2
+			db_xref	GeneID:3460
+			db_xref	HGNC:HGNC:5440
+			db_xref	MIM:147569
+1	204	exon
+			inference	alignment:Splign:2.1.0
+132	1145	CDS
+			product	interferon gamma receptor 2 isoform 2 precursor
+			product	interferon gamma receptor accessory factor-1
+			product	interferon gamma receptor beta chain
+			product	IFN-gamma-R2
+			product	IFN-gamma receptor 2
+			product	interferon gamma transducer 1
+			product	IFN-gamma-R-beta
+			protein_id	ref|NP_005525.2|
+			note	isoform 2 precursor is encoded by transcript variant 2
+			db_xref	CCDS:CCDS33544.1
+205	337	exon
+			inference	alignment:Splign:2.1.0
+338	543	exon
+			inference	alignment:Splign:2.1.0
+544	692	exon
+			inference	alignment:Splign:2.1.0
+693	852	exon
+			inference	alignment:Splign:2.1.0
+853	1010	exon
+			inference	alignment:Splign:2.1.0
+1011	1699	exon
+			inference	alignment:Splign:2.1.0
+1668	1673	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1699	1699	polyA_site
+			note	major polyA site
+

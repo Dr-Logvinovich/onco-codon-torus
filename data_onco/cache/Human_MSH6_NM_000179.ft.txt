@@ -1,0 +1,52 @@
+>Feature ref|NM_000179.3|
+1	4265	gene
+			gene	MSH6
+			gene_syn	GTBP
+			gene_syn	GTMBP
+			gene_syn	HNPCC5
+			gene_syn	HSAP
+			gene_syn	LYNCH5
+			gene_syn	MMRCS3
+			gene_syn	MSH-6
+			gene_syn	p160
+			gene_desc	mutS homolog 6
+			db_xref	GeneID:2956
+			db_xref	HGNC:HGNC:7329
+			db_xref	MIM:600678
+1	349	exon
+			inference	alignment:Splign:2.1.0
+90	4172	CDS
+			product	DNA mismatch repair protein Msh6 isoform 1
+			product	G/T mismatch-binding protein
+			product	sperm-associated protein
+			product	DNA mismatch repair protein Msh6
+			product	mutS-alpha 160 kDa subunit
+			product	mutS protein homolog 6
+			product	mutS-like protein 6
+			protein_id	ref|NP_000170.1|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS1836.1
+350	546	exon
+			inference	alignment:Splign:2.1.0
+547	716	exon
+			inference	alignment:Splign:2.1.0
+717	3261	exon
+			inference	alignment:Splign:2.1.0
+3262	3527	exon
+			inference	alignment:Splign:2.1.0
+3528	3645	exon
+			inference	alignment:Splign:2.1.0
+3646	3735	exon
+			inference	alignment:Splign:2.1.0
+3736	3890	exon
+			inference	alignment:Splign:2.1.0
+3891	4090	exon
+			inference	alignment:Splign:2.1.0
+4091	4265	exon
+			inference	alignment:Splign:2.1.0
+4241	4246	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+4265	4265	polyA_site
+			note	major polyA site
+

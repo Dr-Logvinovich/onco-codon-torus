@@ -1,0 +1,117 @@
+>Feature ref|NC_001802.1|
+1	96	misc_feature
+			region	R
+			note	repeat; positions of RNA transcription initialization and polyadenylation
+73	78	regulatory
+			note	both 5' and 3' poly A signals are transcribed into RNA, but the 5' one is suppressed
+			regulatory_class	polyA_signal_sequence
+97	181	5'UTR
+182	199	primer_bind
+336	4642	gene
+			gene	gag-pol
+			locus_tag	HIV1gp1
+			db_xref	GeneID:155348
+336	1637	CDS
+1637	4642
+			product	Gag-Pol
+			product	Gag-Pol polyprotein
+			prot_note	fusion protein consisting of the viral structural proteins and enzymes; cleaved by the viral protease into individual mature proteins
+			protein_id	ref|NP_057849.4|
+			note	Pr160
+			ribosomal_slippage
+			exception	ribosomal slippage
+336	1838	gene
+			gene	gag
+			locus_tag	HIV1gp2
+			db_xref	GeneID:155030
+336	1838	CDS
+			product	Pr55(Gag)
+			protein_id	ref|NP_057850.1|
+4587	5165	gene
+			gene	vif
+			locus_tag	HIV1gp3
+			db_xref	GeneID:155459
+4587	5165	CDS
+			product	Vif
+			prot_desc	p23
+			prot_note	viral infectivity factor; viral accessory protein important for virus replication in vivo
+			protein_id	ref|NP_057851.1|
+5105	5396	gene
+			gene	vpr
+			locus_tag	HIV1gp4
+			db_xref	GeneID:155807
+5105	5319	CDS
+5321	5396
+			product	Vpr
+			prot_desc	p15
+			prot_note	viral protein R; viral accessory protein important for virus replication in vivo; involved in the nuclear import of the HIV-1 preintegration complex; induces G2 cell cycle arrest; influences mutation rates during viral DNA synthesis
+			protein_id	ref|NP_057852.2|
+			note	An artificial frameshift eliminating the orf-disrupting nucleotide at position 5320 is introduced to obtain the typical HIV-1 Vpr protein sequence. For this particular HIV-1 strain, HXB2, only a short (78 amino acid long) variant of the Vpr sequence can be obtained by translation of nucleotides 5105 through 5341 without the frameshift
+			exception	artificial frameshift
+5377	7970	gene
+			gene	tat
+			locus_tag	HIV1gp5
+			db_xref	GeneID:155871
+5377	5591	CDS
+7925	7970
+			product	Tat
+			prot_desc	p14
+			prot_note	transcriptional activator; viral regulatory protein required for virus replication; transactivates the viral LTR promoter through interactions with cellular transcription factors; associated with pathogenic effects of the virus
+			protein_id	ref|NP_057853.1|
+			note	the length of Tat varies depending on virus strain or clade
+5516	8199	gene
+			gene	rev
+			locus_tag	HIV1gp6
+			db_xref	GeneID:155908
+5516	5591	CDS
+7925	8199
+			product	Rev
+			prot_desc	p19
+			prot_note	regulator of expression of virion proteins; prevents splicing of viral RNA; shuttles unspliced viral RNA to the cytoplasm for expression of viral proteins and incorporation of full length viral genomic RNA into virions
+			protein_id	ref|NP_057854.1|
+5608	5856	gene
+			gene	vpu
+			locus_tag	HIV1gp7
+			db_xref	GeneID:155945
+5608	5856	CDS
+			product	Vpu
+			prot_desc	p16
+			prot_note	viral protein U; viral accessory protein important for virus replication in vivo; promotes degradation of CD4 and down-regulates cell surface expression of MHC class I proteins; helps mediate efficient virus particle release from infected cells; reported to induce apoptosis by suppressing the nuclear factor kappaB-dependent expression of antiapoptotic factors; may attenuate the level of Env precursor(gp160) biosynthesis
+			protein_id	ref|NP_057855.1|
+			note	Vpu and gp160 are translated from different reading frames of the same bicistronic mRNA
+5771	8341	gene
+			gene	env
+			locus_tag	HIV1gp8
+			db_xref	GeneID:155971
+5771	8341	CDS
+			product	Envelope surface glycoprotein gp160, precursor
+			prot_desc	gp160; envelope glycoprotein
+			prot_note	envelope polyprotein; cleaved by cellular proteases into mature proteins gp120 and gp41
+			protein_id	ref|NP_057856.1|
+7488	6919	gene
+			gene	asp
+			locus_tag	HIV1gp10
+			db_xref	GeneID:19424028
+7488	6919	CDS
+			product	Asp
+			prot_desc	minus-strand-encoded antisense protein of unknown function; region is highly conserved and likely analogous to the HTLV-1 encoded, HBZ, a nuclear basic region leucine zipper (b-ZIP) protein
+			protein_id	ref|YP_009028572.1|
+8343	8963	gene
+			gene	nef
+			locus_tag	HIV1gp9
+			db_xref	GeneID:156110
+8343	8963	CDS
+			product	Nef
+			prot_desc	p27
+			prot_note	negative factor; viral accessory protein; important for virus replication in vivo; determinant of HIV-1 pathogenesis; down-regulates cell surface CD4 and MHC class I molecules; enhances virus infectivity through~interactions with multiple cellular signaling proteins
+			transl_except	(pos:8712..8714,aa:Trp)
+			protein_id	ref|NP_057857.2|
+			note	This particular nucleotide sequence has a premature stop codon in place of a well-conserved tryptophan codon at position 8712-8714 that truncates the HIV1 Nef protein sequence to a 123 amino acids-long N-terminal portion (not shown).
+8631	9085	3'UTR
+9086	9181	misc_feature
+			region	R
+			note	repeat; positions of RNA transcription initialization and polyadenylation
+9158	9163	regulatory
+			note	both 5' and 3' poly A signals are transcribed into RNA, but the 5' one is suppressed
+			regulatory_class	polyA_signal_sequence
+

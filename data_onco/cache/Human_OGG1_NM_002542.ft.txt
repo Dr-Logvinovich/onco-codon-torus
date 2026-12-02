@@ -1,0 +1,46 @@
+>Feature ref|NM_002542.6|
+1	1630	gene
+			gene	OGG1
+			gene_syn	HMMH
+			gene_syn	HOGG1
+			gene_syn	MUTM
+			gene_syn	OGH1
+			gene_desc	8-oxoguanine DNA glycosylase
+			db_xref	GeneID:4968
+			db_xref	HGNC:HGNC:8125
+			db_xref	MIM:601982
+1	472	exon
+			inference	alignment:Splign:2.1.0
+18	18	misc_feature
+			note	major transcription initiation site
+213	215	misc_feature
+			note	upstream in-frame stop codon
+336	1373	CDS
+			product	N-glycosylase/DNA lyase isoform 1a
+			product	8-hydroxyguanine DNA glycosylase
+			product	DNA-apurinic or apyrimidinic site lyase
+			product	AP lyase
+			product	N-glycosylase/DNA lyase
+			product	OGG1 type 1f
+			EC_number	4.2.99.18
+			protein_id	ref|NP_002533.1|
+			note	isoform 1a is encoded by transcript variant 1a
+			db_xref	CCDS:CCDS2581.1
+473	720	exon
+			inference	alignment:Splign:2.1.0
+721	900	exon
+			inference	alignment:Splign:2.1.0
+901	1082	exon
+			inference	alignment:Splign:2.1.0
+1083	1233	exon
+			inference	alignment:Splign:2.1.0
+1234	1283	exon
+			inference	alignment:Splign:2.1.0
+1284	1630	exon
+			inference	alignment:Splign:2.1.0
+1608	1613	regulatory
+			note	hexamer: AATAGA
+			regulatory_class	polyA_signal_sequence
+1630	1630	polyA_site
+			note	major polyA site
+

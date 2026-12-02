@@ -1,0 +1,85 @@
+>Feature ref|NM_007315.4|
+1	4116	gene
+			gene	STAT1
+			gene_syn	CANDF7
+			gene_syn	IMD31A
+			gene_syn	IMD31B
+			gene_syn	IMD31C
+			gene_syn	ISGF-3
+			gene_syn	STAT91
+			gene_desc	signal transducer and activator of transcription 1
+			db_xref	GeneID:6772
+			db_xref	HGNC:HGNC:11362
+			db_xref	MIM:600555
+1	154	exon
+			inference	alignment:Splign:2.1.0
+155	308	exon
+			inference	alignment:Splign:2.1.0
+256	258	misc_feature
+			note	upstream in-frame stop codon
+309	437	exon
+			inference	alignment:Splign:2.1.0
+310	2562	CDS
+			product	signal transducer and activator of transcription 1-alpha/beta isoform alpha
+			product	transcription factor ISGF-3 components p91/p84
+			product	signal transducer and activator of transcription 1-alpha/beta
+			product	signal transducer and activator of transcription 1, 91kD
+			product	signal transducer and activator of transcription 1, 91kDa
+			protein_id	ref|NP_009330.1|
+			note	isoform alpha is encoded by transcript variant alpha
+			db_xref	CCDS:CCDS2309.1
+438	582	exon
+			inference	alignment:Splign:2.1.0
+583	681	exon
+			inference	alignment:Splign:2.1.0
+682	771	exon
+			inference	alignment:Splign:2.1.0
+772	850	exon
+			inference	alignment:Splign:2.1.0
+851	942	exon
+			inference	alignment:Splign:2.1.0
+943	1094	exon
+			inference	alignment:Splign:2.1.0
+1095	1253	exon
+			inference	alignment:Splign:2.1.0
+1254	1346	exon
+			inference	alignment:Splign:2.1.0
+1347	1406	exon
+			inference	alignment:Splign:2.1.0
+1407	1436	exon
+			inference	alignment:Splign:2.1.0
+1437	1530	exon
+			inference	alignment:Splign:2.1.0
+1531	1572	exon
+			inference	alignment:Splign:2.1.0
+1573	1656	exon
+			inference	alignment:Splign:2.1.0
+1657	1755	exon
+			inference	alignment:Splign:2.1.0
+1756	1891	exon
+			inference	alignment:Splign:2.1.0
+1892	1941	exon
+			inference	alignment:Splign:2.1.0
+1942	2036	exon
+			inference	alignment:Splign:2.1.0
+2037	2182	exon
+			inference	alignment:Splign:2.1.0
+2183	2368	exon
+			inference	alignment:Splign:2.1.0
+2369	2444	exon
+			inference	alignment:Splign:2.1.0
+2445	2547	exon
+			inference	alignment:Splign:2.1.0
+2548	4116	exon
+			inference	alignment:Splign:2.1.0
+3958	3963	regulatory
+			note	hexamer: AATATA
+			regulatory_class	polyA_signal_sequence
+3999	3999	polyA_site
+			note	major polyA site
+4095	4100	regulatory
+			note	hexamer: ATTAAA
+			regulatory_class	polyA_signal_sequence
+4116	4116	polyA_site
+			note	major polyA site
+

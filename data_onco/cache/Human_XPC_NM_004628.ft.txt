@@ -1,0 +1,57 @@
+>Feature ref|NM_004628.5|
+1	3650	gene
+			gene	XPC
+			gene_syn	p125
+			gene_syn	RAD4
+			gene_syn	XP3
+			gene_syn	XPCC
+			gene_desc	XPC complex subunit, DNA damage recognition and repair factor
+			db_xref	GeneID:7508
+			db_xref	HGNC:HGNC:12816
+			db_xref	MIM:613208
+1	136	exon
+			inference	alignment:Splign:2.1.0
+34	2856	CDS
+			product	DNA repair protein complementing XP-C cells isoform 1
+			product	DNA repair protein complementing XP-C cells
+			product	mutant xeroderma pigmentosum group C
+			product	xeroderma pigmentosum, complementation group C
+			protein_id	ref|NP_004619.3|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS46763.1
+137	332	exon
+			inference	alignment:Splign:2.1.0
+333	445	exon
+			inference	alignment:Splign:2.1.0
+446	569	exon
+			inference	alignment:Splign:2.1.0
+570	654	exon
+			inference	alignment:Splign:2.1.0
+655	812	exon
+			inference	alignment:Splign:2.1.0
+813	933	exon
+			inference	alignment:Splign:2.1.0
+934	1023	exon
+			inference	alignment:Splign:2.1.0
+1024	1905	exon
+			inference	alignment:Splign:2.1.0
+1906	2066	exon
+			inference	alignment:Splign:2.1.0
+2067	2148	exon
+			inference	alignment:Splign:2.1.0
+2149	2283	exon
+			inference	alignment:Splign:2.1.0
+2284	2453	exon
+			inference	alignment:Splign:2.1.0
+2454	2547	exon
+			inference	alignment:Splign:2.1.0
+2548	2637	exon
+			inference	alignment:Splign:2.1.0
+2638	3650	exon
+			inference	alignment:Splign:2.1.0
+3632	3637	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+3650	3650	polyA_site
+			note	major polyA site
+

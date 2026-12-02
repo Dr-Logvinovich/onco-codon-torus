@@ -1,0 +1,6002 @@
+[
+  {
+    "chr": "11",
+    "pos": 4545552,
+    "ref": "C",
+    "alt": "G",
+    "gene": "OR52M1",
+    "consequence": "missense_variant",
+    "aa_change": "A121G",
+    "flank11": "CATGGCTTTTG"
+  },
+  {
+    "chr": "5",
+    "pos": 138465902,
+    "ref": "G",
+    "alt": "C",
+    "gene": "EGR1",
+    "consequence": "missense_variant",
+    "aa_change": "Q47H",
+    "flank11": "CCCCAGTTCCT"
+  },
+  {
+    "chr": "2",
+    "pos": 196228205,
+    "ref": "C",
+    "alt": "A",
+    "gene": "HECW2",
+    "consequence": "stop_gained",
+    "aa_change": "E1272*",
+    "flank11": "GAGTTCTCTGG"
+  },
+  {
+    "chr": "8",
+    "pos": 133213114,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CCN4",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GGACCGCCCGA"
+  },
+  {
+    "chr": "12",
+    "pos": 108899407,
+    "ref": "T",
+    "alt": "G",
+    "gene": "DAO",
+    "consequence": "missense_variant",
+    "aa_change": "F282V",
+    "flank11": "CTGGCTTCCGG"
+  },
+  {
+    "chr": "6",
+    "pos": 37171269,
+    "ref": "C",
+    "alt": "G",
+    "gene": "PIM1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AAGATCTCTTC"
+  },
+  {
+    "chr": "9",
+    "pos": 32631520,
+    "ref": "C",
+    "alt": "G",
+    "gene": "TAF1L",
+    "consequence": "missense_variant",
+    "aa_change": "E1354Q",
+    "flank11": "AACCTCATGCA"
+  },
+  {
+    "chr": "6",
+    "pos": 138207100,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ARFGEF3",
+    "consequence": "missense_variant",
+    "aa_change": "Q66K",
+    "flank11": "TGGCCCAACAT"
+  },
+  {
+    "chr": "4",
+    "pos": 66276845,
+    "ref": "G",
+    "alt": "T",
+    "gene": "MIR1269A",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GGGAAGCCAGT"
+  },
+  {
+    "chr": "6",
+    "pos": 134174010,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SGK1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGGAGGAGAAG"
+  },
+  {
+    "chr": "7",
+    "pos": 79007168,
+    "ref": "A",
+    "alt": "C",
+    "gene": "MAGI2",
+    "consequence": "missense_variant",
+    "aa_change": "L114V",
+    "flank11": "TCGTAAGTTGA"
+  },
+  {
+    "chr": "12",
+    "pos": 130371214,
+    "ref": "G",
+    "alt": "T",
+    "gene": "PIWIL1",
+    "consequence": "missense_variant",
+    "aa_change": "G787V",
+    "flank11": "AAGTGGTAGTG"
+  },
+  {
+    "chr": "19",
+    "pos": 44758400,
+    "ref": "C",
+    "alt": "T",
+    "gene": "BCL3",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGTGGCGCGCA"
+  },
+  {
+    "chr": "8",
+    "pos": 41719708,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ANK1",
+    "consequence": "missense_variant",
+    "aa_change": "A354T",
+    "flank11": "CTTAGCCACCC"
+  },
+  {
+    "chr": "5",
+    "pos": 53482884,
+    "ref": "G",
+    "alt": "C",
+    "gene": "FST",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GCTGGGAACTG"
+  },
+  {
+    "chr": "19",
+    "pos": 8951673,
+    "ref": "T",
+    "alt": "A",
+    "gene": "MUC16",
+    "consequence": "missense_variant",
+    "aa_change": "Q8366L",
+    "flank11": "AAGATTGTGAT"
+  },
+  {
+    "chr": "16",
+    "pos": 24546197,
+    "ref": "T",
+    "alt": "A",
+    "gene": "RBBP6",
+    "consequence": "missense_variant",
+    "aa_change": "N67K",
+    "flank11": "AAGAATTCTTC"
+  },
+  {
+    "chr": "15",
+    "pos": 26937275,
+    "ref": "A",
+    "alt": "T",
+    "gene": "GABRA5",
+    "consequence": "missense_variant",
+    "aa_change": "Q224L",
+    "flank11": "GAACCAGTACC"
+  },
+  {
+    "chr": "3",
+    "pos": 52487954,
+    "ref": "G",
+    "alt": "T",
+    "gene": "NISCH",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GTGTAGCCCCA"
+  },
+  {
+    "chr": "11",
+    "pos": 48306679,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR4S1",
+    "consequence": "missense_variant",
+    "aa_change": "H153Y",
+    "flank11": "TCCTGCATTCC"
+  },
+  {
+    "chr": "3",
+    "pos": 184898608,
+    "ref": "T",
+    "alt": "C",
+    "gene": "VPS8",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TATGATCTATG"
+  },
+  {
+    "chr": "6",
+    "pos": 26240595,
+    "ref": "G",
+    "alt": "A",
+    "gene": "H4C6",
+    "consequence": "missense_variant",
+    "aa_change": "G57D",
+    "flank11": "CCGCGGTGTTC"
+  },
+  {
+    "chr": "17",
+    "pos": 61683321,
+    "ref": "T",
+    "alt": "G",
+    "gene": "BRIP1",
+    "consequence": "missense_variant",
+    "aa_change": "K1242T",
+    "flank11": "TGCCTTTATTT"
+  },
+  {
+    "chr": "9",
+    "pos": 82982730,
+    "ref": "T",
+    "alt": "A",
+    "gene": "RASEF",
+    "consequence": "missense_variant",
+    "aa_change": "T724S",
+    "flank11": "CCCGGTTAGAT"
+  },
+  {
+    "chr": "6",
+    "pos": 111222124,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SLC16A10",
+    "consequence": "synonymous_variant",
+    "aa_change": "E165=",
+    "flank11": "AGAGAGATCAG"
+  },
+  {
+    "chr": "5",
+    "pos": 132294637,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SLC22A4",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GAGGTGATCGC"
+  },
+  {
+    "chr": "19",
+    "pos": 17183848,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MYO9B",
+    "consequence": "stop_gained",
+    "aa_change": "Q785*",
+    "flank11": "TCAAACAAAAG"
+  },
+  {
+    "chr": "7",
+    "pos": 12370348,
+    "ref": "A",
+    "alt": "G",
+    "gene": "VWDE",
+    "consequence": "missense_variant",
+    "aa_change": "L107P",
+    "flank11": "GATTGAGGTCT"
+  },
+  {
+    "chr": "6",
+    "pos": 26285303,
+    "ref": "A",
+    "alt": "T",
+    "gene": "H4C8",
+    "consequence": "missense_variant",
+    "aa_change": "V66E",
+    "flank11": "GAATCACGTTC"
+  },
+  {
+    "chr": "7",
+    "pos": 100488623,
+    "ref": "G",
+    "alt": "A",
+    "gene": "NYAP1",
+    "consequence": "missense_variant",
+    "aa_change": "R244H",
+    "flank11": "CCACCGCCGCC"
+  },
+  {
+    "chr": "6",
+    "pos": 93272350,
+    "ref": "G",
+    "alt": "C",
+    "gene": "EPHA7",
+    "consequence": "missense_variant",
+    "aa_change": "P466R",
+    "flank11": "GCTCTGGTTCC"
+  },
+  {
+    "chr": "6",
+    "pos": 108049268,
+    "ref": "G",
+    "alt": "A",
+    "gene": "OSTM1",
+    "consequence": "missense_variant",
+    "aa_change": "R312C",
+    "flank11": "TTTGCGTTTCT"
+  },
+  {
+    "chr": "12",
+    "pos": 830102,
+    "ref": "C",
+    "alt": "A",
+    "gene": "WNK1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TACATCTGAAT"
+  },
+  {
+    "chr": "6",
+    "pos": 52424020,
+    "ref": "G",
+    "alt": "C",
+    "gene": "EFHC1",
+    "consequence": "synonymous_variant",
+    "aa_change": "G27=",
+    "flank11": "GTTGGGATAGG"
+  },
+  {
+    "chr": "19",
+    "pos": 2041912,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MKNK2",
+    "consequence": "synonymous_variant",
+    "aa_change": "G291=",
+    "flank11": "GGGTAGCCGCT"
+  },
+  {
+    "chr": "6",
+    "pos": 32665054,
+    "ref": "G",
+    "alt": "C",
+    "gene": "HLA-DQB1",
+    "consequence": "missense_variant",
+    "aa_change": "F41L",
+    "flank11": "AACTGGAACAC"
+  },
+  {
+    "chr": "4",
+    "pos": 7434350,
+    "ref": "T",
+    "alt": "A",
+    "gene": "PSAPL1",
+    "consequence": "missense_variant",
+    "aa_change": "Q177L",
+    "flank11": "GCGCCTGGCGG"
+  },
+  {
+    "chr": "3",
+    "pos": 68006694,
+    "ref": "G",
+    "alt": "T",
+    "gene": "TAFA1",
+    "consequence": "missense_variant",
+    "aa_change": "C23F",
+    "flank11": "ACTCTGCCATG"
+  },
+  {
+    "chr": "13",
+    "pos": 38688463,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FREM2",
+    "consequence": "synonymous_variant",
+    "aa_change": "T373=",
+    "flank11": "AGCACCGATGA"
+  },
+  {
+    "chr": "1",
+    "pos": 208043152,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PLXNA2",
+    "consequence": "missense_variant",
+    "aa_change": "R1309H",
+    "flank11": "CTGAGCGGTCC"
+  },
+  {
+    "chr": "14",
+    "pos": 106592960,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IGHV3-53",
+    "consequence": "synonymous_variant",
+    "aa_change": "Q22=",
+    "flank11": "ACCAGCTGCAC"
+  },
+  {
+    "chr": "17",
+    "pos": 63698804,
+    "ref": "C",
+    "alt": "T",
+    "gene": "LIMD2",
+    "consequence": "synonymous_variant",
+    "aa_change": "K24=",
+    "flank11": "CTGAGCTTGGT"
+  },
+  {
+    "chr": "4",
+    "pos": 110476443,
+    "ref": "A",
+    "alt": "C",
+    "gene": "ENPEP",
+    "consequence": "missense_variant",
+    "aa_change": "K10T",
+    "flank11": "CTCTAAGAGAT"
+  },
+  {
+    "chr": "16",
+    "pos": 11556673,
+    "ref": "G",
+    "alt": "A",
+    "gene": "LITAF",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TGGAGGTGCGG"
+  },
+  {
+    "chr": "1",
+    "pos": 8330680,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SLC45A1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CGTCCCCAGGC"
+  },
+  {
+    "chr": "10",
+    "pos": 79942504,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SFTPD",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GAGGTCCTGAG"
+  },
+  {
+    "chr": "2",
+    "pos": 185806178,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FSIP2",
+    "consequence": "5_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "GATGACAAGCT"
+  },
+  {
+    "chr": "1",
+    "pos": 21706527,
+    "ref": "C",
+    "alt": "T",
+    "gene": "USP48",
+    "consequence": "synonymous_variant",
+    "aa_change": "K717=",
+    "flank11": "GAAGTCTTTTG"
+  },
+  {
+    "chr": "5",
+    "pos": 140788065,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PCDHA1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GGTGGCGAAGG"
+  },
+  {
+    "chr": "17",
+    "pos": 63917912,
+    "ref": "G",
+    "alt": "A",
+    "gene": "AC127029.3",
+    "consequence": "missense_variant",
+    "aa_change": "L195F",
+    "flank11": "GCGGAGCAGCT"
+  },
+  {
+    "chr": "6",
+    "pos": 1610674,
+    "ref": "G",
+    "alt": "T",
+    "gene": "FOXC1",
+    "consequence": "missense_variant",
+    "aa_change": "V77L",
+    "flank11": "ACATGGTGAAG"
+  },
+  {
+    "chr": "1",
+    "pos": 116035228,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SLC22A15",
+    "consequence": "missense_variant",
+    "aa_change": "A329V",
+    "flank11": "GAGTGCGGGTG"
+  },
+  {
+    "chr": "17",
+    "pos": 58331260,
+    "ref": "A",
+    "alt": "G",
+    "gene": "TSPOAP1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGGAAACACTA"
+  },
+  {
+    "chr": "X",
+    "pos": 34943154,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FAM47B",
+    "consequence": "missense_variant",
+    "aa_change": "S108L",
+    "flank11": "GCTCTCGCCAG"
+  },
+  {
+    "chr": "1",
+    "pos": 24670261,
+    "ref": "A",
+    "alt": "T",
+    "gene": "SRRM1",
+    "consequence": "synonymous_variant",
+    "aa_change": "P782=",
+    "flank11": "TCACCAGCTGT"
+  },
+  {
+    "chr": "21",
+    "pos": 40708665,
+    "ref": "G",
+    "alt": "T",
+    "gene": "DSCAM",
+    "consequence": "synonymous_variant",
+    "aa_change": "G50=",
+    "flank11": "GGGATGCCTGC"
+  },
+  {
+    "chr": "17",
+    "pos": 63917829,
+    "ref": "G",
+    "alt": "A",
+    "gene": "AC127029.3",
+    "consequence": "synonymous_variant",
+    "aa_change": "Y222=",
+    "flank11": "GCGCCGTACAC"
+  },
+  {
+    "chr": "2",
+    "pos": 25981689,
+    "ref": "T",
+    "alt": "A",
+    "gene": "KIF3C",
+    "consequence": "missense_variant",
+    "aa_change": "T77S",
+    "flank11": "CACGGTTTCGT"
+  },
+  {
+    "chr": "7",
+    "pos": 5529286,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ACTB",
+    "consequence": "missense_variant",
+    "aa_change": "D80N",
+    "flank11": "GTCGTCCCAGT"
+  },
+  {
+    "chr": "7",
+    "pos": 105981028,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CDHR3",
+    "consequence": "stop_gained",
+    "aa_change": "Q104*",
+    "flank11": "ATTTGCAGATT"
+  },
+  {
+    "chr": "2",
+    "pos": 27298638,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TRIM54",
+    "consequence": "synonymous_variant",
+    "aa_change": "S80=",
+    "flank11": "CCATCGTGCAG"
+  },
+  {
+    "chr": "12",
+    "pos": 11133494,
+    "ref": "T",
+    "alt": "G",
+    "gene": "TAS2R30",
+    "consequence": "missense_variant",
+    "aa_change": "N251H",
+    "flank11": "AAAATTACAAA"
+  },
+  {
+    "chr": "9",
+    "pos": 128990208,
+    "ref": "G",
+    "alt": "A",
+    "gene": "NUP188",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CAGCTGCTGAA"
+  },
+  {
+    "chr": "12",
+    "pos": 92145470,
+    "ref": "G",
+    "alt": "A",
+    "gene": "BTG1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TTGGAGATGAA"
+  },
+  {
+    "chr": "9",
+    "pos": 66919323,
+    "ref": "A",
+    "alt": "T",
+    "gene": "ZNF658",
+    "consequence": "missense_variant",
+    "aa_change": "N586I",
+    "flank11": "CTATAACTCAG"
+  },
+  {
+    "chr": "2",
+    "pos": 28550086,
+    "ref": "T",
+    "alt": "G",
+    "gene": "PLB1",
+    "consequence": "splice_donor_variant",
+    "aa_change": "X371_splice",
+    "flank11": "TGAGGTAAGGA"
+  },
+  {
+    "chr": "11",
+    "pos": 63229626,
+    "ref": "T",
+    "alt": "G",
+    "gene": "SLC22A25",
+    "consequence": "missense_variant",
+    "aa_change": "Q8H",
+    "flank11": "CCAACTTGATC"
+  },
+  {
+    "chr": "6",
+    "pos": 26234342,
+    "ref": "G",
+    "alt": "A",
+    "gene": "H1-3",
+    "consequence": "missense_variant",
+    "aa_change": "P198S",
+    "flank11": "CTTGGGCTTAG"
+  },
+  {
+    "chr": "15",
+    "pos": 42730727,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CDAN1",
+    "consequence": "missense_variant",
+    "aa_change": "R13Q",
+    "flank11": "GCCCTCGCTGC"
+  },
+  {
+    "chr": "22",
+    "pos": 29488855,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NEFH",
+    "consequence": "synonymous_variant",
+    "aa_change": "L405=",
+    "flank11": "AAACTCCTGGA"
+  },
+  {
+    "chr": "9",
+    "pos": 87887138,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SPATA31E1",
+    "consequence": "missense_variant",
+    "aa_change": "R884L",
+    "flank11": "ATCTCGGGTTG"
+  },
+  {
+    "chr": "1",
+    "pos": 248681839,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR14I1",
+    "consequence": "missense_variant",
+    "aa_change": "V156I",
+    "flank11": "GTGGACGGCTG"
+  },
+  {
+    "chr": "4",
+    "pos": 48488431,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SLC10A4",
+    "consequence": "missense_variant",
+    "aa_change": "S269F",
+    "flank11": "GGTTTCCCTGT"
+  },
+  {
+    "chr": "17",
+    "pos": 5433032,
+    "ref": "A",
+    "alt": "C",
+    "gene": "C1QBP",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GACAAAACTCT"
+  },
+  {
+    "chr": "13",
+    "pos": 23334666,
+    "ref": "A",
+    "alt": "G",
+    "gene": "SACS",
+    "consequence": "synonymous_variant",
+    "aa_change": "V2320=",
+    "flank11": "TTATAAACCAA"
+  },
+  {
+    "chr": "4",
+    "pos": 186621182,
+    "ref": "C",
+    "alt": "G",
+    "gene": "FAT1",
+    "consequence": "missense_variant",
+    "aa_change": "D1802H",
+    "flank11": "TGAGTCTTTAT"
+  },
+  {
+    "chr": "6",
+    "pos": 37171433,
+    "ref": "G",
+    "alt": "C",
+    "gene": "PIM1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CTCAAGCTCAT"
+  },
+  {
+    "chr": "22",
+    "pos": 22906591,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IGLC3",
+    "consequence": "missense_variant",
+    "aa_change": "S84N",
+    "flank11": "CAAAAGCTACA"
+  },
+  {
+    "chr": "20",
+    "pos": 23085241,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CD93",
+    "consequence": "missense_variant",
+    "aa_change": "V318I",
+    "flank11": "CAGGACGCACG"
+  },
+  {
+    "chr": "17",
+    "pos": 53823344,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KIF2B",
+    "consequence": "missense_variant",
+    "aa_change": "S104L",
+    "flank11": "CTCTTCGGCCA"
+  },
+  {
+    "chr": "12",
+    "pos": 64091296,
+    "ref": "A",
+    "alt": "C",
+    "gene": "SRGAP1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CCCTAAGCCCC"
+  },
+  {
+    "chr": "15",
+    "pos": 63601661,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FBXL22",
+    "consequence": "missense_variant",
+    "aa_change": "P240L",
+    "flank11": "CTTTCCTGGGG"
+  },
+  {
+    "chr": "12",
+    "pos": 6362221,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SCNN1A",
+    "consequence": "synonymous_variant",
+    "aa_change": "D258=",
+    "flank11": "AAGCAGTCCGA"
+  },
+  {
+    "chr": "5",
+    "pos": 152398072,
+    "ref": "T",
+    "alt": "G",
+    "gene": "NMUR2",
+    "consequence": "missense_variant",
+    "aa_change": "N267H",
+    "flank11": "CTTGTTGACTG"
+  },
+  {
+    "chr": "7",
+    "pos": 103297464,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PMPCB",
+    "consequence": "missense_variant",
+    "aa_change": "A2V",
+    "flank11": "AATGGCGGCTG"
+  },
+  {
+    "chr": "3",
+    "pos": 102453014,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ZPLD1",
+    "consequence": "missense_variant",
+    "aa_change": "L68M",
+    "flank11": "CAGATCTGGCA"
+  },
+  {
+    "chr": "11",
+    "pos": 63818101,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SPINDOC",
+    "consequence": "missense_variant",
+    "aa_change": "V142M",
+    "flank11": "AAGACGTGAGA"
+  },
+  {
+    "chr": "1",
+    "pos": 64677003,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CACHD1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AGGCTGGAAAG"
+  },
+  {
+    "chr": "20",
+    "pos": 18469018,
+    "ref": "A",
+    "alt": "C",
+    "gene": "POLR3F",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TATAGAAGCCC"
+  },
+  {
+    "chr": "17",
+    "pos": 10390485,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MYH8",
+    "consequence": "missense_variant",
+    "aa_change": "R1928Q",
+    "flank11": "CCTCTCGGCTC"
+  },
+  {
+    "chr": "1",
+    "pos": 171280794,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FMO1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L212=",
+    "flank11": "TTCCTCAGCAC"
+  },
+  {
+    "chr": "12",
+    "pos": 8936892,
+    "ref": "A",
+    "alt": "C",
+    "gene": "PHC1",
+    "consequence": "missense_variant",
+    "aa_change": "Y802S",
+    "flank11": "CGAGTACTGTG"
+  },
+  {
+    "chr": "14",
+    "pos": 20892040,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RNASE3",
+    "consequence": "synonymous_variant",
+    "aa_change": "Q118=",
+    "flank11": "GCACAGAATAT"
+  },
+  {
+    "chr": "11",
+    "pos": 58190754,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR9Q2",
+    "consequence": "synonymous_variant",
+    "aa_change": "H88=",
+    "flank11": "GAGCACGGCAC"
+  },
+  {
+    "chr": "14",
+    "pos": 80211319,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DIO2",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GCGCCGCCACT"
+  },
+  {
+    "chr": "8",
+    "pos": 25372575,
+    "ref": "C",
+    "alt": "T",
+    "gene": "DOCK5",
+    "consequence": "missense_variant",
+    "aa_change": "R953W",
+    "flank11": "ATTGCCGGAAA"
+  },
+  {
+    "chr": "3",
+    "pos": 49375577,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RHOA",
+    "consequence": "missense_variant",
+    "aa_change": "R5W",
+    "flank11": "CTTCCGGATGG"
+  },
+  {
+    "chr": "4",
+    "pos": 53496210,
+    "ref": "C",
+    "alt": "A",
+    "gene": "LNX1",
+    "consequence": "missense_variant",
+    "aa_change": "S292I",
+    "flank11": "CGGGGCTACTT"
+  },
+  {
+    "chr": "7",
+    "pos": 5622911,
+    "ref": "C",
+    "alt": "T",
+    "gene": "RNF216",
+    "consequence": "synonymous_variant",
+    "aa_change": "L907=",
+    "flank11": "TGCTCCAGGGG"
+  },
+  {
+    "chr": "5",
+    "pos": 84060416,
+    "ref": "A",
+    "alt": "G",
+    "gene": "EDIL3",
+    "consequence": "missense_variant",
+    "aa_change": "F341L",
+    "flank11": "TCTGAAGATGC"
+  },
+  {
+    "chr": "6",
+    "pos": 37171125,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PIM1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TGCAGCCTAAT"
+  },
+  {
+    "chr": "1",
+    "pos": 235803054,
+    "ref": "G",
+    "alt": "C",
+    "gene": "LYST",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CTGCAGATTGA"
+  },
+  {
+    "chr": "X",
+    "pos": 78273744,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CYSLTR1",
+    "consequence": "start_lost",
+    "aa_change": "M1?",
+    "flank11": "TCATCCATGTT"
+  },
+  {
+    "chr": "15",
+    "pos": 89321756,
+    "ref": "G",
+    "alt": "A",
+    "gene": "POLG",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGTGAGCCATG"
+  },
+  {
+    "chr": "19",
+    "pos": 17874175,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SLC5A5",
+    "consequence": "missense_variant",
+    "aa_change": "C132F",
+    "flank11": "GCTCTGCGGGA"
+  },
+  {
+    "chr": "13",
+    "pos": 100635095,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TMTC4",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GGGGAGGTAGA"
+  },
+  {
+    "chr": "17",
+    "pos": 11705092,
+    "ref": "A",
+    "alt": "C",
+    "gene": "DNAH9",
+    "consequence": "missense_variant",
+    "aa_change": "H1820P",
+    "flank11": "CAAACACTGCT"
+  },
+  {
+    "chr": "1",
+    "pos": 160217638,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DCAF8",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGTCCGATGTG"
+  },
+  {
+    "chr": "8",
+    "pos": 1549565,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DLGAP2",
+    "consequence": "stop_gained",
+    "aa_change": "W308*",
+    "flank11": "CTCCTGGTCTA"
+  },
+  {
+    "chr": "19",
+    "pos": 44273706,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ZNF233",
+    "consequence": "missense_variant",
+    "aa_change": "R349Q",
+    "flank11": "TGCCCGGAGCT"
+  },
+  {
+    "chr": "6",
+    "pos": 31576815,
+    "ref": "G",
+    "alt": "C",
+    "gene": "TNF",
+    "consequence": "splice_donor_variant",
+    "aa_change": "X94_splice",
+    "flank11": "TGTAGGTAAGA"
+  },
+  {
+    "chr": "17",
+    "pos": 67190344,
+    "ref": "T",
+    "alt": "C",
+    "gene": "HELZ",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TTCCTTGTTCT"
+  },
+  {
+    "chr": "9",
+    "pos": 92314489,
+    "ref": "A",
+    "alt": "C",
+    "gene": "NOL8",
+    "consequence": "synonymous_variant",
+    "aa_change": "S712=",
+    "flank11": "GAATCAGACCG"
+  },
+  {
+    "chr": "6",
+    "pos": 26156701,
+    "ref": "C",
+    "alt": "G",
+    "gene": "H1-4",
+    "consequence": "missense_variant",
+    "aa_change": "S104C",
+    "flank11": "GGGTTCCTTCA"
+  },
+  {
+    "chr": "18",
+    "pos": 31931356,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TRAPPC8",
+    "consequence": "missense_variant",
+    "aa_change": "A109T",
+    "flank11": "TCCTGCTGTAA"
+  },
+  {
+    "chr": "12",
+    "pos": 6445097,
+    "ref": "T",
+    "alt": "C",
+    "gene": "CD27",
+    "consequence": "start_lost",
+    "aa_change": "M1?",
+    "flank11": "GACCATGGCAC"
+  },
+  {
+    "chr": "3",
+    "pos": 150762802,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SIAH2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TGCTTGCTGCA"
+  },
+  {
+    "chr": "15",
+    "pos": 78602105,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CHRNA3",
+    "consequence": "synonymous_variant",
+    "aa_change": "S179=",
+    "flank11": "GACCAGGAACC"
+  },
+  {
+    "chr": "1",
+    "pos": 169422254,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CCDC181",
+    "consequence": "missense_variant",
+    "aa_change": "M59I",
+    "flank11": "TGCTCCATTAC"
+  },
+  {
+    "chr": "6",
+    "pos": 152442216,
+    "ref": "C",
+    "alt": "A",
+    "gene": "SYNE1",
+    "consequence": "missense_variant",
+    "aa_change": "K1287N",
+    "flank11": "TCTCTCTTCTT"
+  },
+  {
+    "chr": "10",
+    "pos": 105200041,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SORCS3",
+    "consequence": "synonymous_variant",
+    "aa_change": "V684=",
+    "flank11": "TTGGTGAAAGT"
+  },
+  {
+    "chr": "4",
+    "pos": 105272693,
+    "ref": "A",
+    "alt": "T",
+    "gene": "TET2",
+    "consequence": "stop_gained",
+    "aa_change": "K1438*",
+    "flank11": "AGGAGAAAAAA"
+  },
+  {
+    "chr": "12",
+    "pos": 20883566,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SLCO1B3",
+    "consequence": "missense_variant",
+    "aa_change": "A373V",
+    "flank11": "CTCTGCAACAG"
+  },
+  {
+    "chr": "11",
+    "pos": 17077245,
+    "ref": "C",
+    "alt": "T",
+    "gene": "RPS13",
+    "consequence": "stop_gained",
+    "aa_change": "W25*",
+    "flank11": "TCAACCACTGT"
+  },
+  {
+    "chr": "4",
+    "pos": 6611124,
+    "ref": "G",
+    "alt": "C",
+    "gene": "MAN2B2",
+    "consequence": "missense_variant",
+    "aa_change": "W752C",
+    "flank11": "GACTGGGACCT"
+  },
+  {
+    "chr": "11",
+    "pos": 120137436,
+    "ref": "A",
+    "alt": "G",
+    "gene": "TRIM29",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GCTTGAGATGC"
+  },
+  {
+    "chr": "X",
+    "pos": 151179983,
+    "ref": "C",
+    "alt": "T",
+    "gene": "GPR50",
+    "consequence": "missense_variant",
+    "aa_change": "L134F",
+    "flank11": "ACAGCCTCCAG"
+  },
+  {
+    "chr": "11",
+    "pos": 103199436,
+    "ref": "G",
+    "alt": "C",
+    "gene": "DYNC2H1",
+    "consequence": "missense_variant",
+    "aa_change": "R2683T",
+    "flank11": "TTCCAGAGGAT"
+  },
+  {
+    "chr": "10",
+    "pos": 85854501,
+    "ref": "G",
+    "alt": "A",
+    "gene": "GRID1",
+    "consequence": "missense_variant",
+    "aa_change": "R410C",
+    "flank11": "CTTGCGCATGT"
+  },
+  {
+    "chr": "11",
+    "pos": 33645952,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KIAA1549L",
+    "consequence": "synonymous_variant",
+    "aa_change": "P1892=",
+    "flank11": "GCTCCGGGGAC"
+  },
+  {
+    "chr": "1",
+    "pos": 145897302,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ITGA10",
+    "consequence": "missense_variant",
+    "aa_change": "S871F",
+    "flank11": "GAGCAGAAGGG"
+  },
+  {
+    "chr": "21",
+    "pos": 41741516,
+    "ref": "T",
+    "alt": "G",
+    "gene": "RIPK4",
+    "consequence": "synonymous_variant",
+    "aa_change": "R607=",
+    "flank11": "ACGCCTCGGCG"
+  },
+  {
+    "chr": "12",
+    "pos": 57475898,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ARHGAP9",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGACTGCAGCA"
+  },
+  {
+    "chr": "X",
+    "pos": 123696746,
+    "ref": "A",
+    "alt": "C",
+    "gene": "THOC2",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "AACTGACTTTT"
+  },
+  {
+    "chr": "1",
+    "pos": 19232728,
+    "ref": "A",
+    "alt": "T",
+    "gene": "EMC1",
+    "consequence": "missense_variant",
+    "aa_change": "Y559N",
+    "flank11": "TAGATACTGTT"
+  },
+  {
+    "chr": "12",
+    "pos": 5967567,
+    "ref": "G",
+    "alt": "T",
+    "gene": "VWF",
+    "consequence": "synonymous_variant",
+    "aa_change": "T2602=",
+    "flank11": "CGGCAGGTCGT"
+  },
+  {
+    "chr": "1",
+    "pos": 225828839,
+    "ref": "G",
+    "alt": "T",
+    "gene": "EPHX1",
+    "consequence": "missense_variant",
+    "aa_change": "G37V",
+    "flank11": "GCCAGGCACGA"
+  },
+  {
+    "chr": "6",
+    "pos": 129608046,
+    "ref": "A",
+    "alt": "C",
+    "gene": "ARHGAP18",
+    "consequence": "missense_variant",
+    "aa_change": "C377G",
+    "flank11": "TTGGCAAAGAT"
+  },
+  {
+    "chr": "1",
+    "pos": 50655498,
+    "ref": "T",
+    "alt": "A",
+    "gene": "FAF1",
+    "consequence": "missense_variant",
+    "aa_change": "I36F",
+    "flank11": "GGGGATACTTG"
+  },
+  {
+    "chr": "5",
+    "pos": 75359280,
+    "ref": "T",
+    "alt": "G",
+    "gene": "HMGCR",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "AACATTGTCAC"
+  },
+  {
+    "chr": "8",
+    "pos": 73291826,
+    "ref": "G",
+    "alt": "C",
+    "gene": "RPL7",
+    "consequence": "synonymous_variant",
+    "aa_change": "L85=",
+    "flank11": "TTGTTGAGCTT"
+  },
+  {
+    "chr": "9",
+    "pos": 41174332,
+    "ref": "A",
+    "alt": "T",
+    "gene": "CBWD6",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AACCCAAAACA"
+  },
+  {
+    "chr": "3",
+    "pos": 50367839,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CACNA2D2",
+    "consequence": "missense_variant",
+    "aa_change": "R736H",
+    "flank11": "ACACACGCTCT"
+  },
+  {
+    "chr": "2",
+    "pos": 23562268,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KLHL29",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GTCAACGGGAC"
+  },
+  {
+    "chr": "17",
+    "pos": 42333728,
+    "ref": "G",
+    "alt": "A",
+    "gene": "STAT3",
+    "consequence": "missense_variant",
+    "aa_change": "H332Y",
+    "flank11": "AGGATGCATGG"
+  },
+  {
+    "chr": "17",
+    "pos": 74850761,
+    "ref": "G",
+    "alt": "A",
+    "gene": "GRIN2C",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCAGCGCCCCA"
+  },
+  {
+    "chr": "16",
+    "pos": 68678634,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CDH3",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "GGACCGGGAGG"
+  },
+  {
+    "chr": "6",
+    "pos": 167969192,
+    "ref": "C",
+    "alt": "T",
+    "gene": "AFDN",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GCGCTCTAAAA"
+  },
+  {
+    "chr": "7",
+    "pos": 113877827,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PPP1R3A",
+    "consequence": "missense_variant",
+    "aa_change": "V1089I",
+    "flank11": "GTAGACAGTTA"
+  },
+  {
+    "chr": "12",
+    "pos": 10125407,
+    "ref": "C",
+    "alt": "A",
+    "gene": "CLEC7A",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CTTCTCATATA"
+  },
+  {
+    "chr": "5",
+    "pos": 41870319,
+    "ref": "A",
+    "alt": "G",
+    "gene": "OXCT1",
+    "consequence": "missense_variant",
+    "aa_change": "C14R",
+    "flank11": "GGCGCAGAGCC"
+  },
+  {
+    "chr": "4",
+    "pos": 41746154,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PHOX2B",
+    "consequence": "missense_variant",
+    "aa_change": "P200S",
+    "flank11": "ATTGGGACCTG"
+  },
+  {
+    "chr": "9",
+    "pos": 106927692,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ZNF462",
+    "consequence": "synonymous_variant",
+    "aa_change": "T143=",
+    "flank11": "AAAACGAAACT"
+  },
+  {
+    "chr": "8",
+    "pos": 76704452,
+    "ref": "A",
+    "alt": "T",
+    "gene": "ZFHX4",
+    "consequence": "missense_variant",
+    "aa_change": "S122C",
+    "flank11": "AGGACAGTGAC"
+  },
+  {
+    "chr": "15",
+    "pos": 62835905,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TLN2",
+    "consequence": "synonymous_variant",
+    "aa_change": "A2402=",
+    "flank11": "GTGGCGGCTGC"
+  },
+  {
+    "chr": "19",
+    "pos": 9115568,
+    "ref": "G",
+    "alt": "C",
+    "gene": "OR7G1",
+    "consequence": "missense_variant",
+    "aa_change": "L66V",
+    "flank11": "GGAGAGATTAA"
+  },
+  {
+    "chr": "7",
+    "pos": 137407973,
+    "ref": "C",
+    "alt": "G",
+    "gene": "DGKI",
+    "consequence": "missense_variant",
+    "aa_change": "G618A",
+    "flank11": "TGCCTCCATTT"
+  },
+  {
+    "chr": "X",
+    "pos": 107602746,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FRMPD3",
+    "consequence": "synonymous_variant",
+    "aa_change": "T1602=",
+    "flank11": "TCCACCTTCGA"
+  },
+  {
+    "chr": "12",
+    "pos": 64759232,
+    "ref": "G",
+    "alt": "A",
+    "gene": "GNS",
+    "consequence": "synonymous_variant",
+    "aa_change": "S15=",
+    "flank11": "CGGGGGCTGCC"
+  },
+  {
+    "chr": "X",
+    "pos": 50916592,
+    "ref": "T",
+    "alt": "C",
+    "gene": "BMP15",
+    "consequence": "synonymous_variant",
+    "aa_change": "S388=",
+    "flank11": "GAGTCTTGTAC"
+  },
+  {
+    "chr": "11",
+    "pos": 118909935,
+    "ref": "C",
+    "alt": "T",
+    "gene": "BCL9L",
+    "consequence": "missense_variant",
+    "aa_change": "R2K",
+    "flank11": "GGATCCTCATG"
+  },
+  {
+    "chr": "6",
+    "pos": 89713281,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MDN1",
+    "consequence": "missense_variant",
+    "aa_change": "S2362F",
+    "flank11": "ATACAGAAGAT"
+  },
+  {
+    "chr": "14",
+    "pos": 106276694,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IGHV1-24",
+    "consequence": "missense_variant",
+    "aa_change": "G69S",
+    "flank11": "AAAACCTCCCA"
+  },
+  {
+    "chr": "3",
+    "pos": 65430101,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MAGI1",
+    "consequence": "missense_variant",
+    "aa_change": "G529E",
+    "flank11": "TGTGTCCCAAA"
+  },
+  {
+    "chr": "X",
+    "pos": 85331059,
+    "ref": "G",
+    "alt": "T",
+    "gene": "POF1B",
+    "consequence": "synonymous_variant",
+    "aa_change": "G248=",
+    "flank11": "TCAGGGCCATC"
+  },
+  {
+    "chr": "15",
+    "pos": 79457019,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MINAR1",
+    "consequence": "missense_variant",
+    "aa_change": "R291Q",
+    "flank11": "GAGTCGAAAGG"
+  },
+  {
+    "chr": "3",
+    "pos": 121488602,
+    "ref": "A",
+    "alt": "C",
+    "gene": "POLQ",
+    "consequence": "missense_variant",
+    "aa_change": "N1443K",
+    "flank11": "AAACTATTTAA"
+  },
+  {
+    "chr": "7",
+    "pos": 43243916,
+    "ref": "A",
+    "alt": "G",
+    "gene": "HECW1",
+    "consequence": "missense_variant",
+    "aa_change": "H4R",
+    "flank11": "GCTGCACCTGT"
+  },
+  {
+    "chr": "17",
+    "pos": 78170999,
+    "ref": "G",
+    "alt": "C",
+    "gene": "SYNGR2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CCCCAGATCAG"
+  },
+  {
+    "chr": "11",
+    "pos": 33559797,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KIAA1549L",
+    "consequence": "missense_variant",
+    "aa_change": "V1302M",
+    "flank11": "ACGTCGTGGGC"
+  },
+  {
+    "chr": "5",
+    "pos": 150896273,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ZNF300",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "GGTTTCTCCCC"
+  },
+  {
+    "chr": "4",
+    "pos": 55094892,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KDR",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GCGCCGTTTCA"
+  },
+  {
+    "chr": "4",
+    "pos": 186628284,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FAT1",
+    "consequence": "synonymous_variant",
+    "aa_change": "P1560=",
+    "flank11": "AACCACGGGGC"
+  },
+  {
+    "chr": "9",
+    "pos": 121302984,
+    "ref": "C",
+    "alt": "T",
+    "gene": "GSN",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AACGGCCGGGC"
+  },
+  {
+    "chr": "8",
+    "pos": 51409033,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PXDNL",
+    "consequence": "missense_variant",
+    "aa_change": "R864H",
+    "flank11": "TGGAGCGCGCG"
+  },
+  {
+    "chr": "16",
+    "pos": 76355501,
+    "ref": "A",
+    "alt": "C",
+    "gene": "CNTNAP4",
+    "consequence": "missense_variant",
+    "aa_change": "D127A",
+    "flank11": "AGAGGACAGCA"
+  },
+  {
+    "chr": "4",
+    "pos": 75940846,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NAAA",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGAAGCGCGGC"
+  },
+  {
+    "chr": "1",
+    "pos": 37889683,
+    "ref": "G",
+    "alt": "A",
+    "gene": "INPP5B",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TGGAGGAGCGA"
+  },
+  {
+    "chr": "7",
+    "pos": 1474187,
+    "ref": "G",
+    "alt": "A",
+    "gene": "INTS1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TGAAGGACAGA"
+  },
+  {
+    "chr": "2",
+    "pos": 240763182,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KIF1A",
+    "consequence": "stop_gained",
+    "aa_change": "Q636*",
+    "flank11": "CTCCTGCTTCA"
+  },
+  {
+    "chr": "8",
+    "pos": 8890638,
+    "ref": "A",
+    "alt": "C",
+    "gene": "MFHAS1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L807=",
+    "flank11": "GGCTTAAGCAG"
+  },
+  {
+    "chr": "14",
+    "pos": 24301966,
+    "ref": "G",
+    "alt": "A",
+    "gene": "NOP9",
+    "consequence": "splice_region_variant",
+    "aa_change": "V270=",
+    "flank11": "ACAGTGTTTAT"
+  },
+  {
+    "chr": "2",
+    "pos": 231525148,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NMUR1",
+    "consequence": "missense_variant",
+    "aa_change": "M392I",
+    "flank11": "GTGGTCATCCT"
+  },
+  {
+    "chr": "4",
+    "pos": 103589888,
+    "ref": "T",
+    "alt": "C",
+    "gene": "TACR3",
+    "consequence": "missense_variant",
+    "aa_change": "S398G",
+    "flank11": "ACTGCTTTGCC"
+  },
+  {
+    "chr": "2",
+    "pos": 88947527,
+    "ref": "G",
+    "alt": "C",
+    "gene": "IGKV1-5",
+    "consequence": "missense_variant",
+    "aa_change": "T42S",
+    "flank11": "TGATGGTGACT"
+  },
+  {
+    "chr": "X",
+    "pos": 108674750,
+    "ref": "C",
+    "alt": "A",
+    "gene": "COL4A5",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GTTTTCAAGGT"
+  },
+  {
+    "chr": "19",
+    "pos": 1085960,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ARHGAP45",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CGGGCGGATGA"
+  },
+  {
+    "chr": "15",
+    "pos": 66435145,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MAP2K1",
+    "consequence": "missense_variant",
+    "aa_change": "D67N",
+    "flank11": "ATGACGACTTT"
+  },
+  {
+    "chr": "6",
+    "pos": 106521094,
+    "ref": "T",
+    "alt": "G",
+    "gene": "CRYBG1",
+    "consequence": "missense_variant",
+    "aa_change": "L1296V",
+    "flank11": "GTGGTTTGAAC"
+  },
+  {
+    "chr": "9",
+    "pos": 70610663,
+    "ref": "G",
+    "alt": "T",
+    "gene": "TRPM3",
+    "consequence": "synonymous_variant",
+    "aa_change": "G830=",
+    "flank11": "TTTCTGCCGAG"
+  },
+  {
+    "chr": "19",
+    "pos": 7555655,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PNPLA6",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGGGTCCCCGT"
+  },
+  {
+    "chr": "2",
+    "pos": 135789634,
+    "ref": "C",
+    "alt": "T",
+    "gene": "LCT",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GACCACAGAGG"
+  },
+  {
+    "chr": "13",
+    "pos": 48465269,
+    "ref": "T",
+    "alt": "A",
+    "gene": "RB1",
+    "consequence": "stop_gained",
+    "aa_change": "L797*",
+    "flank11": "ACCCTTACGGA"
+  },
+  {
+    "chr": "14",
+    "pos": 105855036,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IGHM",
+    "consequence": "missense_variant",
+    "aa_change": "S283N",
+    "flank11": "CGGCGCTGAAA"
+  },
+  {
+    "chr": "X",
+    "pos": 153803717,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PDZD4",
+    "consequence": "missense_variant",
+    "aa_change": "R649H",
+    "flank11": "GGGCACGGGCT"
+  },
+  {
+    "chr": "17",
+    "pos": 9701458,
+    "ref": "A",
+    "alt": "G",
+    "gene": "USP43",
+    "consequence": "missense_variant",
+    "aa_change": "K115R",
+    "flank11": "CCTCAAAAGGT"
+  },
+  {
+    "chr": "19",
+    "pos": 55733371,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NLRP9",
+    "consequence": "missense_variant",
+    "aa_change": "D154N",
+    "flank11": "TCCATCAGGAC"
+  },
+  {
+    "chr": "2",
+    "pos": 1436273,
+    "ref": "T",
+    "alt": "C",
+    "gene": "TPO",
+    "consequence": "missense_variant",
+    "aa_change": "L124P",
+    "flank11": "TCTGCTGAGCA"
+  },
+  {
+    "chr": "X",
+    "pos": 124523572,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TENM1",
+    "consequence": "missense_variant",
+    "aa_change": "S942F",
+    "flank11": "AAGGGGATCGG"
+  },
+  {
+    "chr": "18",
+    "pos": 25089525,
+    "ref": "T",
+    "alt": "G",
+    "gene": "ZNF521",
+    "consequence": "missense_variant",
+    "aa_change": "E1062D",
+    "flank11": "TTGTCTTCTTG"
+  },
+  {
+    "chr": "2",
+    "pos": 96023984,
+    "ref": "T",
+    "alt": "C",
+    "gene": "GPAT2",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AGCAGTAGGAA"
+  },
+  {
+    "chr": "7",
+    "pos": 130427959,
+    "ref": "G",
+    "alt": "T",
+    "gene": "CEP41",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CCAGTGTCCAG"
+  },
+  {
+    "chr": "14",
+    "pos": 105644614,
+    "ref": "G",
+    "alt": "C",
+    "gene": "IGHG2",
+    "consequence": "synonymous_variant",
+    "aa_change": "S59=",
+    "flank11": "CCTGAGGACTG"
+  },
+  {
+    "chr": "3",
+    "pos": 48660124,
+    "ref": "G",
+    "alt": "C",
+    "gene": "CELSR3",
+    "consequence": "synonymous_variant",
+    "aa_change": "A837=",
+    "flank11": "TGAAGGGCACG"
+  },
+  {
+    "chr": "9",
+    "pos": 136850945,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PHPT1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CCTGCGGCAGC"
+  },
+  {
+    "chr": "3",
+    "pos": 165189012,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SLITRK3",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TTCCAGCTCAA"
+  },
+  {
+    "chr": "1",
+    "pos": 75794563,
+    "ref": "A",
+    "alt": "C",
+    "gene": "RABGGTB",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGAGAAGAACA"
+  },
+  {
+    "chr": "1",
+    "pos": 173947460,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RC3H1",
+    "consequence": "synonymous_variant",
+    "aa_change": "I882=",
+    "flank11": "CGTGAGATGGC"
+  },
+  {
+    "chr": "1",
+    "pos": 6142512,
+    "ref": "A",
+    "alt": "C",
+    "gene": "CHD5",
+    "consequence": "missense_variant",
+    "aa_change": "F713V",
+    "flank11": "AGAGAAGCGCA"
+  },
+  {
+    "chr": "18",
+    "pos": 67513117,
+    "ref": "T",
+    "alt": "G",
+    "gene": "DSEL",
+    "consequence": "missense_variant",
+    "aa_change": "N508H",
+    "flank11": "ATTGTTAAGGT"
+  },
+  {
+    "chr": "9",
+    "pos": 37033986,
+    "ref": "C",
+    "alt": "G",
+    "gene": "PAX5",
+    "consequence": "missense_variant",
+    "aa_change": "G16R",
+    "flank11": "CCTACCTGTCC"
+  },
+  {
+    "chr": "9",
+    "pos": 118097,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FOXD4",
+    "consequence": "missense_variant",
+    "aa_change": "R8H",
+    "flank11": "GAAGGCGCTCA"
+  },
+  {
+    "chr": "6",
+    "pos": 135037556,
+    "ref": "G",
+    "alt": "C",
+    "gene": "HBS1L",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "ATTTTGAATAT"
+  },
+  {
+    "chr": "16",
+    "pos": 58040008,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MMP15",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGCGACAGAAG"
+  },
+  {
+    "chr": "12",
+    "pos": 47795278,
+    "ref": "G",
+    "alt": "A",
+    "gene": "HDAC7",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GCTCTGAGCGA"
+  },
+  {
+    "chr": "14",
+    "pos": 106790843,
+    "ref": "T",
+    "alt": "C",
+    "gene": "IGHV3-72",
+    "consequence": "missense_variant",
+    "aa_change": "T51A",
+    "flank11": "TCTAGTACGGC"
+  },
+  {
+    "chr": "11",
+    "pos": 5389711,
+    "ref": "T",
+    "alt": "C",
+    "gene": "OR51M1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GTATCTACTTT"
+  },
+  {
+    "chr": "6",
+    "pos": 169232893,
+    "ref": "G",
+    "alt": "A",
+    "gene": "THBS2",
+    "consequence": "synonymous_variant",
+    "aa_change": "D592=",
+    "flank11": "ACCTCGTCCAG"
+  },
+  {
+    "chr": "14",
+    "pos": 106373944,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IGHV4-34",
+    "consequence": "synonymous_variant",
+    "aa_change": "L30=",
+    "flank11": "CTGTAGCTGCA"
+  },
+  {
+    "chr": "16",
+    "pos": 9768884,
+    "ref": "G",
+    "alt": "A",
+    "gene": "GRIN2A",
+    "consequence": "synonymous_variant",
+    "aa_change": "S854=",
+    "flank11": "CGGTCGGAGCA"
+  },
+  {
+    "chr": "3",
+    "pos": 147410350,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ZIC1",
+    "consequence": "missense_variant",
+    "aa_change": "H80N",
+    "flank11": "GCCATCACCAT"
+  },
+  {
+    "chr": "7",
+    "pos": 91995803,
+    "ref": "A",
+    "alt": "C",
+    "gene": "AKAP9",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "ATGGTATGTTT"
+  },
+  {
+    "chr": "5",
+    "pos": 146049170,
+    "ref": "G",
+    "alt": "C",
+    "gene": "SH3RF2",
+    "consequence": "missense_variant",
+    "aa_change": "G416A",
+    "flank11": "GGACGGCTGGC"
+  },
+  {
+    "chr": "19",
+    "pos": 8882717,
+    "ref": "C",
+    "alt": "A",
+    "gene": "MUC16",
+    "consequence": "missense_variant",
+    "aa_change": "R519M",
+    "flank11": "TGTCCCTGTCC"
+  },
+  {
+    "chr": "2",
+    "pos": 188984851,
+    "ref": "A",
+    "alt": "G",
+    "gene": "COL3A1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GACTCAGGATC"
+  },
+  {
+    "chr": "2",
+    "pos": 177551092,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TTC30B",
+    "consequence": "missense_variant",
+    "aa_change": "G558R",
+    "flank11": "ATTTCCTTTGG"
+  },
+  {
+    "chr": "13",
+    "pos": 44434864,
+    "ref": "A",
+    "alt": "C",
+    "gene": "TSC22D1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "ACATCAAATGG"
+  },
+  {
+    "chr": "14",
+    "pos": 71723883,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SIPA1L1",
+    "consequence": "missense_variant",
+    "aa_change": "R1482K",
+    "flank11": "CACGAGAAAGT"
+  },
+  {
+    "chr": "16",
+    "pos": 51141975,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SALL1",
+    "consequence": "missense_variant",
+    "aa_change": "E83K",
+    "flank11": "GGTTTCGGGTG"
+  },
+  {
+    "chr": "5",
+    "pos": 40834604,
+    "ref": "C",
+    "alt": "T",
+    "gene": "RPL37",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCCTTCGTCTG"
+  },
+  {
+    "chr": "2",
+    "pos": 227307867,
+    "ref": "G",
+    "alt": "A",
+    "gene": "COL4A3",
+    "consequence": "synonymous_variant",
+    "aa_change": "G32=",
+    "flank11": "AGTGGGTTTTC"
+  },
+  {
+    "chr": "17",
+    "pos": 49722507,
+    "ref": "G",
+    "alt": "A",
+    "gene": "FAM117A",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TTTTCGGTGGT"
+  },
+  {
+    "chr": "15",
+    "pos": 45368223,
+    "ref": "A",
+    "alt": "G",
+    "gene": "GATM",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CCCACAACTAT"
+  },
+  {
+    "chr": "4",
+    "pos": 155214711,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NPY2R",
+    "consequence": "missense_variant",
+    "aa_change": "H258Y",
+    "flank11": "ATGACCACTAC"
+  },
+  {
+    "chr": "12",
+    "pos": 114398683,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TBX5",
+    "consequence": "missense_variant",
+    "aa_change": "R84C",
+    "flank11": "CAGGCGGCCAG"
+  },
+  {
+    "chr": "6",
+    "pos": 30952021,
+    "ref": "A",
+    "alt": "C",
+    "gene": "MUCL3",
+    "consequence": "missense_variant",
+    "aa_change": "K1253T",
+    "flank11": "AGAAAAGCCTA"
+  },
+  {
+    "chr": "1",
+    "pos": 32898288,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TMEM54",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "ATCAGCACCTT"
+  },
+  {
+    "chr": "1",
+    "pos": 206685456,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MAPKAPK2",
+    "consequence": "missense_variant",
+    "aa_change": "G76D",
+    "flank11": "CAACGGCAAAG"
+  },
+  {
+    "chr": "22",
+    "pos": 19820712,
+    "ref": "C",
+    "alt": "T",
+    "gene": "GNB1L",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CCAGGCCACTC"
+  },
+  {
+    "chr": "2",
+    "pos": 235052739,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SH3BP4",
+    "consequence": "missense_variant",
+    "aa_change": "V886L",
+    "flank11": "GGGTTGTGGAC"
+  },
+  {
+    "chr": "16",
+    "pos": 1505504,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TELO2",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCTGCCAGAGG"
+  },
+  {
+    "chr": "12",
+    "pos": 57203240,
+    "ref": "C",
+    "alt": "T",
+    "gene": "LRP1",
+    "consequence": "missense_variant",
+    "aa_change": "R172C",
+    "flank11": "CGGGGCGCTGG"
+  },
+  {
+    "chr": "11",
+    "pos": 6391650,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SMPD1",
+    "consequence": "synonymous_variant",
+    "aa_change": "A195=",
+    "flank11": "CCAGCCCCAGG"
+  },
+  {
+    "chr": "6",
+    "pos": 89352558,
+    "ref": "G",
+    "alt": "A",
+    "gene": "UBE2J1",
+    "consequence": "synonymous_variant",
+    "aa_change": "R4=",
+    "flank11": "TTGTAGCGGGT"
+  },
+  {
+    "chr": "12",
+    "pos": 92145398,
+    "ref": "C",
+    "alt": "G",
+    "gene": "BTG1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGCAGCTCCTG"
+  },
+  {
+    "chr": "12",
+    "pos": 4726757,
+    "ref": "A",
+    "alt": "C",
+    "gene": "GALNT8",
+    "consequence": "missense_variant",
+    "aa_change": "K146T",
+    "flank11": "CCGGAAGTTTG"
+  },
+  {
+    "chr": "2",
+    "pos": 203439820,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RAPH1",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGGTCGTGTGG"
+  },
+  {
+    "chr": "2",
+    "pos": 130373168,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PTPN18",
+    "consequence": "missense_variant",
+    "aa_change": "R443C",
+    "flank11": "ACCTGCGCATT"
+  },
+  {
+    "chr": "12",
+    "pos": 101362025,
+    "ref": "G",
+    "alt": "A",
+    "gene": "UTP20",
+    "consequence": "missense_variant",
+    "aa_change": "G1919R",
+    "flank11": "AGGTCGGAGAT"
+  },
+  {
+    "chr": "1",
+    "pos": 53103463,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SLC1A7",
+    "consequence": "missense_variant",
+    "aa_change": "H122N",
+    "flank11": "CACATGGGAGC"
+  },
+  {
+    "chr": "11",
+    "pos": 9664273,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SWAP70",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CCCAGCTCAAG"
+  },
+  {
+    "chr": "2",
+    "pos": 176189031,
+    "ref": "C",
+    "alt": "T",
+    "gene": "HOXD1",
+    "consequence": "missense_variant",
+    "aa_change": "P77L",
+    "flank11": "GCCTCCGGCCG"
+  },
+  {
+    "chr": "8",
+    "pos": 102254424,
+    "ref": "G",
+    "alt": "A",
+    "gene": "UBR5",
+    "consequence": "stop_gained",
+    "aa_change": "Q2753*",
+    "flank11": "ATGTTGGTCAT"
+  },
+  {
+    "chr": "10",
+    "pos": 123136141,
+    "ref": "T",
+    "alt": "C",
+    "gene": "HMX3",
+    "consequence": "missense_variant",
+    "aa_change": "F31L",
+    "flank11": "CCCCGTTCTCC"
+  },
+  {
+    "chr": "1",
+    "pos": 210160922,
+    "ref": "G",
+    "alt": "C",
+    "gene": "SYT14",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "GAGATGATAGG"
+  },
+  {
+    "chr": "4",
+    "pos": 25767554,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SEL1L3",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AAACAGAGAAA"
+  },
+  {
+    "chr": "6",
+    "pos": 44265013,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NFKBIE",
+    "consequence": "missense_variant",
+    "aa_change": "A112T",
+    "flank11": "GAGTGCTTCCA"
+  },
+  {
+    "chr": "9",
+    "pos": 96417820,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZNF367",
+    "consequence": "stop_gained",
+    "aa_change": "W71*",
+    "flank11": "CAGCGCCACGG"
+  },
+  {
+    "chr": "22",
+    "pos": 50287705,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PLXNB2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CTGGGCGCTGG"
+  },
+  {
+    "chr": "18",
+    "pos": 62268927,
+    "ref": "A",
+    "alt": "T",
+    "gene": "RELCH",
+    "consequence": "synonymous_variant",
+    "aa_change": "G909=",
+    "flank11": "ACAGGAGTCCT"
+  },
+  {
+    "chr": "13",
+    "pos": 96091400,
+    "ref": "G",
+    "alt": "A",
+    "gene": "HS6ST3",
+    "consequence": "missense_variant",
+    "aa_change": "G180S",
+    "flank11": "AAGCGGGTCAG"
+  },
+  {
+    "chr": "17",
+    "pos": 7674221,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TP53",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCTCCGGTTCA"
+  },
+  {
+    "chr": "6",
+    "pos": 29942774,
+    "ref": "T",
+    "alt": "G",
+    "gene": "HLA-A",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGAGGTATTTC"
+  },
+  {
+    "chr": "3",
+    "pos": 114350979,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZBTB20",
+    "consequence": "missense_variant",
+    "aa_change": "E367K",
+    "flank11": "ACTCTCGGTGC"
+  },
+  {
+    "chr": "10",
+    "pos": 100048783,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CPN1",
+    "consequence": "missense_variant",
+    "aa_change": "T199I",
+    "flank11": "CCACGGTCACA"
+  },
+  {
+    "chr": "3",
+    "pos": 15227901,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CAPN7",
+    "consequence": "missense_variant",
+    "aa_change": "R263Q",
+    "flank11": "GGTACGACCAG"
+  },
+  {
+    "chr": "5",
+    "pos": 149525046,
+    "ref": "T",
+    "alt": "A",
+    "gene": "CSNK1A1",
+    "consequence": "missense_variant",
+    "aa_change": "Q119L",
+    "flank11": "ATACCTGGTCA"
+  },
+  {
+    "chr": "1",
+    "pos": 118884939,
+    "ref": "T",
+    "alt": "G",
+    "gene": "TBX15",
+    "consequence": "missense_variant",
+    "aa_change": "K262N",
+    "flank11": "CTCAGTTTTTC"
+  },
+  {
+    "chr": "10",
+    "pos": 129843156,
+    "ref": "C",
+    "alt": "T",
+    "gene": "EBF3",
+    "consequence": "missense_variant",
+    "aa_change": "G392E",
+    "flank11": "GCATTCCGTAT"
+  },
+  {
+    "chr": "X",
+    "pos": 153444727,
+    "ref": "T",
+    "alt": "G",
+    "gene": "TREX2",
+    "consequence": "missense_variant",
+    "aa_change": "E278A",
+    "flank11": "AGGCCTCCAGG"
+  },
+  {
+    "chr": "1",
+    "pos": 81950190,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ADGRL2",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "ATAGTGCCTAC"
+  },
+  {
+    "chr": "9",
+    "pos": 124856496,
+    "ref": "C",
+    "alt": "T",
+    "gene": "WDR38",
+    "consequence": "missense_variant",
+    "aa_change": "H123Y",
+    "flank11": "CCGTACACATC"
+  },
+  {
+    "chr": "5",
+    "pos": 138465878,
+    "ref": "G",
+    "alt": "A",
+    "gene": "EGR1",
+    "consequence": "missense_variant",
+    "aa_change": "M39I",
+    "flank11": "ATGATGCTGCT"
+  },
+  {
+    "chr": "10",
+    "pos": 69265701,
+    "ref": "C",
+    "alt": "T",
+    "gene": "HKDC1",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGCGGCCCAGC"
+  },
+  {
+    "chr": "5",
+    "pos": 7766801,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ADCY2",
+    "consequence": "missense_variant",
+    "aa_change": "L737F",
+    "flank11": "TTTTCCTCCCG"
+  },
+  {
+    "chr": "6",
+    "pos": 75181186,
+    "ref": "A",
+    "alt": "C",
+    "gene": "COL12A1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GAAAAACTAAG"
+  },
+  {
+    "chr": "8",
+    "pos": 112645150,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CSMD3",
+    "consequence": "missense_variant",
+    "aa_change": "S1090F",
+    "flank11": "TCAGAGAATTT"
+  },
+  {
+    "chr": "X",
+    "pos": 119581527,
+    "ref": "G",
+    "alt": "T",
+    "gene": "UBE2A",
+    "consequence": "stop_gained",
+    "aa_change": "E25*",
+    "flank11": "CAATAGAATTC"
+  },
+  {
+    "chr": "7",
+    "pos": 93426361,
+    "ref": "C",
+    "alt": "A",
+    "gene": "CALCR",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TCAAGCAGATG"
+  },
+  {
+    "chr": "17",
+    "pos": 3669329,
+    "ref": "G",
+    "alt": "A",
+    "gene": "EMC6",
+    "consequence": "synonymous_variant",
+    "aa_change": "L61=",
+    "flank11": "GTCCTGCTCTC"
+  },
+  {
+    "chr": "12",
+    "pos": 26917395,
+    "ref": "T",
+    "alt": "G",
+    "gene": "INTS13",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CTATTTACATC"
+  },
+  {
+    "chr": "8",
+    "pos": 87286553,
+    "ref": "T",
+    "alt": "A",
+    "gene": "CNBD1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L164=",
+    "flank11": "AAACTTGAAAA"
+  },
+  {
+    "chr": "X",
+    "pos": 12976793,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TMSB4X",
+    "consequence": "synonymous_variant",
+    "aa_change": "K39=",
+    "flank11": "GAGAAGCAAGC"
+  },
+  {
+    "chr": "20",
+    "pos": 44757773,
+    "ref": "T",
+    "alt": "A",
+    "gene": "RIMS4",
+    "consequence": "splice_acceptor_variant",
+    "aa_change": "X117_splice",
+    "flank11": "TCCCCTGGAAG"
+  },
+  {
+    "chr": "X",
+    "pos": 109624684,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KCNE5",
+    "consequence": "missense_variant",
+    "aa_change": "A113T",
+    "flank11": "CTCGGCGTCGG"
+  },
+  {
+    "chr": "5",
+    "pos": 140877144,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PCDHA12",
+    "consequence": "missense_variant",
+    "aa_change": "E558K",
+    "flank11": "TGGACGAGAAC"
+  },
+  {
+    "chr": "X",
+    "pos": 154366564,
+    "ref": "T",
+    "alt": "G",
+    "gene": "FLNA",
+    "consequence": "missense_variant",
+    "aa_change": "K355Q",
+    "flank11": "CACCTTATGAG"
+  },
+  {
+    "chr": "20",
+    "pos": 21706515,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PAX1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GCTTGCGCATT"
+  },
+  {
+    "chr": "14",
+    "pos": 106276769,
+    "ref": "A",
+    "alt": "G",
+    "gene": "IGHV1-24",
+    "consequence": "missense_variant",
+    "aa_change": "S44P",
+    "flank11": "TCCGGAAACCT"
+  },
+  {
+    "chr": "5",
+    "pos": 170911062,
+    "ref": "T",
+    "alt": "G",
+    "gene": "RANBP17",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TTGACTTCATT"
+  },
+  {
+    "chr": "6",
+    "pos": 99550257,
+    "ref": "T",
+    "alt": "G",
+    "gene": "CCNC",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TGTCCTGCACA"
+  },
+  {
+    "chr": "1",
+    "pos": 100158263,
+    "ref": "C",
+    "alt": "A",
+    "gene": "LRRC39",
+    "consequence": "missense_variant",
+    "aa_change": "V161F",
+    "flank11": "GTTAACAGCCA"
+  },
+  {
+    "chr": "6",
+    "pos": 71887129,
+    "ref": "A",
+    "alt": "G",
+    "gene": "RIMS1",
+    "consequence": "missense_variant",
+    "aa_change": "I36V",
+    "flank11": "ACATTATCATG"
+  },
+  {
+    "chr": "3",
+    "pos": 186790159,
+    "ref": "T",
+    "alt": "C",
+    "gene": "RFC4",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TGTGATAATAG"
+  },
+  {
+    "chr": "1",
+    "pos": 222547910,
+    "ref": "G",
+    "alt": "A",
+    "gene": "HHIPL2",
+    "consequence": "synonymous_variant",
+    "aa_change": "C45=",
+    "flank11": "TCCAGGCACTG"
+  },
+  {
+    "chr": "9",
+    "pos": 119208778,
+    "ref": "C",
+    "alt": "T",
+    "gene": "BRINP1",
+    "consequence": "synonymous_variant",
+    "aa_change": "K362=",
+    "flank11": "AAAAGCTTGCG"
+  },
+  {
+    "chr": "14",
+    "pos": 105771356,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IGHG3",
+    "consequence": "synonymous_variant",
+    "aa_change": "S17=",
+    "flank11": "GAGGTGCTCCT"
+  },
+  {
+    "chr": "7",
+    "pos": 122994906,
+    "ref": "T",
+    "alt": "C",
+    "gene": "TAS2R16",
+    "consequence": "missense_variant",
+    "aa_change": "I243M",
+    "flank11": "ATGAGTATGGT"
+  },
+  {
+    "chr": "5",
+    "pos": 178964737,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ZNF454",
+    "consequence": "missense_variant",
+    "aa_change": "K111N",
+    "flank11": "ATAAAGGAAAG"
+  },
+  {
+    "chr": "2",
+    "pos": 77518451,
+    "ref": "G",
+    "alt": "T",
+    "gene": "LRRTM4",
+    "consequence": "missense_variant",
+    "aa_change": "S473Y",
+    "flank11": "TTTCAGACTCT"
+  },
+  {
+    "chr": "1",
+    "pos": 247896168,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR2W3",
+    "consequence": "synonymous_variant",
+    "aa_change": "A194=",
+    "flank11": "GTGGCCATCGA"
+  },
+  {
+    "chr": "19",
+    "pos": 8903229,
+    "ref": "C",
+    "alt": "G",
+    "gene": "MUC16",
+    "consequence": "missense_variant",
+    "aa_change": "G12829R",
+    "flank11": "GGTCCCAGGAG"
+  },
+  {
+    "chr": "7",
+    "pos": 2947649,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CARD11",
+    "consequence": "missense_variant",
+    "aa_change": "C49Y",
+    "flank11": "CCTTACACTGA"
+  },
+  {
+    "chr": "1",
+    "pos": 228369996,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OBSCN",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CTGAACGTCCT"
+  },
+  {
+    "chr": "7",
+    "pos": 98231844,
+    "ref": "C",
+    "alt": "A",
+    "gene": "TECPR1",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGATGCTGTCC"
+  },
+  {
+    "chr": "16",
+    "pos": 57996637,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZNF319",
+    "consequence": "synonymous_variant",
+    "aa_change": "K543=",
+    "flank11": "ACACACTTGAA"
+  },
+  {
+    "chr": "12",
+    "pos": 34026307,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ALG10",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TTAATGGTGGA"
+  },
+  {
+    "chr": "3",
+    "pos": 78617985,
+    "ref": "T",
+    "alt": "G",
+    "gene": "ROBO1",
+    "consequence": "missense_variant",
+    "aa_change": "Y1211S",
+    "flank11": "AGCCATAGGTA"
+  },
+  {
+    "chr": "16",
+    "pos": 72104045,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DHX38",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AAGCCGACCTG"
+  },
+  {
+    "chr": "20",
+    "pos": 51791657,
+    "ref": "T",
+    "alt": "G",
+    "gene": "SALL4",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CTGGCTGAGCA"
+  },
+  {
+    "chr": "19",
+    "pos": 23361713,
+    "ref": "A",
+    "alt": "T",
+    "gene": "ZNF91",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TGTATAGTAAG"
+  },
+  {
+    "chr": "3",
+    "pos": 31981081,
+    "ref": "G",
+    "alt": "A",
+    "gene": "OSBPL10",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGAGAGCAGGA"
+  },
+  {
+    "chr": "8",
+    "pos": 47929174,
+    "ref": "A",
+    "alt": "C",
+    "gene": "PRKDC",
+    "consequence": "missense_variant",
+    "aa_change": "V686G",
+    "flank11": "GACTAACTCCC"
+  },
+  {
+    "chr": "18",
+    "pos": 63895282,
+    "ref": "G",
+    "alt": "T",
+    "gene": "SERPINB2",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "ATGAAGTGGGA"
+  },
+  {
+    "chr": "15",
+    "pos": 88639505,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ISG20",
+    "consequence": "missense_variant",
+    "aa_change": "G47R",
+    "flank11": "CTGAGGGAGAG"
+  },
+  {
+    "chr": "16",
+    "pos": 15786729,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MYH11",
+    "consequence": "synonymous_variant",
+    "aa_change": "G178=",
+    "flank11": "GACTCGCCTCT"
+  },
+  {
+    "chr": "22",
+    "pos": 22687093,
+    "ref": "G",
+    "alt": "C",
+    "gene": "IGLV3-25",
+    "consequence": "missense_variant",
+    "aa_change": "W53C",
+    "flank11": "TATTGGTACCA"
+  },
+  {
+    "chr": "1",
+    "pos": 55083361,
+    "ref": "C",
+    "alt": "T",
+    "gene": "USP24",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AATTCCTTGCT"
+  },
+  {
+    "chr": "17",
+    "pos": 39401374,
+    "ref": "T",
+    "alt": "G",
+    "gene": "FBXL20",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TGCTCTTGGTC"
+  },
+  {
+    "chr": "5",
+    "pos": 170808616,
+    "ref": "G",
+    "alt": "A",
+    "gene": "GABRP",
+    "consequence": "synonymous_variant",
+    "aa_change": "L232=",
+    "flank11": "AGATTGGTCTT"
+  },
+  {
+    "chr": "4",
+    "pos": 7054423,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TADA2B",
+    "consequence": "missense_variant",
+    "aa_change": "R119Q",
+    "flank11": "CGTGCGGAAGC"
+  },
+  {
+    "chr": "12",
+    "pos": 57745857,
+    "ref": "T",
+    "alt": "C",
+    "gene": "TSPAN31",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CCTTATTGCAG"
+  },
+  {
+    "chr": "14",
+    "pos": 41887097,
+    "ref": "A",
+    "alt": "C",
+    "gene": "LRFN5",
+    "consequence": "missense_variant",
+    "aa_change": "N158H",
+    "flank11": "ATAATAATCTA"
+  },
+  {
+    "chr": "4",
+    "pos": 57005349,
+    "ref": "G",
+    "alt": "T",
+    "gene": "POLR2B",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GAAAAGAATTA"
+  },
+  {
+    "chr": "X",
+    "pos": 91879204,
+    "ref": "C",
+    "alt": "A",
+    "gene": "PCDH11X",
+    "consequence": "synonymous_variant",
+    "aa_change": "P988=",
+    "flank11": "GATCCCTACAG"
+  },
+  {
+    "chr": "9",
+    "pos": 122910990,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZBTB6",
+    "consequence": "synonymous_variant",
+    "aa_change": "K361=",
+    "flank11": "AATGTCTTCAA"
+  },
+  {
+    "chr": "5",
+    "pos": 168218240,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TENM2",
+    "consequence": "missense_variant",
+    "aa_change": "A1211V",
+    "flank11": "CATTGCGGGAC"
+  },
+  {
+    "chr": "2",
+    "pos": 1676989,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PXDN",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TACACGGTGTT"
+  },
+  {
+    "chr": "17",
+    "pos": 42564138,
+    "ref": "G",
+    "alt": "A",
+    "gene": "COASY",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CTATCGTGGGG"
+  },
+  {
+    "chr": "7",
+    "pos": 91265635,
+    "ref": "A",
+    "alt": "G",
+    "gene": "FZD1",
+    "consequence": "missense_variant",
+    "aa_change": "Q252R",
+    "flank11": "CCCTCAGCACG"
+  },
+  {
+    "chr": "17",
+    "pos": 39777767,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IKZF3",
+    "consequence": "missense_variant",
+    "aa_change": "A94V",
+    "flank11": "CACTTGCTAGT"
+  },
+  {
+    "chr": "14",
+    "pos": 19920717,
+    "ref": "C",
+    "alt": "A",
+    "gene": "OR4K5",
+    "consequence": "synonymous_variant",
+    "aa_change": "V37=",
+    "flank11": "ACAGTCATTGT"
+  },
+  {
+    "chr": "1",
+    "pos": 152313402,
+    "ref": "G",
+    "alt": "A",
+    "gene": "FLG",
+    "consequence": "missense_variant",
+    "aa_change": "S495L",
+    "flank11": "GGTGCGATCCT"
+  },
+  {
+    "chr": "6",
+    "pos": 124355334,
+    "ref": "G",
+    "alt": "C",
+    "gene": "NKAIN2",
+    "consequence": "missense_variant",
+    "aa_change": "G86A",
+    "flank11": "GGCTGGGGACC"
+  },
+  {
+    "chr": "2",
+    "pos": 80302785,
+    "ref": "C",
+    "alt": "A",
+    "gene": "LRRTM1",
+    "consequence": "synonymous_variant",
+    "aa_change": "P345=",
+    "flank11": "TACTCCGGGCT"
+  },
+  {
+    "chr": "14",
+    "pos": 106276731,
+    "ref": "C",
+    "alt": "G",
+    "gene": "IGHV1-24",
+    "consequence": "synonymous_variant",
+    "aa_change": "V56=",
+    "flank11": "TGTCGCACCCA"
+  },
+  {
+    "chr": "22",
+    "pos": 22881108,
+    "ref": "T",
+    "alt": "C",
+    "gene": "IGLV3-1",
+    "consequence": "missense_variant",
+    "aa_change": "S20P",
+    "flank11": "TGGCCTCCTAT"
+  },
+  {
+    "chr": "17",
+    "pos": 50088283,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ITGA3",
+    "consequence": "missense_variant",
+    "aa_change": "A1035V",
+    "flank11": "GAAGGCGGAGA"
+  },
+  {
+    "chr": "8",
+    "pos": 27469852,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CHRNA2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGCCCCGGAAG"
+  },
+  {
+    "chr": "11",
+    "pos": 1247511,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MUC5B",
+    "consequence": "missense_variant",
+    "aa_change": "T3544I",
+    "flank11": "AGCCACACCCA"
+  },
+  {
+    "chr": "8",
+    "pos": 113098946,
+    "ref": "C",
+    "alt": "A",
+    "gene": "CSMD3",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGTTCCTCCAC"
+  },
+  {
+    "chr": "1",
+    "pos": 149887565,
+    "ref": "G",
+    "alt": "A",
+    "gene": "H2AC21",
+    "consequence": "missense_variant",
+    "aa_change": "P118S",
+    "flank11": "CTTGGGCAACA"
+  },
+  {
+    "chr": "18",
+    "pos": 33745097,
+    "ref": "T",
+    "alt": "A",
+    "gene": "ASXL3",
+    "consequence": "missense_variant",
+    "aa_change": "V1750E",
+    "flank11": "GCTGGTGACGC"
+  },
+  {
+    "chr": "2",
+    "pos": 88886090,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IGKV4-1",
+    "consequence": "synonymous_variant",
+    "aa_change": "T100=",
+    "flank11": "CTCACCATCAG"
+  },
+  {
+    "chr": "3",
+    "pos": 173117423,
+    "ref": "A",
+    "alt": "C",
+    "gene": "SPATA16",
+    "consequence": "synonymous_variant",
+    "aa_change": "L103=",
+    "flank11": "TTGTCAAGTTC"
+  },
+  {
+    "chr": "9",
+    "pos": 72740129,
+    "ref": "A",
+    "alt": "C",
+    "gene": "TMC1",
+    "consequence": "missense_variant",
+    "aa_change": "K125Q",
+    "flank11": "CAAAAAAATTT"
+  },
+  {
+    "chr": "7",
+    "pos": 79453032,
+    "ref": "A",
+    "alt": "T",
+    "gene": "MAGI2",
+    "consequence": "missense_variant",
+    "aa_change": "C97S",
+    "flank11": "GACACACTTGA"
+  },
+  {
+    "chr": "2",
+    "pos": 186668899,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ITGAV",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "ATGGAGATCAA"
+  },
+  {
+    "chr": "1",
+    "pos": 248203517,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR2M3",
+    "consequence": "synonymous_variant",
+    "aa_change": "I150=",
+    "flank11": "TGGATCCTGGG"
+  },
+  {
+    "chr": "12",
+    "pos": 24995890,
+    "ref": "G",
+    "alt": "T",
+    "gene": "C12orf77",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TCCGTGTTCAT"
+  },
+  {
+    "chr": "5",
+    "pos": 40798176,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PRKAA1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGGAACTGAGT"
+  },
+  {
+    "chr": "6",
+    "pos": 25701219,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SCGN",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TCAGCGGGGTG"
+  },
+  {
+    "chr": "1",
+    "pos": 149886275,
+    "ref": "G",
+    "alt": "A",
+    "gene": "H2BC21",
+    "consequence": "synonymous_variant",
+    "aa_change": "Y122=",
+    "flank11": "CTGGTGTACTT"
+  },
+  {
+    "chr": "14",
+    "pos": 106770845,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IGHV2-70",
+    "consequence": "synonymous_variant",
+    "aa_change": "L30=",
+    "flank11": "TTCACCAGCGC"
+  },
+  {
+    "chr": "2",
+    "pos": 173359388,
+    "ref": "A",
+    "alt": "G",
+    "gene": "CDCA7",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "ACAGAAACCAA"
+  },
+  {
+    "chr": "6",
+    "pos": 33073537,
+    "ref": "C",
+    "alt": "T",
+    "gene": "HLA-DPA1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CACAGCTCTGA"
+  },
+  {
+    "chr": "12",
+    "pos": 7403617,
+    "ref": "C",
+    "alt": "A",
+    "gene": "CD163L1",
+    "consequence": "missense_variant",
+    "aa_change": "E452D",
+    "flank11": "GCTGACTCATT"
+  },
+  {
+    "chr": "8",
+    "pos": 104355163,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DCSTAMP",
+    "consequence": "missense_variant",
+    "aa_change": "R439Q",
+    "flank11": "AAGACGGCTGA"
+  },
+  {
+    "chr": "15",
+    "pos": 27871914,
+    "ref": "T",
+    "alt": "A",
+    "gene": "OCA2",
+    "consequence": "synonymous_variant",
+    "aa_change": "A696=",
+    "flank11": "AGATGTGCCAA"
+  },
+  {
+    "chr": "X",
+    "pos": 64193107,
+    "ref": "A",
+    "alt": "G",
+    "gene": "AMER1",
+    "consequence": "synonymous_variant",
+    "aa_change": "F60=",
+    "flank11": "CCACCAAAGAG"
+  },
+  {
+    "chr": "11",
+    "pos": 57313530,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TNKS1BP1",
+    "consequence": "synonymous_variant",
+    "aa_change": "T386=",
+    "flank11": "GGTGAGGTGGC"
+  },
+  {
+    "chr": "1",
+    "pos": 220153323,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RAB3GAP2",
+    "consequence": "synonymous_variant",
+    "aa_change": "P1243=",
+    "flank11": "GGAGTGGGTGT"
+  },
+  {
+    "chr": "4",
+    "pos": 82373603,
+    "ref": "G",
+    "alt": "A",
+    "gene": "HNRNPD",
+    "consequence": "stop_gained",
+    "aa_change": "Q26*",
+    "flank11": "CTCCTGCTCGC"
+  },
+  {
+    "chr": "X",
+    "pos": 55014992,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ALAS2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GTAGCCGCCCA"
+  },
+  {
+    "chr": "18",
+    "pos": 69054074,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CCDC102B",
+    "consequence": "synonymous_variant",
+    "aa_change": "L493=",
+    "flank11": "TCTCTGGATGA"
+  },
+  {
+    "chr": "1",
+    "pos": 100734625,
+    "ref": "C",
+    "alt": "T",
+    "gene": "VCAM1",
+    "consequence": "missense_variant",
+    "aa_change": "A547V",
+    "flank11": "AAAAGCGGAGA"
+  },
+  {
+    "chr": "2",
+    "pos": 167250293,
+    "ref": "G",
+    "alt": "C",
+    "gene": "XIRP2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GCAGAGCCAAA"
+  },
+  {
+    "chr": "1",
+    "pos": 9610515,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TMEM201",
+    "consequence": "missense_variant",
+    "aa_change": "S378F",
+    "flank11": "CTTCTCTCTTC"
+  },
+  {
+    "chr": "20",
+    "pos": 31845265,
+    "ref": "G",
+    "alt": "A",
+    "gene": "FOXS1",
+    "consequence": "missense_variant",
+    "aa_change": "T93M",
+    "flank11": "CCAGCGTCCAG"
+  },
+  {
+    "chr": "X",
+    "pos": 141176840,
+    "ref": "C",
+    "alt": "A",
+    "gene": "LDOC1",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GGGAGCTCTCG"
+  },
+  {
+    "chr": "12",
+    "pos": 78006578,
+    "ref": "T",
+    "alt": "A",
+    "gene": "NAV3",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CACCATGTTGA"
+  },
+  {
+    "chr": "21",
+    "pos": 31946157,
+    "ref": "C",
+    "alt": "T",
+    "gene": "HUNK",
+    "consequence": "synonymous_variant",
+    "aa_change": "I244=",
+    "flank11": "AAAATCGATGT"
+  },
+  {
+    "chr": "17",
+    "pos": 31852863,
+    "ref": "A",
+    "alt": "C",
+    "gene": "COPRS",
+    "consequence": "missense_variant",
+    "aa_change": "F100V",
+    "flank11": "ATTAAAAAGAT"
+  },
+  {
+    "chr": "7",
+    "pos": 31339181,
+    "ref": "G",
+    "alt": "A",
+    "gene": "NEUROD6",
+    "consequence": "stop_gained",
+    "aa_change": "Q30*",
+    "flank11": "AATTTGCTTCT"
+  },
+  {
+    "chr": "14",
+    "pos": 105854705,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IGHM",
+    "consequence": "synonymous_variant",
+    "aa_change": "L334=",
+    "flank11": "TGGCAGCAAGT"
+  },
+  {
+    "chr": "7",
+    "pos": 95324453,
+    "ref": "G",
+    "alt": "C",
+    "gene": "PON1",
+    "consequence": "missense_variant",
+    "aa_change": "T8S",
+    "flank11": "AGAGGGTGAGC"
+  },
+  {
+    "chr": "4",
+    "pos": 147539919,
+    "ref": "G",
+    "alt": "A",
+    "gene": "EDNRA",
+    "consequence": "missense_variant",
+    "aa_change": "E226K",
+    "flank11": "ATAACGAGATG"
+  },
+  {
+    "chr": "6",
+    "pos": 10430255,
+    "ref": "T",
+    "alt": "A",
+    "gene": "LINC00518",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TCCATTACCTC"
+  },
+  {
+    "chr": "1",
+    "pos": 154965600,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SHC1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L523=",
+    "flank11": "CCAGTGAGCAC"
+  },
+  {
+    "chr": "20",
+    "pos": 35705240,
+    "ref": "G",
+    "alt": "C",
+    "gene": "RBM39",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TTTTTGTCAAC"
+  },
+  {
+    "chr": "3",
+    "pos": 27174690,
+    "ref": "G",
+    "alt": "T",
+    "gene": "NEK10",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GACAGGATTTC"
+  },
+  {
+    "chr": "3",
+    "pos": 14728473,
+    "ref": "G",
+    "alt": "A",
+    "gene": "C3orf20",
+    "consequence": "synonymous_variant",
+    "aa_change": "E575=",
+    "flank11": "AAGGAGGAGGA"
+  },
+  {
+    "chr": "17",
+    "pos": 81954254,
+    "ref": "A",
+    "alt": "G",
+    "gene": "NOTUM",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CACTGACCTCC"
+  },
+  {
+    "chr": "11",
+    "pos": 102325253,
+    "ref": "T",
+    "alt": "A",
+    "gene": "BIRC3",
+    "consequence": "synonymous_variant",
+    "aa_change": "S248=",
+    "flank11": "GTTTCTAATCT"
+  },
+  {
+    "chr": "7",
+    "pos": 27182818,
+    "ref": "T",
+    "alt": "C",
+    "gene": "HOXA11",
+    "consequence": "missense_variant",
+    "aa_change": "Y277C",
+    "flank11": "CTGAGTAGTAC"
+  },
+  {
+    "chr": "3",
+    "pos": 25569798,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RARB",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "ACTTCGAAGCA"
+  },
+  {
+    "chr": "13",
+    "pos": 114239476,
+    "ref": "A",
+    "alt": "T",
+    "gene": "CDC16",
+    "consequence": "missense_variant",
+    "aa_change": "M122L",
+    "flank11": "GGGAAATGTCA"
+  },
+  {
+    "chr": "16",
+    "pos": 4860953,
+    "ref": "A",
+    "alt": "G",
+    "gene": "UBN1",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "TGCTCAGTGAG"
+  },
+  {
+    "chr": "1",
+    "pos": 93876353,
+    "ref": "T",
+    "alt": "C",
+    "gene": "DNTTIP2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TTCACTTTTTT"
+  },
+  {
+    "chr": "10",
+    "pos": 71293559,
+    "ref": "C",
+    "alt": "T",
+    "gene": "UNC5B",
+    "consequence": "stop_gained",
+    "aa_change": "Q643*",
+    "flank11": "CCCACCAGGGC"
+  },
+  {
+    "chr": "6",
+    "pos": 75308873,
+    "ref": "G",
+    "alt": "A",
+    "gene": "FILIP1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AGGCCGCTGGG"
+  },
+  {
+    "chr": "X",
+    "pos": 71242170,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZMYM3",
+    "consequence": "missense_variant",
+    "aa_change": "D1256N",
+    "flank11": "CGTACCTCGCC"
+  },
+  {
+    "chr": "10",
+    "pos": 87961095,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PTEN",
+    "consequence": "stop_gained",
+    "aa_change": "R144*",
+    "flank11": "CCAACCGATAC"
+  },
+  {
+    "chr": "19",
+    "pos": 48720908,
+    "ref": "C",
+    "alt": "A",
+    "gene": "RASIP1",
+    "consequence": "missense_variant",
+    "aa_change": "D928Y",
+    "flank11": "GGCATCGTCCG"
+  },
+  {
+    "chr": "9",
+    "pos": 129875363,
+    "ref": "C",
+    "alt": "T",
+    "gene": "USP20",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGCCGCCATGC"
+  },
+  {
+    "chr": "1",
+    "pos": 6148913,
+    "ref": "A",
+    "alt": "C",
+    "gene": "CHD5",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GAGGCAATGCA"
+  },
+  {
+    "chr": "7",
+    "pos": 122098827,
+    "ref": "C",
+    "alt": "G",
+    "gene": "AASS",
+    "consequence": "missense_variant",
+    "aa_change": "K482N",
+    "flank11": "AAAACCTTTCT"
+  },
+  {
+    "chr": "15",
+    "pos": 27957708,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OCA2",
+    "consequence": "missense_variant",
+    "aa_change": "R531H",
+    "flank11": "TCAGGCGCCAG"
+  },
+  {
+    "chr": "8",
+    "pos": 105801801,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ZFPM2",
+    "consequence": "missense_variant",
+    "aa_change": "S441R",
+    "flank11": "AGCAGCCGATG"
+  },
+  {
+    "chr": "1",
+    "pos": 203305749,
+    "ref": "G",
+    "alt": "A",
+    "gene": "BTG2",
+    "consequence": "splice_donor_variant",
+    "aa_change": "X48_splice",
+    "flank11": "CACAGGTGAGC"
+  },
+  {
+    "chr": "19",
+    "pos": 44266271,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ZNF233",
+    "consequence": "missense_variant",
+    "aa_change": "R30I",
+    "flank11": "CCAGAGAAAGC"
+  },
+  {
+    "chr": "19",
+    "pos": 57129161,
+    "ref": "A",
+    "alt": "G",
+    "gene": "USP29",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "ATATTAGAAAA"
+  },
+  {
+    "chr": "6",
+    "pos": 151585898,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CCDC170",
+    "consequence": "stop_gained",
+    "aa_change": "Q368*",
+    "flank11": "TCTCCCAGCTT"
+  },
+  {
+    "chr": "4",
+    "pos": 73139996,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ANKRD17",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CTCTCGTTCTA"
+  },
+  {
+    "chr": "19",
+    "pos": 2337607,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SPPL2B",
+    "consequence": "synonymous_variant",
+    "aa_change": "I117=",
+    "flank11": "CTCATCGTCAG"
+  },
+  {
+    "chr": "5",
+    "pos": 15928069,
+    "ref": "C",
+    "alt": "A",
+    "gene": "FBXL7",
+    "consequence": "missense_variant",
+    "aa_change": "L103I",
+    "flank11": "TCCGGCTCGCC"
+  },
+  {
+    "chr": "6",
+    "pos": 50836225,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TFAP2B",
+    "consequence": "missense_variant",
+    "aa_change": "R256W",
+    "flank11": "AGAGACGGCTG"
+  },
+  {
+    "chr": "18",
+    "pos": 32770303,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KLHL14",
+    "consequence": "stop_gained",
+    "aa_change": "Q97*",
+    "flank11": "CGGCTGCTGCT"
+  },
+  {
+    "chr": "9",
+    "pos": 94441023,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MFSD14B",
+    "consequence": "missense_variant",
+    "aa_change": "S145L",
+    "flank11": "CTTCTCGGTCA"
+  },
+  {
+    "chr": "7",
+    "pos": 151049116,
+    "ref": "T",
+    "alt": "G",
+    "gene": "ASIC3",
+    "consequence": "missense_variant",
+    "aa_change": "D77E",
+    "flank11": "CTGGATGAGCG"
+  },
+  {
+    "chr": "20",
+    "pos": 10277727,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SNAP25",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AAGAGGTAAGA"
+  },
+  {
+    "chr": "13",
+    "pos": 93227539,
+    "ref": "G",
+    "alt": "T",
+    "gene": "GPC6",
+    "consequence": "missense_variant",
+    "aa_change": "R28L",
+    "flank11": "GGCTCGGAGCT"
+  },
+  {
+    "chr": "7",
+    "pos": 85055723,
+    "ref": "A",
+    "alt": "G",
+    "gene": "SEMA3D",
+    "consequence": "synonymous_variant",
+    "aa_change": "V285=",
+    "flank11": "TTACAAACTCT"
+  },
+  {
+    "chr": "12",
+    "pos": 92144176,
+    "ref": "C",
+    "alt": "T",
+    "gene": "BTG1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "ATTTGCACGTT"
+  },
+  {
+    "chr": "2",
+    "pos": 101698522,
+    "ref": "A",
+    "alt": "T",
+    "gene": "MAP4K4",
+    "consequence": "5_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CACCTATGGAC"
+  },
+  {
+    "chr": "6",
+    "pos": 106095658,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PRDM1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CACACGTTTTG"
+  },
+  {
+    "chr": "6",
+    "pos": 27251990,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PRSS16",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "GCGGGGGCAAC"
+  },
+  {
+    "chr": "1",
+    "pos": 146994576,
+    "ref": "G",
+    "alt": "A",
+    "gene": "NBPF12",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "AATAAGCAGCC"
+  },
+  {
+    "chr": "2",
+    "pos": 211657820,
+    "ref": "C",
+    "alt": "G",
+    "gene": "ERBB4",
+    "consequence": "missense_variant",
+    "aa_change": "G601A",
+    "flank11": "TGGGACCGTTA"
+  },
+  {
+    "chr": "14",
+    "pos": 90259180,
+    "ref": "T",
+    "alt": "C",
+    "gene": "PSMC1",
+    "consequence": "synonymous_variant",
+    "aa_change": "G8=",
+    "flank11": "GGTGGTCATGG"
+  },
+  {
+    "chr": "11",
+    "pos": 124265295,
+    "ref": "G",
+    "alt": "A",
+    "gene": "OR8G5",
+    "consequence": "missense_variant",
+    "aa_change": "G122S",
+    "flank11": "ATGACGGCTAC"
+  },
+  {
+    "chr": "11",
+    "pos": 4804002,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR52R1",
+    "consequence": "missense_variant",
+    "aa_change": "V127M",
+    "flank11": "AGCCACGTAGC"
+  },
+  {
+    "chr": "14",
+    "pos": 45223968,
+    "ref": "A",
+    "alt": "G",
+    "gene": "MIS18BP1",
+    "consequence": "synonymous_variant",
+    "aa_change": "G873=",
+    "flank11": "ATTAAACCAGG"
+  },
+  {
+    "chr": "1",
+    "pos": 247875952,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TRIM58",
+    "consequence": "synonymous_variant",
+    "aa_change": "A308=",
+    "flank11": "ACCGCCGACCT"
+  },
+  {
+    "chr": "13",
+    "pos": 23339024,
+    "ref": "A",
+    "alt": "G",
+    "gene": "SACS",
+    "consequence": "missense_variant",
+    "aa_change": "F868L",
+    "flank11": "TTTGAACTGAT"
+  },
+  {
+    "chr": "12",
+    "pos": 108292795,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CMKLR1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L56=",
+    "flank11": "TTGCCCAGAAT"
+  },
+  {
+    "chr": "20",
+    "pos": 17968407,
+    "ref": "A",
+    "alt": "G",
+    "gene": "SNX5",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CAGCAACTCGG"
+  },
+  {
+    "chr": "12",
+    "pos": 59771331,
+    "ref": "A",
+    "alt": "G",
+    "gene": "SLC16A7",
+    "consequence": "synonymous_variant",
+    "aa_change": "V110=",
+    "flank11": "GTGGTACAGCT"
+  },
+  {
+    "chr": "11",
+    "pos": 46542701,
+    "ref": "C",
+    "alt": "T",
+    "gene": "AMBRA1",
+    "consequence": "missense_variant",
+    "aa_change": "R439K",
+    "flank11": "TGGTTCTGGGC"
+  },
+  {
+    "chr": "3",
+    "pos": 126475362,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ZXDC",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGGCCGGAGGC"
+  },
+  {
+    "chr": "6",
+    "pos": 138941371,
+    "ref": "A",
+    "alt": "G",
+    "gene": "REPS1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L367=",
+    "flank11": "CATTAAGCTTT"
+  },
+  {
+    "chr": "16",
+    "pos": 79599668,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MAF",
+    "consequence": "missense_variant",
+    "aa_change": "G79S",
+    "flank11": "CGAGCCCGGGC"
+  },
+  {
+    "chr": "19",
+    "pos": 21973071,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ZNF208",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CTTATGTGTAG"
+  },
+  {
+    "chr": "22",
+    "pos": 22881308,
+    "ref": "G",
+    "alt": "C",
+    "gene": "IGLV3-1",
+    "consequence": "synonymous_variant",
+    "aa_change": "G86=",
+    "flank11": "TCTGGGAACAC"
+  },
+  {
+    "chr": "16",
+    "pos": 57137251,
+    "ref": "C",
+    "alt": "G",
+    "gene": "CPNE2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GTTTGCGGCCC"
+  },
+  {
+    "chr": "9",
+    "pos": 93654530,
+    "ref": "T",
+    "alt": "A",
+    "gene": "PHF2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "AATGCTACAAG"
+  },
+  {
+    "chr": "9",
+    "pos": 135699087,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SOHLH1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGGGCCGAGTC"
+  },
+  {
+    "chr": "1",
+    "pos": 169708421,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SELL",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CCTGTGTAACA"
+  },
+  {
+    "chr": "11",
+    "pos": 121118430,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TECTA",
+    "consequence": "synonymous_variant",
+    "aa_change": "C305=",
+    "flank11": "GTGTGCGAACC"
+  },
+  {
+    "chr": "8",
+    "pos": 143991296,
+    "ref": "C",
+    "alt": "G",
+    "gene": "GRINA",
+    "consequence": "missense_variant",
+    "aa_change": "P25A",
+    "flank11": "GGGGGCCCCAG"
+  },
+  {
+    "chr": "19",
+    "pos": 19545441,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CILP2",
+    "consequence": "missense_variant",
+    "aa_change": "R972C",
+    "flank11": "GCACCCGCGGC"
+  },
+  {
+    "chr": "11",
+    "pos": 55368483,
+    "ref": "T",
+    "alt": "C",
+    "gene": "OR4A15",
+    "consequence": "synonymous_variant",
+    "aa_change": "N170=",
+    "flank11": "CCCAATGTCAT"
+  },
+  {
+    "chr": "3",
+    "pos": 43303551,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SNRK",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TTGGCCAAGAA"
+  },
+  {
+    "chr": "3",
+    "pos": 35717317,
+    "ref": "A",
+    "alt": "T",
+    "gene": "ARPP21",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "ACAGTAACATA"
+  },
+  {
+    "chr": "20",
+    "pos": 57620267,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZBP1",
+    "consequence": "missense_variant",
+    "aa_change": "R10K",
+    "flank11": "CTTCTCTGCCC"
+  },
+  {
+    "chr": "19",
+    "pos": 48376118,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SYNGR4",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "ACCTCCGAAAT"
+  },
+  {
+    "chr": "1",
+    "pos": 2561729,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TNFRSF14",
+    "consequence": "stop_gained",
+    "aa_change": "W203*",
+    "flank11": "GGTATGGTGGT"
+  },
+  {
+    "chr": "2",
+    "pos": 47521419,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KCNK12",
+    "consequence": "missense_variant",
+    "aa_change": "D261N",
+    "flank11": "CAGGTCCCCGA"
+  },
+  {
+    "chr": "18",
+    "pos": 58390707,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NEDD4L",
+    "consequence": "missense_variant",
+    "aa_change": "S765L",
+    "flank11": "GACATCGCGAG"
+  },
+  {
+    "chr": "3",
+    "pos": 49163707,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CCDC71",
+    "consequence": "missense_variant",
+    "aa_change": "G168S",
+    "flank11": "GACACCTGGAT"
+  },
+  {
+    "chr": "1",
+    "pos": 197100879,
+    "ref": "C",
+    "alt": "A",
+    "gene": "ASPM",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TAACACCTTCA"
+  },
+  {
+    "chr": "19",
+    "pos": 53070193,
+    "ref": "T",
+    "alt": "C",
+    "gene": "ZNF160",
+    "consequence": "missense_variant",
+    "aa_change": "H114R",
+    "flank11": "CTGTGTGGAAT"
+  },
+  {
+    "chr": "17",
+    "pos": 75784918,
+    "ref": "C",
+    "alt": "T",
+    "gene": "UNK",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AGCTTCCTCGG"
+  },
+  {
+    "chr": "5",
+    "pos": 177368189,
+    "ref": "C",
+    "alt": "T",
+    "gene": "RGS14",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGCGCCGAGAG"
+  },
+  {
+    "chr": "11",
+    "pos": 86422574,
+    "ref": "G",
+    "alt": "T",
+    "gene": "CCDC81",
+    "consequence": "splice_region_variant",
+    "aa_change": "R606=",
+    "flank11": "CTCAGGGCTTC"
+  },
+  {
+    "chr": "12",
+    "pos": 92145427,
+    "ref": "G",
+    "alt": "A",
+    "gene": "BTG1",
+    "consequence": "synonymous_variant",
+    "aa_change": "L37=",
+    "flank11": "CTGCAGCTGTC"
+  },
+  {
+    "chr": "3",
+    "pos": 111594080,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ZBED2",
+    "consequence": "missense_variant",
+    "aa_change": "A41V",
+    "flank11": "GCATAGCACTC"
+  },
+  {
+    "chr": "4",
+    "pos": 8222919,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SH3TC1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCAGGCAGTTG"
+  },
+  {
+    "chr": "1",
+    "pos": 165695325,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ALDH9A1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TAAAAGCAGCC"
+  },
+  {
+    "chr": "16",
+    "pos": 89281994,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ANKRD11",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GACTTGTCTTT"
+  },
+  {
+    "chr": "9",
+    "pos": 87884934,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SPATA31E1",
+    "consequence": "synonymous_variant",
+    "aa_change": "G149=",
+    "flank11": "GCTGGCGAAGG"
+  },
+  {
+    "chr": "13",
+    "pos": 52087433,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NEK5",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TGGCTCGGCAG"
+  },
+  {
+    "chr": "19",
+    "pos": 56554627,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ZFP28",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGGGAGAAGCC"
+  },
+  {
+    "chr": "1",
+    "pos": 165353250,
+    "ref": "C",
+    "alt": "A",
+    "gene": "LMX1A",
+    "consequence": "missense_variant",
+    "aa_change": "S30I",
+    "flank11": "TGGGGCTCACC"
+  },
+  {
+    "chr": "16",
+    "pos": 85909086,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IRF8",
+    "consequence": "missense_variant",
+    "aa_change": "D91N",
+    "flank11": "GCCCAGATTTT"
+  },
+  {
+    "chr": "2",
+    "pos": 167249956,
+    "ref": "A",
+    "alt": "G",
+    "gene": "XIRP2",
+    "consequence": "missense_variant",
+    "aa_change": "Q2680R",
+    "flank11": "CAAGCAAAAGG"
+  },
+  {
+    "chr": "8",
+    "pos": 134600525,
+    "ref": "T",
+    "alt": "C",
+    "gene": "ZFAT",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CAAGATGTTAC"
+  },
+  {
+    "chr": "6",
+    "pos": 26217182,
+    "ref": "G",
+    "alt": "A",
+    "gene": "H2AC8",
+    "consequence": "missense_variant",
+    "aa_change": "A70T",
+    "flank11": "GCAACGCGGCT"
+  },
+  {
+    "chr": "11",
+    "pos": 26678789,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SLC5A12",
+    "consequence": "missense_variant",
+    "aa_change": "S501L",
+    "flank11": "AGATCGAGTAC"
+  },
+  {
+    "chr": "10",
+    "pos": 75150947,
+    "ref": "A",
+    "alt": "T",
+    "gene": "SAMD8",
+    "consequence": "missense_variant",
+    "aa_change": "H140L",
+    "flank11": "CAAACATTCTG"
+  },
+  {
+    "chr": "X",
+    "pos": 50196968,
+    "ref": "C",
+    "alt": "T",
+    "gene": "AKAP4",
+    "consequence": "missense_variant",
+    "aa_change": "G58S",
+    "flank11": "GTTGCCTTCTG"
+  },
+  {
+    "chr": "20",
+    "pos": 7940305,
+    "ref": "T",
+    "alt": "G",
+    "gene": "HAO1",
+    "consequence": "missense_variant",
+    "aa_change": "N40H",
+    "flank11": "AATATTATCAG"
+  },
+  {
+    "chr": "1",
+    "pos": 157547169,
+    "ref": "G",
+    "alt": "A",
+    "gene": "FCRL5",
+    "consequence": "synonymous_variant",
+    "aa_change": "L27=",
+    "flank11": "GGCTGGAGGAA"
+  },
+  {
+    "chr": "4",
+    "pos": 102885410,
+    "ref": "A",
+    "alt": "T",
+    "gene": "CISD2",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "ATTGTAGGTGT"
+  },
+  {
+    "chr": "3",
+    "pos": 114236543,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ZNF80",
+    "consequence": "missense_variant",
+    "aa_change": "R178W",
+    "flank11": "GTGCCGGGTTA"
+  },
+  {
+    "chr": "5",
+    "pos": 41038831,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MROH2B",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CACTGCTCCAT"
+  },
+  {
+    "chr": "2",
+    "pos": 222639598,
+    "ref": "A",
+    "alt": "T",
+    "gene": "FARSB",
+    "consequence": "stop_gained",
+    "aa_change": "L146*",
+    "flank11": "GATGTAATTTC"
+  },
+  {
+    "chr": "18",
+    "pos": 6985623,
+    "ref": "T",
+    "alt": "C",
+    "gene": "LAMA1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TCTTCTTGAAC"
+  },
+  {
+    "chr": "4",
+    "pos": 55092622,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KDR",
+    "consequence": "stop_gained",
+    "aa_change": "R1022*",
+    "flank11": "CTTTCGCGATG"
+  },
+  {
+    "chr": "11",
+    "pos": 10806045,
+    "ref": "T",
+    "alt": "A",
+    "gene": "EIF4G2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GGAACTCGCTG"
+  },
+  {
+    "chr": "10",
+    "pos": 95042967,
+    "ref": "A",
+    "alt": "G",
+    "gene": "CYP2C8",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "ACTGTATCTCT"
+  },
+  {
+    "chr": "9",
+    "pos": 133255783,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ABO",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "ACCTTGGTGGG"
+  },
+  {
+    "chr": "13",
+    "pos": 42303765,
+    "ref": "C",
+    "alt": "T",
+    "gene": "AKAP11",
+    "consequence": "synonymous_variant",
+    "aa_change": "A1673=",
+    "flank11": "GCAGCCGACAG"
+  },
+  {
+    "chr": "9",
+    "pos": 137264278,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NELFB",
+    "consequence": "missense_variant",
+    "aa_change": "R321W",
+    "flank11": "GAGAGCGGTTC"
+  },
+  {
+    "chr": "4",
+    "pos": 65490694,
+    "ref": "C",
+    "alt": "T",
+    "gene": "EPHA5",
+    "consequence": "missense_variant",
+    "aa_change": "R362Q",
+    "flank11": "CATTCCGAGGA"
+  },
+  {
+    "chr": "12",
+    "pos": 18290934,
+    "ref": "C",
+    "alt": "G",
+    "gene": "PIK3C2G",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CGTATCAGCTC"
+  },
+  {
+    "chr": "6",
+    "pos": 27867213,
+    "ref": "C",
+    "alt": "G",
+    "gene": "H1-5",
+    "consequence": "missense_variant",
+    "aa_change": "G106A",
+    "flank11": "AGGAGCCAGAA"
+  },
+  {
+    "chr": "4",
+    "pos": 110476933,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ENPEP",
+    "consequence": "synonymous_variant",
+    "aa_change": "A173=",
+    "flank11": "GAGGCGGAGGA"
+  },
+  {
+    "chr": "1",
+    "pos": 240472409,
+    "ref": "G",
+    "alt": "T",
+    "gene": "FMN2",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AGAAAGGAAAA"
+  },
+  {
+    "chr": "6",
+    "pos": 26158298,
+    "ref": "C",
+    "alt": "T",
+    "gene": "H2BC5",
+    "consequence": "synonymous_variant",
+    "aa_change": "Y43=",
+    "flank11": "GTGTACAAGGT"
+  },
+  {
+    "chr": "11",
+    "pos": 94850200,
+    "ref": "G",
+    "alt": "A",
+    "gene": "AMOTL1",
+    "consequence": "missense_variant",
+    "aa_change": "E579K",
+    "flank11": "ACATCGAGATC"
+  },
+  {
+    "chr": "5",
+    "pos": 37703044,
+    "ref": "G",
+    "alt": "A",
+    "gene": "WDR70",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGAGCGTAGGA"
+  },
+  {
+    "chr": "2",
+    "pos": 165994362,
+    "ref": "T",
+    "alt": "G",
+    "gene": "SCN1A",
+    "consequence": "missense_variant",
+    "aa_change": "S1535R",
+    "flank11": "GATGCTTATGT"
+  },
+  {
+    "chr": "6",
+    "pos": 26045584,
+    "ref": "C",
+    "alt": "T",
+    "gene": "H3C3",
+    "consequence": "synonymous_variant",
+    "aa_change": "S58=",
+    "flank11": "AAGTCCACCGA"
+  },
+  {
+    "chr": "20",
+    "pos": 22583046,
+    "ref": "C",
+    "alt": "T",
+    "gene": "FOXA2",
+    "consequence": "missense_variant",
+    "aa_change": "A66T",
+    "flank11": "GCCCGCGCTCA"
+  },
+  {
+    "chr": "X",
+    "pos": 101254433,
+    "ref": "C",
+    "alt": "T",
+    "gene": "DRP2",
+    "consequence": "synonymous_variant",
+    "aa_change": "S584=",
+    "flank11": "ACATCCAGTGA"
+  },
+  {
+    "chr": "12",
+    "pos": 53289544,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ESPL1",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CTTCCCCCAGC"
+  },
+  {
+    "chr": "3",
+    "pos": 9653680,
+    "ref": "G",
+    "alt": "C",
+    "gene": "MTMR14",
+    "consequence": "synonymous_variant",
+    "aa_change": "V73=",
+    "flank11": "AGCGTGATTCC"
+  },
+  {
+    "chr": "1",
+    "pos": 119623905,
+    "ref": "A",
+    "alt": "G",
+    "gene": "ZNF697",
+    "consequence": "synonymous_variant",
+    "aa_change": "H146=",
+    "flank11": "GAGAGATGTCG"
+  },
+  {
+    "chr": "10",
+    "pos": 7637268,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ITIH5",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TGAAGCGGCAG"
+  },
+  {
+    "chr": "12",
+    "pos": 57747061,
+    "ref": "A",
+    "alt": "C",
+    "gene": "TSPAN31",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "AGAAAAGTTTC"
+  },
+  {
+    "chr": "9",
+    "pos": 100441967,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MSANTD3",
+    "consequence": "missense_variant",
+    "aa_change": "A10V",
+    "flank11": "GCCTGCCAAAT"
+  },
+  {
+    "chr": "6",
+    "pos": 32940809,
+    "ref": "C",
+    "alt": "T",
+    "gene": "AL645941.2",
+    "consequence": "missense_variant",
+    "aa_change": "S32N",
+    "flank11": "TCATGCTCTGC"
+  },
+  {
+    "chr": "1",
+    "pos": 167772483,
+    "ref": "A",
+    "alt": "G",
+    "gene": "MPZL1",
+    "consequence": "missense_variant",
+    "aa_change": "E156G",
+    "flank11": "CGTAGAAAAAG"
+  },
+  {
+    "chr": "X",
+    "pos": 50379661,
+    "ref": "C",
+    "alt": "A",
+    "gene": "DGKK",
+    "consequence": "missense_variant",
+    "aa_change": "G943V",
+    "flank11": "TGATACCTCCA"
+  },
+  {
+    "chr": "22",
+    "pos": 28795616,
+    "ref": "A",
+    "alt": "C",
+    "gene": "XBP1",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AAGGAACTGGG"
+  },
+  {
+    "chr": "2",
+    "pos": 154709654,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KCNJ3",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "AACTGGATGTA"
+  },
+  {
+    "chr": "11",
+    "pos": 801002,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PIDD1",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "GTGACCTGGAA"
+  },
+  {
+    "chr": "18",
+    "pos": 67511955,
+    "ref": "G",
+    "alt": "T",
+    "gene": "DSEL",
+    "consequence": "missense_variant",
+    "aa_change": "T895K",
+    "flank11": "AGGCTGTAGGA"
+  },
+  {
+    "chr": "X",
+    "pos": 105906459,
+    "ref": "T",
+    "alt": "A",
+    "gene": "NRK",
+    "consequence": "missense_variant",
+    "aa_change": "N297K",
+    "flank11": "AAAAATTTCCT"
+  },
+  {
+    "chr": "12",
+    "pos": 111644301,
+    "ref": "C",
+    "alt": "T",
+    "gene": "BRAP",
+    "consequence": "synonymous_variant",
+    "aa_change": "E529=",
+    "flank11": "TGTCCCTCCTG"
+  },
+  {
+    "chr": "4",
+    "pos": 170005797,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MFAP3L",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TTAGCGGTGGC"
+  },
+  {
+    "chr": "11",
+    "pos": 102324747,
+    "ref": "G",
+    "alt": "A",
+    "gene": "BIRC3",
+    "consequence": "missense_variant",
+    "aa_change": "D80N",
+    "flank11": "GAGGAGACAGT"
+  },
+  {
+    "chr": "17",
+    "pos": 44352682,
+    "ref": "C",
+    "alt": "T",
+    "gene": "GRN",
+    "consequence": "missense_variant",
+    "aa_change": "R556C",
+    "flank11": "ATCGGCGCCAC"
+  },
+  {
+    "chr": "6",
+    "pos": 394899,
+    "ref": "T",
+    "alt": "C",
+    "gene": "IRF4",
+    "consequence": "missense_variant",
+    "aa_change": "C99R",
+    "flank11": "TGCGGTGCGCT"
+  },
+  {
+    "chr": "21",
+    "pos": 40075066,
+    "ref": "C",
+    "alt": "T",
+    "gene": "DSCAM",
+    "consequence": "missense_variant",
+    "aa_change": "R1372Q",
+    "flank11": "CCCGCCGCCTC"
+  },
+  {
+    "chr": "2",
+    "pos": 237753362,
+    "ref": "T",
+    "alt": "C",
+    "gene": "LRRFIP1",
+    "consequence": "synonymous_variant",
+    "aa_change": "A155=",
+    "flank11": "AATGCTCAGCT"
+  },
+  {
+    "chr": "1",
+    "pos": 203084019,
+    "ref": "G",
+    "alt": "A",
+    "gene": "MYOG",
+    "consequence": "missense_variant",
+    "aa_change": "T189M",
+    "flank11": "CAGCCGTGAGC"
+  },
+  {
+    "chr": "20",
+    "pos": 24978883,
+    "ref": "C",
+    "alt": "T",
+    "gene": "APMAP",
+    "consequence": "splice_acceptor_variant",
+    "aa_change": "X56_splice",
+    "flank11": "TGAAGCTGCAA"
+  },
+  {
+    "chr": "8",
+    "pos": 76863799,
+    "ref": "A",
+    "alt": "T",
+    "gene": "ZFHX4",
+    "consequence": "missense_variant",
+    "aa_change": "D3336V",
+    "flank11": "CAACGATGCTT"
+  },
+  {
+    "chr": "18",
+    "pos": 78996928,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SALL3",
+    "consequence": "missense_variant",
+    "aa_change": "A1170V",
+    "flank11": "CCCCGCGAGAC"
+  },
+  {
+    "chr": "2",
+    "pos": 130074328,
+    "ref": "C",
+    "alt": "T",
+    "gene": "POTEF",
+    "consequence": "synonymous_variant",
+    "aa_change": "S1048=",
+    "flank11": "GACAGCGAGGC"
+  },
+  {
+    "chr": "X",
+    "pos": 48918614,
+    "ref": "C",
+    "alt": "G",
+    "gene": "PIM2",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGATACTCGGC"
+  },
+  {
+    "chr": "16",
+    "pos": 23603587,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PALB2",
+    "consequence": "missense_variant",
+    "aa_change": "G850S",
+    "flank11": "CTGACCGAGAA"
+  },
+  {
+    "chr": "3",
+    "pos": 148741780,
+    "ref": "T",
+    "alt": "G",
+    "gene": "AGTR1",
+    "consequence": "missense_variant",
+    "aa_change": "F249V",
+    "flank11": "TTTTCTTTTTC"
+  },
+  {
+    "chr": "16",
+    "pos": 28951204,
+    "ref": "C",
+    "alt": "T",
+    "gene": "NFATC2IP",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCGCTCGCGGT"
+  },
+  {
+    "chr": "20",
+    "pos": 32985775,
+    "ref": "T",
+    "alt": "C",
+    "gene": "SUN5",
+    "consequence": "synonymous_variant",
+    "aa_change": "S286=",
+    "flank11": "CTGCCTGACAA"
+  },
+  {
+    "chr": "19",
+    "pos": 43774337,
+    "ref": "G",
+    "alt": "C",
+    "gene": "KCNN4",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "GCTGCGGTAGG"
+  },
+  {
+    "chr": "7",
+    "pos": 95396333,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PON3",
+    "consequence": "synonymous_variant",
+    "aa_change": "A6=",
+    "flank11": "ACCAGCGCCAC"
+  },
+  {
+    "chr": "1",
+    "pos": 152311861,
+    "ref": "G",
+    "alt": "C",
+    "gene": "FLG",
+    "consequence": "missense_variant",
+    "aa_change": "H1009D",
+    "flank11": "TGCGTGAGGAG"
+  },
+  {
+    "chr": "11",
+    "pos": 56542853,
+    "ref": "C",
+    "alt": "T",
+    "gene": "OR5M11",
+    "consequence": "synonymous_variant",
+    "aa_change": "T135=",
+    "flank11": "CTGGACGTTTT"
+  },
+  {
+    "chr": "14",
+    "pos": 70459292,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ADAM21",
+    "consequence": "missense_variant",
+    "aa_change": "R598K",
+    "flank11": "TTTAAGGATGA"
+  },
+  {
+    "chr": "7",
+    "pos": 102308862,
+    "ref": "G",
+    "alt": "A",
+    "gene": "SH2B2",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "CTGCAGAAGCA"
+  },
+  {
+    "chr": "4",
+    "pos": 119538961,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PDE5A",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "TTACCGCTAAC"
+  },
+  {
+    "chr": "12",
+    "pos": 130164479,
+    "ref": "G",
+    "alt": "C",
+    "gene": "FZD10",
+    "consequence": "missense_variant",
+    "aa_change": "V513L",
+    "flank11": "TGCTGGTGGTG"
+  },
+  {
+    "chr": "5",
+    "pos": 160615964,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ATP10B",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TACAACCTATG"
+  },
+  {
+    "chr": "16",
+    "pos": 10907864,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CIITA",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TGCGAGGTACC"
+  },
+  {
+    "chr": "5",
+    "pos": 141201390,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PCDHB11",
+    "consequence": "missense_variant",
+    "aa_change": "P174L",
+    "flank11": "CTCCCCGGCTT"
+  },
+  {
+    "chr": "17",
+    "pos": 28592636,
+    "ref": "T",
+    "alt": "C",
+    "gene": "SPAG5",
+    "consequence": "missense_variant",
+    "aa_change": "E218G",
+    "flank11": "ACTCCTCTAAG"
+  },
+  {
+    "chr": "2",
+    "pos": 29002653,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TOGARAM2",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "CATCCCTACCA"
+  },
+  {
+    "chr": "19",
+    "pos": 46375702,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PPP5C",
+    "consequence": "synonymous_variant",
+    "aa_change": "G153=",
+    "flank11": "GCGGGCGACGA"
+  },
+  {
+    "chr": "3",
+    "pos": 134559314,
+    "ref": "C",
+    "alt": "T",
+    "gene": "CEP63",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "TTTGACTTCCT"
+  },
+  {
+    "chr": "8",
+    "pos": 17548837,
+    "ref": "G",
+    "alt": "C",
+    "gene": "SLC7A2",
+    "consequence": "missense_variant",
+    "aa_change": "S271T",
+    "flank11": "AGCAAGTGCCA"
+  },
+  {
+    "chr": "4",
+    "pos": 883399,
+    "ref": "C",
+    "alt": "A",
+    "gene": "GAK",
+    "consequence": "intron_variant",
+    "aa_change": "",
+    "flank11": "AGGAACAACCG"
+  },
+  {
+    "chr": "14",
+    "pos": 105855922,
+    "ref": "C",
+    "alt": "A",
+    "gene": "IGHM",
+    "consequence": "missense_variant",
+    "aa_change": "K99N",
+    "flank11": "ACGTTCTTTTC"
+  },
+  {
+    "chr": "1",
+    "pos": 160880632,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ITLN1",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGTCGCCAAAA"
+  },
+  {
+    "chr": "5",
+    "pos": 141345509,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PCDHGA3",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TTGACCGAGGA"
+  },
+  {
+    "chr": "22",
+    "pos": 50179242,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PANX2",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TCGACGAGCCG"
+  },
+  {
+    "chr": "2",
+    "pos": 218663134,
+    "ref": "G",
+    "alt": "A",
+    "gene": "BCS1L",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "CTCAGGCTGGA"
+  },
+  {
+    "chr": "10",
+    "pos": 86366314,
+    "ref": "C",
+    "alt": "T",
+    "gene": "GRID1",
+    "consequence": "missense_variant",
+    "aa_change": "G27S",
+    "flank11": "CTTACCGATGT"
+  },
+  {
+    "chr": "17",
+    "pos": 19777714,
+    "ref": "A",
+    "alt": "C",
+    "gene": "ULK2",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GACTGAACCTG"
+  },
+  {
+    "chr": "12",
+    "pos": 52791706,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KRT3",
+    "consequence": "synonymous_variant",
+    "aa_change": "E433=",
+    "flank11": "ACACCCTCGAT"
+  },
+  {
+    "chr": "11",
+    "pos": 118501804,
+    "ref": "C",
+    "alt": "T",
+    "gene": "KMT2A",
+    "consequence": "missense_variant",
+    "aa_change": "P2110L",
+    "flank11": "AACACCCAGTT"
+  },
+  {
+    "chr": "15",
+    "pos": 41711188,
+    "ref": "C",
+    "alt": "T",
+    "gene": "MGA",
+    "consequence": "stop_gained",
+    "aa_change": "Q975*",
+    "flank11": "CACAGCAGCAG"
+  },
+  {
+    "chr": "11",
+    "pos": 117503941,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DSCAML1",
+    "consequence": "missense_variant",
+    "aa_change": "R755C",
+    "flank11": "GTGGCGGATCA"
+  },
+  {
+    "chr": "17",
+    "pos": 61483246,
+    "ref": "C",
+    "alt": "T",
+    "gene": "TBX4",
+    "consequence": "synonymous_variant",
+    "aa_change": "P457=",
+    "flank11": "CTGCCCACCCT"
+  },
+  {
+    "chr": "14",
+    "pos": 29577432,
+    "ref": "G",
+    "alt": "T",
+    "gene": "PRKD1",
+    "consequence": "synonymous_variant",
+    "aa_change": "R849=",
+    "flank11": "CTCTCGCAAAT"
+  },
+  {
+    "chr": "5",
+    "pos": 141662168,
+    "ref": "G",
+    "alt": "A",
+    "gene": "ARAP3",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TCACCGACCGG"
+  },
+  {
+    "chr": "10",
+    "pos": 24620183,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ARHGAP21",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TCATTCGCCTG"
+  },
+  {
+    "chr": "6",
+    "pos": 49786387,
+    "ref": "T",
+    "alt": "G",
+    "gene": "PGK2",
+    "consequence": "missense_variant",
+    "aa_change": "K267N",
+    "flank11": "ATATCTTTAAC"
+  },
+  {
+    "chr": "16",
+    "pos": 50776238,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CYLD",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "TTGGGGACAAA"
+  },
+  {
+    "chr": "7",
+    "pos": 57120069,
+    "ref": "G",
+    "alt": "T",
+    "gene": "ZNF479",
+    "consequence": "missense_variant",
+    "aa_change": "S449Y",
+    "flank11": "TTGAGGATAAG"
+  },
+  {
+    "chr": "18",
+    "pos": 31331733,
+    "ref": "G",
+    "alt": "A",
+    "gene": "DSG1",
+    "consequence": "missense_variant",
+    "aa_change": "A184T",
+    "flank11": "CTGACGCAGAT"
+  },
+  {
+    "chr": "3",
+    "pos": 49713980,
+    "ref": "C",
+    "alt": "T",
+    "gene": "RNF123",
+    "consequence": "synonymous_variant",
+    "aa_change": "L970=",
+    "flank11": "GGATCCTGGTG"
+  },
+  {
+    "chr": "2",
+    "pos": 89244861,
+    "ref": "T",
+    "alt": "C",
+    "gene": "IGKV2-30",
+    "consequence": "missense_variant",
+    "aa_change": "T94A",
+    "flank11": "ATCAGTGCCTG"
+  },
+  {
+    "chr": "12",
+    "pos": 76030703,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PHLDA1",
+    "consequence": "stop_gained",
+    "aa_change": "Q347*",
+    "flank11": "GAGCTGCTGGG"
+  },
+  {
+    "chr": "16",
+    "pos": 20318267,
+    "ref": "A",
+    "alt": "C",
+    "gene": "GP2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GTTAAACCGGG"
+  },
+  {
+    "chr": "4",
+    "pos": 67665226,
+    "ref": "A",
+    "alt": "G",
+    "gene": "UBA6",
+    "consequence": "missense_variant",
+    "aa_change": "I287T",
+    "flank11": "CAGCTATGCCT"
+  },
+  {
+    "chr": "18",
+    "pos": 33746245,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ASXL3",
+    "consequence": "missense_variant",
+    "aa_change": "P2133S",
+    "flank11": "AAAAGCCTTTT"
+  },
+  {
+    "chr": "2",
+    "pos": 124434652,
+    "ref": "T",
+    "alt": "C",
+    "gene": "CNTNAP5",
+    "consequence": "missense_variant",
+    "aa_change": "L233P",
+    "flank11": "GGAACTCCAGA"
+  },
+  {
+    "chr": "22",
+    "pos": 50281726,
+    "ref": "T",
+    "alt": "A",
+    "gene": "PLXNB2",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "TCGCCTTGTTC"
+  },
+  {
+    "chr": "14",
+    "pos": 106349514,
+    "ref": "G",
+    "alt": "A",
+    "gene": "IGHV4-31",
+    "consequence": "missense_variant",
+    "aa_change": "A42V",
+    "flank11": "AGACAGCGCAG"
+  },
+  {
+    "chr": "16",
+    "pos": 75612861,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ADAT1",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CCCCACCTGCA"
+  },
+  {
+    "chr": "1",
+    "pos": 156532982,
+    "ref": "C",
+    "alt": "T",
+    "gene": "IQGAP3",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CACCTCAGAAG"
+  },
+  {
+    "chr": "X",
+    "pos": 118975528,
+    "ref": "G",
+    "alt": "A",
+    "gene": "LONRF3",
+    "consequence": "missense_variant",
+    "aa_change": "G250S",
+    "flank11": "ACGAGGGCAAC"
+  },
+  {
+    "chr": "20",
+    "pos": 63662883,
+    "ref": "G",
+    "alt": "A",
+    "gene": "RTEL1",
+    "consequence": "missense_variant",
+    "aa_change": "V202I",
+    "flank11": "ACAACGTAGAA"
+  },
+  {
+    "chr": "4",
+    "pos": 145902373,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ZNF827",
+    "consequence": "missense_variant",
+    "aa_change": "A296T",
+    "flank11": "CCTTGCGGCCA"
+  },
+  {
+    "chr": "22",
+    "pos": 22901226,
+    "ref": "C",
+    "alt": "G",
+    "gene": "IGLC2",
+    "consequence": "missense_variant",
+    "aa_change": "S84R",
+    "flank11": "AGAAGCTACAG"
+  },
+  {
+    "chr": "X",
+    "pos": 72635212,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PHKA1",
+    "consequence": "missense_variant",
+    "aa_change": "R553C",
+    "flank11": "CCAGCGGCTAC"
+  },
+  {
+    "chr": "2",
+    "pos": 178617906,
+    "ref": "G",
+    "alt": "T",
+    "gene": "TTN",
+    "consequence": "missense_variant",
+    "aa_change": "D6875E",
+    "flank11": "GACAGGTCTTC"
+  },
+  {
+    "chr": "22",
+    "pos": 42211909,
+    "ref": "G",
+    "alt": "A",
+    "gene": "TCF20",
+    "consequence": "missense_variant",
+    "aa_change": "R1133W",
+    "flank11": "GCTCCGTACTC"
+  },
+  {
+    "chr": "14",
+    "pos": 105644707,
+    "ref": "C",
+    "alt": "G",
+    "gene": "IGHG2",
+    "consequence": "synonymous_variant",
+    "aa_change": "L28=",
+    "flank11": "TTGACCAGGCA"
+  },
+  {
+    "chr": "2",
+    "pos": 233454853,
+    "ref": "T",
+    "alt": "A",
+    "gene": "DGKD",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "CGCGATGAGCA"
+  },
+  {
+    "chr": "19",
+    "pos": 35267587,
+    "ref": "G",
+    "alt": "A",
+    "gene": "LSR",
+    "consequence": "downstream_gene_variant",
+    "aa_change": "",
+    "flank11": "GGGCGGCTACT"
+  },
+  {
+    "chr": "5",
+    "pos": 134158504,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SKP1",
+    "consequence": "3_prime_UTR_variant",
+    "aa_change": "",
+    "flank11": "TCTTGCGAATC"
+  },
+  {
+    "chr": "15",
+    "pos": 44715516,
+    "ref": "A",
+    "alt": "T",
+    "gene": "B2M",
+    "consequence": "upstream_gene_variant",
+    "aa_change": "",
+    "flank11": "ATCCGACATTG"
+  },
+  {
+    "chr": "19",
+    "pos": 9758052,
+    "ref": "T",
+    "alt": "C",
+    "gene": "ZNF846",
+    "consequence": "splice_region_variant",
+    "aa_change": "",
+    "flank11": "CACACTCCTTA"
+  },
+  {
+    "chr": "8",
+    "pos": 1771284,
+    "ref": "G",
+    "alt": "C",
+    "gene": "CLN8",
+    "consequence": "missense_variant",
+    "aa_change": "S77T",
+    "flank11": "TCAGAGCACAG"
+  },
+  {
+    "chr": "12",
+    "pos": 122622545,
+    "ref": "G",
+    "alt": "A",
+    "gene": "KNTC1",
+    "consequence": "synonymous_variant",
+    "aa_change": "K2151=",
+    "flank11": "TTGAAGATGCA"
+  },
+  {
+    "chr": "4",
+    "pos": 76367298,
+    "ref": "A",
+    "alt": "C",
+    "gene": "CCDC158",
+    "consequence": "non_coding_transcript_exon_variant",
+    "aa_change": "",
+    "flank11": "CCTTAAGTTCC"
+  },
+  {
+    "chr": "17",
+    "pos": 43953326,
+    "ref": "C",
+    "alt": "T",
+    "gene": "PYY",
+    "consequence": "missense_variant",
+    "aa_change": "R53H",
+    "flank11": "AGTGGCGCAGG"
+  },
+  {
+    "chr": "6",
+    "pos": 134174587,
+    "ref": "C",
+    "alt": "T",
+    "gene": "SGK1",
+    "consequence": "splice_acceptor_variant",
+    "aa_change": "X90_splice",
+    "flank11": "GAAAGCTGTGG"
+  },
+  {
+    "chr": "1",
+    "pos": 226737402,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ITPKB",
+    "consequence": "synonymous_variant",
+    "aa_change": "E19=",
+    "flank11": "TTCATCTCGTT"
+  },
+  {
+    "chr": "5",
+    "pos": 7727246,
+    "ref": "T",
+    "alt": "C",
+    "gene": "ADCY2",
+    "consequence": "missense_variant",
+    "aa_change": "I619T",
+    "flank11": "GCAGATTCTCG"
+  },
+  {
+    "chr": "5",
+    "pos": 55128553,
+    "ref": "G",
+    "alt": "A",
+    "gene": "CDC20B",
+    "consequence": "synonymous_variant",
+    "aa_change": "Y254=",
+    "flank11": "CAGATGTATAC"
+  },
+  {
+    "chr": "12",
+    "pos": 109239875,
+    "ref": "C",
+    "alt": "T",
+    "gene": "ACACB",
+    "consequence": "synonymous_variant",
+    "aa_change": "L1570=",
+    "flank11": "TGCTCCTGGAG"
+  },
+  {
+    "chr": "5",
+    "pos": 140850160,
+    "ref": "G",
+    "alt": "A",
+    "gene": "PCDHA9",
+    "consequence": "synonymous_variant",
+    "aa_change": "V555=",
+    "flank11": "TTCGTGCTGGA"
+  },
+  {
+    "chr": "1",
+    "pos": 237417116,
+    "ref": "A",
+    "alt": "C",
+    "gene": "RYR2",
+    "consequence": "synonymous_variant",
+    "aa_change": "R281=",
+    "flank11": "CGCTAAGAGTT"
+  },
+  {
+    "chr": "14",
+    "pos": 106714715,
+    "ref": "G",
+    "alt": "T",
+    "gene": "IGHV1-69",
+    "consequence": "missense_variant",
+    "aa_change": "S107Y",
+    "flank11": "CCTCAGATCTC"
+  },
+  {
+    "chr": "19",
+    "pos": 39826671,
+    "ref": "C",
+    "alt": "T",
+    "gene": "DYRK1B",
+    "consequence": "splice_donor_variant",
+    "aa_change": "X443_splice",
+    "flank11": "ACCCACCAGAA"
+  }
+]

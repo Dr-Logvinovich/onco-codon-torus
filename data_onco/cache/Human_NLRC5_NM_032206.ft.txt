@@ -1,0 +1,126 @@
+>Feature ref|NM_032206.5|
+1	6759	gene
+			gene	NLRC5
+			gene_syn	CLR16.1
+			gene_syn	NOD27
+			gene_syn	NOD4
+			gene_desc	NLR family CARD domain containing 5
+			db_xref	GeneID:84166
+			db_xref	HGNC:HGNC:29933
+			db_xref	MIM:613537
+1	39	exon
+			inference	alignment:Splign:2.1.0
+40	154	exon
+			inference	alignment:Splign:2.1.0
+125	127	misc_feature
+			note	upstream in-frame stop codon
+155	461	exon
+			inference	alignment:Splign:2.1.0
+167	5767	CDS
+			product	protein NLRC5 isoform 1
+			product	nucleotide-binding oligomerization domains 27
+			product	NOD-like receptor C5
+			product	nucleotide-binding oligomerization domain, leucine rich repeat and CARD domain containing 5
+			product	caterpiller protein 16.1
+			product	nucleotide-binding oligomerization domain protein 4
+			protein_id	ref|NP_115582.4|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS10773.1
+462	521	exon
+			inference	alignment:Splign:2.1.0
+522	590	exon
+			inference	alignment:Splign:2.1.0
+591	2241	exon
+			inference	alignment:Splign:2.1.0
+2242	2325	exon
+			inference	alignment:Splign:2.1.0
+2326	2409	exon
+			inference	alignment:Splign:2.1.0
+2410	2493	exon
+			inference	alignment:Splign:2.1.0
+2494	2583	exon
+			inference	alignment:Splign:2.1.0
+2584	2643	exon
+			inference	alignment:Splign:2.1.0
+2644	2709	exon
+			inference	alignment:Splign:2.1.0
+2710	2793	exon
+			inference	alignment:Splign:2.1.0
+2794	2877	exon
+			inference	alignment:Splign:2.1.0
+2878	2967	exon
+			inference	alignment:Splign:2.1.0
+2968	3036	exon
+			inference	alignment:Splign:2.1.0
+3037	3105	exon
+			inference	alignment:Splign:2.1.0
+3106	3195	exon
+			inference	alignment:Splign:2.1.0
+3196	3279	exon
+			inference	alignment:Splign:2.1.0
+3280	3369	exon
+			inference	alignment:Splign:2.1.0
+3370	3414	exon
+			inference	alignment:Splign:2.1.0
+3415	3504	exon
+			inference	alignment:Splign:2.1.0
+3505	3588	exon
+			inference	alignment:Splign:2.1.0
+3589	3672	exon
+			inference	alignment:Splign:2.1.0
+3673	3762	exon
+			inference	alignment:Splign:2.1.0
+3763	3825	exon
+			inference	alignment:Splign:2.1.0
+3826	3912	exon
+			inference	alignment:Splign:2.1.0
+3913	3996	exon
+			inference	alignment:Splign:2.1.0
+3997	4086	exon
+			inference	alignment:Splign:2.1.0
+4087	4152	exon
+			inference	alignment:Splign:2.1.0
+4153	4236	exon
+			inference	alignment:Splign:2.1.0
+4237	4320	exon
+			inference	alignment:Splign:2.1.0
+4321	4407	exon
+			inference	alignment:Splign:2.1.0
+4408	4488	exon
+			inference	alignment:Splign:2.1.0
+4489	4572	exon
+			inference	alignment:Splign:2.1.0
+4573	4665	exon
+			inference	alignment:Splign:2.1.0
+4666	4749	exon
+			inference	alignment:Splign:2.1.0
+4750	4833	exon
+			inference	alignment:Splign:2.1.0
+4834	4917	exon
+			inference	alignment:Splign:2.1.0
+4918	5001	exon
+			inference	alignment:Splign:2.1.0
+5002	5085	exon
+			inference	alignment:Splign:2.1.0
+5086	5169	exon
+			inference	alignment:Splign:2.1.0
+5170	5247	exon
+			inference	alignment:Splign:2.1.0
+5248	5331	exon
+			inference	alignment:Splign:2.1.0
+5332	5403	exon
+			inference	alignment:Splign:2.1.0
+5404	5487	exon
+			inference	alignment:Splign:2.1.0
+5488	5571	exon
+			inference	alignment:Splign:2.1.0
+5572	5655	exon
+			inference	alignment:Splign:2.1.0
+5656	6759	exon
+			inference	alignment:Splign:2.1.0
+6739	6744	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+6759	6759	polyA_site
+			note	major polyA site
+

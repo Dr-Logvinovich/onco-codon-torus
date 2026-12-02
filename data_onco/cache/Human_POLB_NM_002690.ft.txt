@@ -1,0 +1,56 @@
+>Feature ref|NM_002690.3|
+1	1290	gene
+			gene	POLB
+			gene_desc	DNA polymerase beta
+			db_xref	GeneID:5423
+			db_xref	HGNC:HGNC:9174
+			db_xref	MIM:174760
+1	192	exon
+			inference	alignment:Splign:2.1.0
+99	101	misc_feature
+			note	upstream in-frame stop codon
+132	1139	CDS
+			product	DNA polymerase beta
+			product	DNA polymerase beta subunit
+			product	polymerase (DNA directed), beta
+			product	DNA pol beta
+			product	polymerase (DNA) beta
+			product	AP lyase
+			product	5'-dRP lyase
+			product	5'-deoxyribose-phosphate lyase
+			EC_number	2.7.7.7
+			EC_number	4.2.99.18
+			protein_id	ref|NP_002681.1|
+			db_xref	CCDS:CCDS6129.1
+193	250	exon
+			inference	alignment:Splign:2.1.0
+251	317	exon
+			inference	alignment:Splign:2.1.0
+318	392	exon
+			inference	alignment:Splign:2.1.0
+393	451	exon
+			inference	alignment:Splign:2.1.0
+452	501	exon
+			inference	alignment:Splign:2.1.0
+502	553	exon
+			inference	alignment:Splign:2.1.0
+554	608	exon
+			inference	alignment:Splign:2.1.0
+609	681	exon
+			inference	alignment:Splign:2.1.0
+682	752	exon
+			inference	alignment:Splign:2.1.0
+753	839	exon
+			inference	alignment:Splign:2.1.0
+840	904	exon
+			inference	alignment:Splign:2.1.0
+905	1044	exon
+			inference	alignment:Splign:2.1.0
+1045	1290	exon
+			inference	alignment:Splign:2.1.0
+1269	1274	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+1290	1290	polyA_site
+			note	major polyA site
+

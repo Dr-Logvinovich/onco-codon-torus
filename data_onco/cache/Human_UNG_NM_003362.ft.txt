@@ -1,0 +1,41 @@
+>Feature ref|NM_003362.4|
+1	2093	gene
+			gene	UNG
+			gene_syn	DGU
+			gene_syn	HIGM4
+			gene_syn	HIGM5
+			gene_syn	UDG
+			gene_syn	UNG1
+			gene_syn	UNG15
+			gene_syn	UNG2
+			gene_desc	uracil DNA glycosylase
+			db_xref	GeneID:7374
+			db_xref	HGNC:HGNC:12572
+			db_xref	MIM:191525
+1	467	exon
+			inference	alignment:Splign:2.1.0
+84	86	misc_feature
+			note	upstream in-frame stop codon
+156	1070	CDS
+			product	uracil-DNA glycosylase isoform UNG1 precursor
+			product	uracil-DNA glycosylase 1, uracil-DNA glycosylase 2
+			EC_number	3.2.2.27
+			protein_id	ref|NP_003353.1|
+			note	isoform UNG1 precursor is encoded by transcript variant 1
+			db_xref	CCDS:CCDS9125.1
+468	563	exon
+			inference	alignment:Splign:2.1.0
+564	661	exon
+			inference	alignment:Splign:2.1.0
+662	750	exon
+			inference	alignment:Splign:2.1.0
+751	929	exon
+			inference	alignment:Splign:2.1.0
+930	2093	exon
+			inference	alignment:Splign:2.1.0
+2073	2078	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+2093	2093	polyA_site
+			note	major polyA site
+

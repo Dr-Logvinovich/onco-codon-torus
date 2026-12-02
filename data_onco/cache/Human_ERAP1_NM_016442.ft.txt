@@ -1,0 +1,75 @@
+>Feature ref|NM_016442.5|
+1	5337	gene
+			gene	ERAP1
+			gene_syn	A-LAP
+			gene_syn	ALAP
+			gene_syn	APPILS
+			gene_syn	ARTS-1
+			gene_syn	ARTS1
+			gene_syn	ERAAP
+			gene_syn	ERAAP1
+			gene_syn	PILS-AP
+			gene_syn	PILSAP
+			gene_desc	endoplasmic reticulum aminopeptidase 1
+			db_xref	GeneID:51752
+			db_xref	HGNC:HGNC:18173
+			db_xref	MIM:606832
+1	86	exon
+			inference	alignment:Splign:2.1.0
+87	627	exon
+			inference	alignment:Splign:2.1.0
+92	94	misc_feature
+			note	upstream in-frame stop codon
+104	2950	CDS
+			product	endoplasmic reticulum aminopeptidase 1 isoform a precursor
+			product	aminopeptidase regulator of TNFR1 shedding
+			product	puromycin-insensitive leucyl-specific aminopeptidase
+			product	aminopeptidase PILS
+			product	adipocyte-derived leucine aminopeptidase
+			product	endoplasmic reticulum aminopeptidase associated with antigen processing
+			product	type 1 tumor necrosis factor receptor shedding aminopeptidase regulator
+			protein_id	ref|NP_057526.3|
+			note	isoform a precursor is encoded by transcript variant 1
+			db_xref	CCDS:CCDS4085.1
+628	766	exon
+			inference	alignment:Splign:2.1.0
+767	901	exon
+			inference	alignment:Splign:2.1.0
+902	1022	exon
+			inference	alignment:Splign:2.1.0
+1023	1177	exon
+			inference	alignment:Splign:2.1.0
+1178	1291	exon
+			inference	alignment:Splign:2.1.0
+1292	1423	exon
+			inference	alignment:Splign:2.1.0
+1424	1555	exon
+			inference	alignment:Splign:2.1.0
+1556	1627	exon
+			inference	alignment:Splign:2.1.0
+1628	1782	exon
+			inference	alignment:Splign:2.1.0
+1783	1862	exon
+			inference	alignment:Splign:2.1.0
+1863	2046	exon
+			inference	alignment:Splign:2.1.0
+2047	2203	exon
+			inference	alignment:Splign:2.1.0
+2204	2388	exon
+			inference	alignment:Splign:2.1.0
+2389	2550	exon
+			inference	alignment:Splign:2.1.0
+2551	2691	exon
+			inference	alignment:Splign:2.1.0
+2692	2773	exon
+			inference	alignment:Splign:2.1.0
+2774	2921	exon
+			inference	alignment:Splign:2.1.0
+2922	5337	exon
+			inference	alignment:Splign:2.1.0
+5316	5321	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+5337	5337	polyA_site
+			note	major polyA site
+

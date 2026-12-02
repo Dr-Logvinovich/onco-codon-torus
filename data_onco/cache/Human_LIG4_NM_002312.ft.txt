@@ -1,0 +1,33 @@
+>Feature ref|NM_002312.3|
+1	4115	gene
+			gene	LIG4
+			gene_syn	LIG4S
+			gene_desc	DNA ligase 4
+			db_xref	GeneID:3981
+			db_xref	HGNC:HGNC:6601
+			db_xref	MIM:601837
+1	245	exon
+			inference	alignment:Splign:2.1.0
+246	4100	exon
+			inference	alignment:Splign:2.1.0
+247	249	misc_feature
+			note	upstream in-frame stop codon
+274	3009	CDS
+			product	DNA ligase 4 isoform 1
+			product	polynucleotide ligase
+			product	ligase IV, DNA, ATP-dependent
+			product	DNA repair enzyme
+			product	DNA joinase
+			product	polydeoxyribonucleotide synthase [ATP] 4
+			product	sealase
+			product	DNA ligase IV
+			EC_number	6.5.1.1
+			protein_id	ref|NP_002303.2|
+			note	isoform 1 is encoded by transcript variant 1
+			db_xref	CCDS:CCDS9508.1
+4074	4079	regulatory
+			note	hexamer: AATAAA
+			regulatory_class	polyA_signal_sequence
+4100	4100	polyA_site
+			note	major polyA site
+
