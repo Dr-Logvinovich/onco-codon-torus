@@ -1,0 +1,910 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,array,multirow,tabularx}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!65!black,
+    citecolor=teal!70!black,
+    urlcolor=blue!70!black,
+    pdftitle={The Onco-Torus Framework: Exact Klein V4 Chirality, Genetic-Code Diodes, and Zero-NMF Somatic Attribution Across 20 TCGA Cohorts},
+    pdfauthor={Victor Logvinovich, Jean-Claude Perez}
+}
+
+\graphicspath{{../results_onco/figures/}{results_onco/figures/}{figures/}{./}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\Vfour}{V_4}
+\newcommand{\Tcod}{T_4^3}
+\newcommand{\Wpp}{W_{++}}
+\newcommand{\Wpm}{W_{+-}}
+\newcommand{\Wmp}{W_{-+}}
+\newcommand{\Wmm}{W_{--}}
+\newcommand{\dSW}{\Delta\mathrm{SW}}
+\newcommand{\dRY}{\Delta\mathrm{RY}}
+\newcommand{\dKM}{\Delta\mathrm{KM}}
+\newcommand{\dKD}{\Delta\mathrm{KD}}
+\newcommand{\code}[1]{{\upshape\ttfamily #1}}
+
+\title{\textbf{The Onco-Torus Framework: Exact Klein $\Vfour$ Chirality, Genetic-Code Chiral Diodes, Zero-NMF Somatic Attribution, and the Middle-Strand Proton Interface Across 20 Human Cancer Cohorts}}
+
+\author{
+  \textbf{Victor Logvinovich}$^{1}$ and \textbf{Jean-Claude Perez}$^{2}$\\[6pt]
+  \small $^{1}$Master of Physical and Mathematical Sciences, Researcher in Pedagogical Sciences (Mathematics),\\
+  \small Kobrin, Belarus. \code{lomakez@icloud.com}, ORCID: \href{https://orcid.org/0009-0007-2040-6955}{0009-0007-2040-6955}\\[4pt]
+  \small $^{2}$PhD in Mathematics and Computer Science, Retired IBM AI European Research Centre, Montpellier;\\
+  \small Luc Montagnier Foundation. \code{jeanclaudeperez2@gmail.com}, ORCID: \href{https://orcid.org/0000-0001-6446-2042}{0000-0001-6446-2042}
+}
+
+\date{December 2, 2026 \quad $\cdot$ \quad Engine \code{onco\_torus\_probe.py v1.2.2} (\code{Zero-RNG}, \code{Zero-NMF}, $p=0$)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Mutational signature analysis in human oncology traditionally relies on stochastic Non-Negative Matrix Factorization (NMF) fitted empirically to 96 trinucleotide mutation counts, discarding double-stranded coding-strand chirality, cross-codon context, and the algebraic structure of the Standard Genetic Code. Here we unify viral host-restriction geometry (established previously for HIV-1) and human somatic oncogenesis within a single deterministic, simulation-free, zero-free-parameter ($p=0$, Zero-RNG, Zero-NMF) framework on the double-stranded codon torus $\Tcod = (\mathbb{Z}/4\mathbb{Z})^3$. Decomposing the $64\times 64$ adjacent triplet-pair transition operator under the Klein four-group $\Vfour = \{I, T, R, S\}$ splits somatic mutagenesis into four orthogonal subspaces ($\Wpp, \Wpm, \Wmp, \Wmm$) and yields eleven closed-form algebraic laws (\textbf{Theorems O0--O10}, verified by $36/36$ machine-checked self-tests).
+
+First, on the uniform $4^8$ 8-mer ensemble, cancer and viral restriction enzymes satisfy exact rational de novo chiral norms in $\Wmm$ (e.g., APOBEC3 \code{SBS2} $= 23/4{,}194{,}304$, \code{SBS13} $= 7/1{,}048{,}576$, UV \code{SBS7a} $= 1/131{,}072$, \code{AID SBS84} $= 4/524{,}288$) and closed-form cross-talk cosines bridging HIV-1 and cancer (including $\cos(\mathrm{SBS2}_{(-)}, \mathrm{HIV\ A3F}) = \sqrt{32/69}$ and $\cos(\mathrm{UV\ SBS7a}, \mathrm{HIV\ A3G}) = -1/\sqrt{3}$). Second, we prove that the Standard Genetic Code acts as a \textbf{chiral diode}: $100\%$ of active punctuation and charge-inversion channels violate mirror parity ($0/54$ symmetric stop-gain channels; \code{C>G}/\code{G>C} and \code{T>G}/\code{A>C} are exact $32:0$ one-way stop rectifiers), Alanine is the unique $100\%$ mirror-symmetric amino acid ($12/12$ channels), \code{POLE SBS10a} satisfies a Dual-Zero law ($3$ synonymous / $0$ stop on \code{TCT>TAT} vs.\ $0$ synonymous / $2$ stop on \code{AGA>ATA}), immune \code{AID (RCY>RTY)} has strictly $0$ coding-strand stop channels, and $6/6$ canonical substitution classes invert both mean Kyte--Doolittle hydropathy ($\dKD$) and MHC-I hydrophobic anchor balance across mirror strands. Third, decomposing the 4-base alphabet into Klein $\Vfour$ characters $(\chi_{\mathrm{SW}}, \chi_{\mathrm{RY}}, \chi_{\mathrm{KM}})$ yields exact orthogonality $\mathbf{M}^T\mathbf{M} = 8I_3$, an exact $\delta$-ladder ($\delta = (3\log_2 3 - 2)/64$) proving the closed-form identity $I(\mathrm{AA};\mathrm{SW}) = I(\mathrm{AA};\mathrm{KM}) = \frac{73}{32} - \frac{9}{32}\log_2 3 \approx 1.8355\text{ bits}$ with $+0.5472\text{ bits}$ ($+13.0\%$) XOR synergy, $93.53\%$ strand-odd dipole energy in second-position hydropathy, and proves that \code{T>C}/\code{A>G} (adenine base editing, ABE) is the unique substitution class with strictly $0/0$ stop-gain risk on both strands.
+
+Auditing $90$ human RefSeq genes, $10$ vertebrate species, and $20$ live NCI GDC TCGA cohorts ($22{,}800$ cohort SNVs plus $4{,}564$ targeted functional-panel SNVs, all anchored to Ensembl \code{hg38}) confirms these predictions without NMF fitting: (i) exact global active-set NNLS ($2^6$ and $2^8$ exact subsets) blindly recovers cohort etiology across all $12$ major cancers (\code{BLCA} $57.0\%$ APOBEC3, \code{SKCM} $78.0\%$ UV, \code{LUAD} $48.6\%$ smoking, \code{UCEC} $29.6\%$ POLE) with $1/R^2(n) = 1/R^2_\infty + c/n$ scaling ($R^2_{\mathrm{fit}} = 0.958\text{--}0.9999$); (ii) across $658$ oriented clinical stop-gained mutations, \code{POLE SBS10a} yields $0$ coding vs.\ $74$ opposite stops ($p = 1.06\times 10^{-22}$), \code{SBS10b} yields $64$ vs.\ $0$, \code{C>G} yields $50:0$ ($p = 1.8\times 10^{-15}$), and neutral-normalized decoupling unmasks a $1.69\times$ physical smoking TC-NER bias alongside $6.4\text{--}9.5\times$ true \code{C>T} stop-diode amplification; (iii) tumor suppressors and oncogenes undergo opposing coding-strand chiral flips in both APOBEC-high tumors (\code{TCW/WGA} $p = 2.67\times 10^{-12}$) and strictly zero-APOBEC CpG-clock tumors (\code{COAD+GBM+PAAD}: \code{C>T/G>A} $p = 1.29\times 10^{-12}$; empirical missense $\dKD = +1.72$ vs.\ $-0.98$, $p = 4.86\times 10^{-10}$); (iv) $20/20$ human tumor cohorts melt double-strand hydrogen bonds ($\dSW < 0$, $p = 1.91\times 10^{-6}$), while the single-bit proton order parameter $\dKM$ flips sign between TSGs ($+0.136$) and oncogenes ($-0.256$, $p = 1.82\times 10^{-12}$); and (v) $45.6\%$ ($305/669$) of clinical stops (up to $90\%$ in \code{SKCM} and $68\%$ in \code{PAAD}) are exact \emph{in silico} zero-stop-risk ABE inverses. Six explicit negative and boundary controls---including an honest negative result for codon-level Peto's Paradox across $10$ vertebrate species ($p = 0.786$) and the per-gene missense-only boundary of $\dKM$---delimit the exact scope of the framework.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Codon Torus $\Tcod$; Klein Four-Group $\Vfour$; Chiral Diodes; Zero-NMF Mutational Attribution; APOBEC3; POLE; CpG Clock; Middle-Strand Interface; Adenine Base Editing; Open Science.
+
+\noindent\textbf{Repository \& Offline Data:} \url{https://github.com/Dr-Logvinovich/onco-codon-torus} (MIT License; includes complete code, verification receipts, and cached TCGA/NCBI datasets for offline reproduction).
+
+\tableofcontents
+\newpage
+
+% =====================================================================
+\section{Introduction}
+\label{sec:intro}
+% =====================================================================
+
+Human somatic mutagenesis and antiviral innate immunity share the same biochemical machinery. Host cytidine deaminases of the APOBEC3 family restrict retroviruses such as HIV-1 by editing minus-strand cytidines into uracils, leaving massive plus-strand \code{G>A} scars; in human epithelial cancers, off-target APOBEC3A/3B activity produces the \code{SBS2} (\code{TCW>TTW}) and \code{SBS13} (\code{TCW>TGW}) somatic mutational signatures~\cite{Roberts2013,Alexandrov2020}. Likewise, host zinc-finger antiviral protein (ZAP) purges viral \code{CpG} dinucleotides by the exact same strand-symmetric \code{NCG>NTG}/\code{CGN>CAN} operator that drives spontaneous 5-methylcytosine deamination (\code{SBS1}) during human cellular aging.
+
+Despite this mechanistic unity, standard cancer genomics treats mutational signatures through empirical Non-Negative Matrix Factorization (NMF) applied to 96-channel trinucleotide spectra collapsed onto pyrimidine reference bases (COSMIC)~\cite{Alexandrov2013,Alexandrov2020}. That convention introduces three structural blind spots:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Stochasticity and free parameters:} NMF decompositions depend on random initialization, rank selection, and cohort training sets, preventing exact analytical attribution on arbitrary sequences.
+    \item \textbf{Loss of coding-strand chirality:} Collapsing \code{C>T} with \code{G>A} (and \code{TCW} with \code{WGA}) erases the distinction between opposite DNA strands inside transcribed genes, blinding the analysis to both physical transcription-coupled nucleotide excision repair (TC-NER)~\cite{Haradhvala2016,Tomkova2018} and evolutionary strand selection between tumor suppressor genes (TSGs) and proto-oncogenes.
+    \item \textbf{Decoupling from genetic-code geometry:} Treating mutations as isolated trinucleotides ignores how the Standard Genetic Code asymmetrically maps mirror-complement substitutions onto premature stop codons, start-codon loss, electrostatic charge inversions, Kyte--Doolittle hydropathy shifts~\cite{KyteDoolittle1982}, Grantham physicochemical distances~\cite{Grantham1974}, and MHC-I hydrophobic anchor residues.
+\end{enumerate}
+
+Building on our double-stranded codon-torus framework~\cite{LogvinovichPerez2026Codon} and companion study on HIV-1 and lentiviruses (\code{hiv\_torus\_engine.py v3.7.0})~\cite{LogvinovichPerez2026HIV}, we extend that exact, zero-RNG Klein four-group ($\Vfour = \{I, T, R, S\}$) operator algebra directly to human cancer genomics in a fully self-contained verification engine (\code{onco\_torus\_probe.py v1.2.2}, SHA-256 prefix \code{2a620d88036fe078}, cold-start data sealed under \code{v1.2.1} \code{476029ff635f34cf}; publicly archived at \url{https://github.com/Dr-Logvinovich/onco-codon-torus}). Every operator norm, cosine angle, non-negative least-squares decomposition, and statistical test in this work uses \textbf{zero random number generation (\code{Zero-RNG})}, \textbf{zero NMF training (\code{Zero-NMF})}, and \textbf{zero free fitting parameters ($p=0$)}.
+
+The paper is organized into five integrated pillars:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Exact Operator \& Code Algebra (Sections~\ref{sec:math}--\ref{sec:theorems}, Track O0):} Derivation and $36/36$ machine verification of \textbf{Theorems O0--O10}, establishing exact rational $\Wmm$ norms, HIV--cancer cross-talk cosines, genetic-code chiral diodes, the $6/6$ hydropathy and MHC-I anchor mirror laws, AID antibody-safety, the middle-strand $\Vfour$ entropy/Walsh-Hadamard laws, exact $\mathbf{M}^T\mathbf{M}=8I_3$ orthogonality, and the unique $0/0$ stop-gain safety of \code{T>C}/\code{A>G} (ABE) re-zipping.
+    \item \textbf{Zero-NMF Pan-Cancer Attribution \& Repair Radar (Tracks O2, O5B, O8, O9):} Blind active-set NNLS attribution across $12$ live TCGA cohorts ($18{,}000$ SNVs), exact $1/R^2(n)$ finite-sample noise scaling, physical TC-NER strand asymmetry detection, and live clinical verification of Theorem O1 across $658$ oriented stop-gained mutations.
+    \item \textbf{Three-Layer Diode Rectification \& Bidirectional Chiral Flips (Tracks O5A, O5A-SENS, O10, O11A--B):} Decoupling physical DNA bias (synonymous layer) from spontaneous code rectification (stop-gained layer), demonstrating opposing TSG vs.\ oncogene strand flips in both APOBEC-high and zero-APOBEC CpG-clock tumors, and confirming live empirical hydropathy polarity.
+    \item \textbf{90-Gene Atlas, Comparative Oncology \& Benign-vs-Malignant X-Ray (Tracks O1/O3/O4/O6/O7/O12/O13):} BH-FDR stop-switch windows across $90$ human RefSeq genes (TSGs, Oncogenes, Essentials, DNA-Repair Guardians, Immune-Visibility genes), mechanistic Pos-2 vs.\ Pos-3 $d=12$ Perez resonance controls, $10$-species comparative oncology (Peto's Paradox), and $20$-cohort benign/indolent vs.\ aggressive comparisons with exact equal-sample ($n=600$) control.
+    \item \textbf{Middle-Strand $\Vfour$ Phase X-Ray, Per-Gene 1-Bit Classifier \& Anti-Overclaim Firewall (Tracks O14--O15):} Universal H-bond melting ($\dSW < 0$) across $20/20$ tumor cohorts, 1-bit proton ($\dKM$) phase separation, zero-parameter ROC-AUC benchmarking, immune-hot vs.\ cold knockout, \emph{in silico} ABE re-zipping coverage, and a 6-point explicit negative-control firewall.
+\end{itemize}
+
+% =====================================================================
+\section{Mathematical Framework on the Double-Stranded Codon Torus \texorpdfstring{$\Tcod$}{T4\string^3}}
+\label{sec:math}
+% =====================================================================
+
+\subsection{Adjacent Triplet-Pair Operators and Klein \texorpdfstring{$\Vfour$}{V4} Decomposition}
+
+Let $\mathcal{A} = \{\mathrm{A},\mathrm{C},\mathrm{G},\mathrm{T}\} \cong \mathbb{Z}/4\mathbb{Z}$ be the nucleotide alphabet with Watson--Crick complementation $\bar{\mathrm{A}}=\mathrm{T}$, $\bar{\mathrm{C}}=\mathrm{G}$, $\bar{\mathrm{G}}=\mathrm{C}$, $\bar{\mathrm{T}}=\mathrm{A}$. The $64$ triplets form the discrete 3-torus $\Tcod = (\mathbb{Z}/4\mathbb{Z})^3$, indexed by $u,v \in \{0,\dots,63\}$, with reverse-complement involution $r(a_1a_2a_3) = \bar{a}_3\bar{a}_2\bar{a}_1$.
+
+For any nucleotide sequence $x = (x_1,\dots,x_L)$, define the lag-$3$ adjacent triplet-pair count matrix $B \in \mathbb{R}_{\ge 0}^{64\times 64}$ with entries counting contiguous 6-mers $u\text{--}v = (x_i x_{i+1} x_{i+2}, x_{i+3} x_{i+4} x_{i+5})$ and its normalized joint empirical measure $M = B / \sum_{u,v} B_{uv}$. Two commuting involutions act naturally on $\mathbb{R}^{64\times 64}$:
+\begin{equation}
+    (T M)_{u,v} = M_{v,u} \quad (\text{5'}\leftrightarrow\text{3' reversal}), \qquad
+    (R M)_{u,v} = M_{r(v), r(u)} \quad (\text{reverse-complement / PR2}),
+\end{equation}
+together with their composition $S = TR = RT$, $(S M)_{u,v} = M_{r(u), r(v)}$. The group $\Vfour = \{I, T, R, S\} \cong \mathbb{Z}_2 \times \mathbb{Z}_2$ decomposes $\mathbb{R}^{64\times 64}$ into four mutually orthogonal Frobenius eigenspaces:
+\begin{equation}
+    M = \Wpp(M) + \Wpm(M) + \Wmp(M) + \Wmm(M),
+    \label{eq:v4_decomp}
+\end{equation}
+where for $\sigma_T, \sigma_R \in \{+1,-1\}$,
+\begin{equation}
+    W_{\sigma_T \sigma_R}(M) = \frac{1}{4}\bigl(M + \sigma_T T M + \sigma_R R M + \sigma_T\sigma_R S M\bigr).
+\end{equation}
+The four sectors carry exact physical interpretations:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item $\Wpp$ ($T=+1, R=+1$): symmetric, strand-invariant base/motif composition.
+    \item $\Wpm$ ($T=+1, R=-1$): \textbf{strand-odd, direction-even} bias (e.g., global C-vs-G or A-vs-T strand skew induced by context-free deamination or transcription-coupled repair).
+    \item $\Wmp$ ($T=-1, R=+1$): \textbf{strand-even, direction-odd} time arrow (PR2-compliant 5'$\to$3' sequence flow).
+    \item $\Wmm$ ($T=-1, R=-1$): \textbf{doubly odd chiral flow} (simultaneously breaks 5'$\to$3' reversal and Chargaff PR2 strand symmetry).
+\end{itemize}
+Because the decomposition is orthogonal, $\|M\|_F^2 = \|\Wpp\|_F^2 + \|\Wpm\|_F^2 + \|\Wmp\|_F^2 + \|\Wmm\|_F^2$ holds to machine precision ($<10^{-15}$). For strand-unoriented genomic cohorts (e.g., whole-exome TCGA SNVs on the hg38 reference strand), only the $R=+1$ symmetric projection $M_{\mathrm{sym}} = \Wpp + \Wmp$ is invariant to arbitrary strand orientation. Conversely, when mutations are oriented to the transcribed coding strand of each gene, the $R=-1$ \textbf{odd sector} $M_{\mathrm{odd}} = \Wpm + \Wmm$ isolates pure strand asymmetry (physical TC-NER and evolutionary selection).
+
+\subsection{Exact First-Order Operator Jacobians and Degree-6 Finite-Dose Polynomials}
+
+A context-dependent mutational process $E$ is specified by a $64\times 4$ transition-rate tensor $\Lambda^{(E)}$ whose entry $\Lambda^{(E)}_{c, b'} \in [0,1]$ gives the relative probability that the central base of trinucleotide context $c = (a,b,d)$ mutates to $b' \neq b$. Because every interior 6-mer window $(x_i,\dots,x_{i+5})$ depends on its 8-mer neighborhood $(x_{i-1},\dots,x_{i+6})$, independent single-site editing at dose $\varepsilon \in [0,1]$ shifts the expected adjacent triplet-pair matrix by an \textbf{exact degree-6 polynomial}:
+\begin{equation}
+    \mathbb{E}\bigl[B(\varepsilon)\bigr] = \sum_{m=0}^{6} \varepsilon^m C_m^{(E)}, \qquad
+    \sum_{u,v} (C_m^{(E)})_{u,v} = 0 \quad (m = 1,\dots,6),
+    \label{eq:deg6_poly}
+\end{equation}
+where $C_0^{(E)} = B_0$ is the unmutated count matrix and $J^{(E)} = C_1^{(E)} / N_0$ is the \textbf{exact analytical mutagenesis Jacobian} ($N_0 = \sum_{u,v} (B_0)_{u,v}$). On the uniform $4^8 = 65{,}536$ 8-mer ensemble $x_{\mathrm{unif}}$, every entry of $J^{(E)}$ is an exact dyadic rational number, enabling zero-approximation proofs of operator chirality and cross-talk angles:
+\begin{equation}
+    \cos_Q(E_1, E_2) = \frac{\langle W_Q(J^{(E_1)}),\, W_Q(J^{(E_2)}) \rangle_F}{\|W_Q(J^{(E_1)})\|_F \, \|W_Q(J^{(E_2)})\|_F}, \qquad Q \in \{++, +-, -+, --\}.
+\end{equation}
+
+\subsection{Zero-NMF Global Active-Set NNLS Attribution}
+
+Given a clinical cohort of $n$ verified somatic SNVs $\{s_1,\dots,s_n\}$ with Ensembl \code{hg38} 11-bp reference flanks, we compute the exact empirical differential triplet-pair shift
+\begin{equation}
+    \Delta M_{\mathrm{obs}} = \frac{1}{n} \sum_{k=1}^{n} \bigl(B(s_k^{\mathrm{mut}}) - B(s_k^{\mathrm{ref}})\bigr),
+\end{equation}
+and evaluate analytical basis Jacobians $\{J^{(E_1)},\dots,J^{(E_K)}\}$ directly on a real human coding reference ($60$ RefSeq genes, $K=6$ or $K=8$ physical operators). Projecting onto unit-normalized $R=+1$ symmetric tensors $X_j = \mathrm{vec}(M_{\mathrm{sym}}(J^{(E_j)})) / \|\cdot\|_2$, we solve the global Non-Negative Least Squares problem
+\begin{equation}
+    \hat{w} = \arg\min_{w \ge 0} \bigl\| y - X w \bigr\|_2^2, \qquad R^2_{\mathrm{NNLS}} = 1 - \frac{\|y - X\hat{w}\|_2^2}{\|y\|_2^2},
+\end{equation}
+deterministically via exhaustive enumeration of all $2^K - 1$ non-empty active subsets ($63$ subsets for $K=6$; $255$ subsets for $K=8$). This guarantees the exact global minimum with zero random seeds, zero hyperparameters, and zero empirical signature fitting.
+
+\subsection{The Three-Bit Nucleotide \texorpdfstring{$\Vfour$}{V4} Character Interface}
+
+Independent of 6-mer transitions, the four bases themselves carry the three non-trivial characters of $\Vfour \cong \mathbb{Z}_2 \times \mathbb{Z}_2$:
+\begin{equation}
+\begin{aligned}
+    \chi_{\mathrm{SW}}(b) &= \begin{cases} +1 & b \in \{\mathrm{G,C}\} \text{ (3 H-bonds)}, \\ -1 & b \in \{\mathrm{A,T}\} \text{ (2 H-bonds)}, \end{cases}
+    & \chi_{\mathrm{RY}}(b) &= \begin{cases} +1 & b \in \{\mathrm{A,G}\} \text{ (purine)}, \\ -1 & b \in \{\mathrm{C,T}\} \text{ (pyrimidine)}, \end{cases} \\[4pt]
+    \chi_{\mathrm{KM}}(b) &= \chi_{\mathrm{SW}}(b)\chi_{\mathrm{RY}}(b) = \begin{cases} +1 & b \in \{\mathrm{G,T}\} \text{ (keto)}, \\ -1 & b \in \{\mathrm{A,C}\} \text{ (amino)}. \end{cases}
+\end{aligned}
+    \label{eq:v4_chars}
+\end{equation}
+Under Watson--Crick complementation $b \mapsto \bar{b}$, the middle hydrogen-bond zipper character $\chi_{\mathrm{SW}}$ is \textbf{strand-even} ($\chi_{\mathrm{SW}}(\bar{b}) = +\chi_{\mathrm{SW}}(b)$), whereas steric ring size $\chi_{\mathrm{RY}}$ and proton donor/acceptor parity $\chi_{\mathrm{KM}}$ are both \textbf{strand-odd} ($\chi_{\mathrm{RY}}(\bar{b}) = -\chi_{\mathrm{RY}}(b)$, $\chi_{\mathrm{KM}}(\bar{b}) = -\chi_{\mathrm{KM}}(b)$). For any single-base substitution $a \to b$ oriented on the coding strand, we define the three half-step interface shifts in $\{-1,0,+1\}$:
+\begin{equation}
+    \dSW = \frac{\chi_{\mathrm{SW}}(b) - \chi_{\mathrm{SW}}(a)}{2}, \qquad
+    \dRY = \frac{\chi_{\mathrm{RY}}(b) - \chi_{\mathrm{RY}}(a)}{2}, \qquad
+    \dKM = \frac{\chi_{\mathrm{KM}}(b) - \chi_{\mathrm{KM}}(a)}{2}.
+    \label{eq:v4_shifts}
+\end{equation}
+Here $\dSW = -1$ denotes \textbf{hydrogen-bond melting} ($\mathrm{G:C} \to \mathrm{A:T}$), $\dSW = +1$ denotes \textbf{re-zipping} ($\mathrm{A:T} \to \mathrm{G:C}$), and $\dKM$ is a single-bit \textbf{proton-gate order parameter} taking $+1$ on coding \code{C>T} (deamination) and $-1$ on mirror \code{G>A}.
+
+% =====================================================================
+\section{Exact Algebraic Theorems O0--O10 (Track O0, 36/36 Self-Tests)}
+\label{sec:theorems}
+% =====================================================================
+
+Every theorem in this section is an exact deterministic identity over finite combinatorial spaces ($4^8$ 8-mers, $64$ codons, $96$ COSMIC channels, and $12$ single-base substitutions) verified to $<10^{-12}$ (or exact integer equality) in Track O0 of \code{onco\_torus\_probe.py v1.2.2} (expanding the $32/32$ core of \code{v1.2.1} with four exact $\delta$-ladder proofs).
+
+\begin{theorem}[O0: Exact Rational De Novo Chirality \& HIV--Cancer Bridge]
+\label{thm:O0}
+On the uniform $4^8$ 8-mer ensemble $x_{\mathrm{unif}}$, every strand-symmetric dsDNA operator (\code{SBS2\_sym}, \code{SBS13\_sym}, \code{SBS1\_CpG\_sym}, \code{SBS7a\_sym}, \code{SBS4\_sym}, \code{SBS10a/b\_sym}, \code{AID\_sym}, \code{SBS17b\_sym}, \code{SBS18\_sym}) satisfies $\|W_{+-}\|_F^2 = \|W_{--}\|_F^2 = 0$ identically, while context-free coding operators (\code{SBS4\_coding G>T} and \code{CBE\_coding C>T}) concentrate purely in $W_{++}$ and $W_{+-}$ with $\|W_{+-}\|_F^2 = 3/8192$ and $\|W_{-+}\|_F^2 = \|W_{--}\|_F^2 = 0$. Every context-dependent strand-coordinated enzyme generates exact dyadic rational de novo chiral energy $\|W_{--}\|_F^2$ (Table~\ref{tab:o0_norms}), and cancer vs.\ HIV-1 operators satisfy exact closed-form cross-talk cosines in $W_{--}$:
+\begin{alignat}{2}
+    \cos_{\Wmm}(\mathrm{SBS2}_{(-)},\mathrm{A3F}) &= +\sqrt{\tfrac{32}{69}} \approx +0.6810, &\;\;
+    \cos_{\Wmm}(\mathrm{SBS2}_{(+)},\mathrm{SBS13}_{(+)}) &= +\sqrt{\tfrac{7}{23}} \approx +0.5517, \nonumber\\
+    \cos_{\Wmm}(\mathrm{SBS13}_{(+)},\mathrm{ADAR1}) &= +\sqrt{\tfrac{8}{21}} \approx +0.6172, &\;\;
+    \cos_{\Wmm}(\mathrm{UV\ 7a},\mathrm{A3G}) &= -\tfrac{1}{\sqrt{3}} \approx -0.5774, \nonumber\\
+    \cos_{\Wmm}(\mathrm{SBS1}_{\mathrm{cod}},\mathrm{A3G}) &= 0. & &
+\end{alignat}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+\caption{Exact Klein $\Vfour$ Frobenius energies on the uniform $4^8$ 8-mer ensemble (Track O0, \code{v1.2.2}). Symmetric dsDNA controls have identically zero $\Wpm$ and $\Wmm$ norms.}
+\label{tab:o0_norms}
+\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l r r r r c@{}}
+\toprule
+\textbf{Operator} & \textbf{Mode} & $\|\Wpp\|_F^2$ & $\|\Wpm\|_F^2$ & $\|\Wmp\|_F^2$ & $\|\Wmm\|_F^2$ & \textbf{Exact $\|\Wmm\|_F^2 \times 2^{19}$} \\
+\midrule
+\code{SBS2\_A3AB\_TCW\_to\_TTW}     & strand & $4.220\times 10^{-5}$ & $3.791\times 10^{-5}$ & $5.960\times 10^{-6}$ & $5.484\times 10^{-6}$ & $23/8 = 2.8750$ \\
+\code{SBS2\_A3AB\_opp\_WGA\_to\_WAA} & strand & $4.220\times 10^{-5}$ & $3.791\times 10^{-5}$ & $5.960\times 10^{-6}$ & $5.484\times 10^{-6}$ & $23/8 = 2.8750$ \\
+\code{SBS13\_A3AB\_TCW\_to\_TGW}    & strand & $1.431\times 10^{-5}$ & $4.864\times 10^{-5}$ & $2.861\times 10^{-6}$ & $6.676\times 10^{-6}$ & $7/2 = 3.5000$ \\
+\code{SBS1\_coding\_NCG\_to\_NTG}   & strand & $1.087\times 10^{-4}$ & $4.005\times 10^{-5}$ & $9.537\times 10^{-6}$ & $1.907\times 10^{-6}$ & $1.0000$ \\
+\code{SBS7a\_UV\_YCN\_to\_YTN}      & strand & $1.602\times 10^{-4}$ & $1.602\times 10^{-4}$ & $7.629\times 10^{-6}$ & $7.629\times 10^{-6}$ & $4.0000$ \\
+\code{SBS4\_coding\_G\_to\_T}       & strand & $3.662\times 10^{-4}$ & $3.662\times 10^{-4}$ & $0$                   & $0$                   & $0$ ($\|\Wpm\|^2 = 3/8192$) \\
+\code{CBE\_coding\_C\_to\_T}        & strand & $3.662\times 10^{-4}$ & $3.662\times 10^{-4}$ & $0$                   & $0$                   & $0$ ($\|\Wpm\|^2 = 3/8192$) \\
+\code{SBS10a\_POLE\_TCT\_to\_TAT}   & strand & $1.860\times 10^{-5}$ & $1.001\times 10^{-5}$ & $3.338\times 10^{-6}$ & $2.384\times 10^{-6}$ & $5/4 = 1.2500$ \\
+\code{SBS10b\_POLE\_TCG\_to\_TTG}   & strand & $1.645\times 10^{-5}$ & $1.216\times 10^{-5}$ & $3.099\times 10^{-6}$ & $2.623\times 10^{-6}$ & $11/8 = 1.3750$ \\
+\code{AID\_SBS84\_RCY\_to\_RTY}     & strand & $6.866\times 10^{-5}$ & $6.866\times 10^{-5}$ & $7.629\times 10^{-6}$ & $7.629\times 10^{-6}$ & $4.0000$ \\
+\code{SBS17b\_NTT\_to\_NGT}         & strand & $7.439\times 10^{-5}$ & $7.439\times 10^{-5}$ & $5.722\times 10^{-6}$ & $5.722\times 10^{-6}$ & $3.0000$ \\
+\code{SBS18\_ROS\_NCA\_to\_NAA}     & strand & $7.439\times 10^{-5}$ & $7.439\times 10^{-5}$ & $5.722\times 10^{-6}$ & $5.722\times 10^{-6}$ & $3.0000$ \\
+\code{ADAR1\_HA\_to\_HG}            & strand & $2.575\times 10^{-4}$ & $2.575\times 10^{-4}$ & $5.722\times 10^{-6}$ & $5.722\times 10^{-6}$ & $3.0000$ \\
+\code{HIV\_APOBEC3G\_GG\_to\_AG}    & strand & $7.439\times 10^{-5}$ & $7.439\times 10^{-5}$ & $5.722\times 10^{-6}$ & $5.722\times 10^{-6}$ & $3.0000$ \\
+\code{HIV\_APOBEC3F\_GA\_to\_AA}    & strand & $7.439\times 10^{-5}$ & $7.439\times 10^{-5}$ & $5.722\times 10^{-6}$ & $5.722\times 10^{-6}$ & $3.0000$ \\
+\code{SBS1\_CpG\_Clock\_sym}        & sym    & $4.349\times 10^{-4}$ & $0$                   & $3.815\times 10^{-5}$ & $0$                   & $0$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{theorem}[O1: POLE Exonuclease Dual-Zero \& Antiphase Stop-Codon Theorem]
+\label{thm:O1}
+Exhaustive enumeration over all $16$ flanking contexts and all $3$ reading frames proves that polymerase-$\varepsilon$ (\code{POLE}) mutagenesis splits into two strictly one-strand antiphase stop-codon rectifiers:
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+    \item \textbf{\code{SBS10a} Dual-Zero Law:} Coding-strand \code{TCT>TAT} yields \textbf{strictly $0$ stop-gained channels} and $3$ synonymous channels (\code{ATC>ATA}, \code{CTC>CTA}, \code{GTC>GTA}), whereas its reverse-complement \code{AGA>ATA} yields \textbf{strictly $0$ synonymous channels} and $2$ Glu$\to$Stop channels (\code{GAA>TAA}, \code{GAG>TAG}).
+    \item \textbf{\code{SBS10b} Antiphase Law:} Coding-strand \code{TCG>TTG} yields $1$ Arg$\to$Stop channel (\code{CGA>TGA}), whereas its reverse-complement \code{CGA>CAA} yields \textbf{strictly $0$ stop-gained channels}.
+\end{enumerate}
+Moreover, on $x_{\mathrm{unif}}$, exact dyadic rational norms hold:
+\[
+    \|\Wmm(\mathrm{SBS10a})\|_F^2 = \frac{5}{2^{21}}, \qquad
+    \|\Wmp(\mathrm{SBS10a})\|_F^2 = \frac{7}{2^{21}}, \qquad
+    \|\Wmm(\mathrm{SBS10b})\|_F^2 = \frac{11}{2^{22}}.
+\]
+\end{theorem}
+
+\begin{theorem}[O2: Universal Punctuation Parity Violation \& Alanine Mirror Uniqueness]
+\label{thm:O2}
+Across all $96$ canonical COSMIC trinucleotide substitution channels paired with their reverse complements:
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt]
+    \item \textbf{$100\%$ Punctuation Parity Violation:} Exactly $0$ channels are mirror-symmetric along any of the five functional punctuation/charge axes: stop-gain ($54$ active, $49$ strictly one-way diodes, $0$ symmetric), stop-loss, start-gain, start-loss ($0$ pyrimidine vs.\ $21$ purine one-way diodes), and acidic-to-basic charge inversion \code{D/E}$\to$\code{K/R} ($0$ pyrimidine vs.\ $4$ purine one-way diodes).
+    \item \textbf{Class-Wide $32:0$ Stop Diodes:} Both \code{C>G}/\code{G>C} and \code{T>G}/\code{A>C} have $32$ coding-strand stop-gain transitions on the pyrimidine strand and \textbf{strictly $0$} on the mirror purine strand.
+    \item \textbf{Unique Mirror-Symmetric Amino Acid:} Among all $20$ proteinogenic amino acids, \textbf{Alanine (\code{A}, \code{GCN})} is the unique residue whose de novo gain channels are $100\%$ mirror-symmetric ($12/12$ active channels balanced identically across strands).
+\end{itemize}
+\end{theorem}
+
+\begin{theorem}[O3: The Exact Two Antipodal Dual Diodes]
+\label{thm:O3}
+Among all $96$ trinucleotide substitution channels, there exist \textbf{exactly two} antipodal dual diodes that create premature stop codons (with zero \code{D/E}$\to$\code{K/R} charge inversions) on the pyrimidine coding strand, while creating \code{D/E}$\to$\code{K/R} oncogenic charge inversions (with zero stop codons) on the mirror purine strand:
+\begin{gather}
+    \text{\code{TCA>T} / \code{TGA>A}} \quad (\text{APOBEC3 \code{SBS2} / \code{PIK3CA E542K/E545K}}), \\
+    \text{\code{TCG>T} / \code{CGA>A}} \quad (\text{CpG \code{SBS1} / \code{POLE SBS10b}}).
+\end{gather}
+\end{theorem}
+
+\begin{theorem}[O4: Universal $6/6$ Hydropathy Mirror Polarity Law]
+\label{thm:O4}
+Across all $6/6$ canonical substitution classes, the exact context-averaged Kyte--Doolittle hydropathy shift~\cite{KyteDoolittle1982} $\overline{\dKD}$ of missense substitutions strictly inverts sign between the pyrimidine coding strand and its mirror purine strand (Table~\ref{tab:o4_o5_mirror}). In particular, for \code{C>T} vs.\ \code{G>A}: coding \code{C>T} drives overwhelming hydrophobic collapse ($\overline{\dKD} = +3.274$, $400$ hydrophobic vs.\ $32$ hydrophilic transitions; $0$ \code{E/D}$\to$\code{K/R}; $0$ \code{G}$\to$\code{D/E}; $0$ start-loss), whereas mirror \code{G>A} drives hydrophilic softening ($\overline{\dKD} = -1.232$) and captures $100\%$ of \code{E/D}$\to$\code{K/R} ($32:0$), $100\%$ of \code{G}$\to$\code{D/E} ($64:0$, e.g., \code{KRAS G12D/G13D}), and $100\%$ of start-codon loss ($16:0$).
+\end{theorem}
+
+\begin{theorem}[O5: AID Antibody-Safety \& Immune-Visibility Mirror Polarity]
+\label{thm:O5}
+\leavevmode
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+    \item \textbf{AID Antibody-Safety:} Somatic hypermutation by B-cell \code{AID (SBS84, RCY>RTY)} has \textbf{strictly $0$ coding-strand stop-gained channels} across all $4$ \code{RCY} motifs and all $3$ reading frames (protecting immunoglobulin variable domains from truncation), whereas its mirror \code{RGY>RAY} generates only \code{TGG>TGA}.
+    \item \textbf{$6/6$ MHC-I Anchor Mirror Law \& Grantham Loudness~\cite{Grantham1974}:} Across all $6/6$ canonical substitution classes, net MHC-I hydrophobic anchor gain (\code{\{I,L,V,F,M,W,A\}}) strictly reverses sign between mirror strands (Table~\ref{tab:o4_o5_mirror}). Coding \code{C>T} ($+208$ anchors, Grantham $=94.8$) and smoking \code{G>T} ($+160$ anchors, Grantham $=105.2$) are biochemically \textbf{immune-loud}, whereas mirror \code{G>A} ($-64$ anchors, Grantham $=62.3$) is biochemically \textbf{immune-stealthy}.
+\end{enumerate}
+\end{theorem}
+
+\begin{table}[H]
+\centering
+\caption{Exact Standard Genetic Code mirror polarity across all $6$ canonical substitution classes (Theorems O2, O4, O5, and O10; exhaustive over all $16$ contexts and $3$ reading frames).}
+\label{tab:o4_o5_mirror}
+\small
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+\textbf{Class (Pyr / Pur)} & \textbf{SG$_{\text{pyr}}$} & \textbf{SG$_{\text{pur}}$} & $\overline{\dKD}_{\text{pyr}}$ & $\overline{\dKD}_{\text{pur}}$ & \textbf{Gran$_{\text{pyr}}$} & \textbf{Gran$_{\text{pur}}$} & \textbf{Anc$_{\text{pyr}}$} & \textbf{Anc$_{\text{pur}}$} \\
+\midrule
+\code{C>A} / \code{G>T} & $64$ & $48$ & $-1.055$ & $+2.514$ & $68.9$  & $105.2$ & $-64$  & $+160$ \\
+\code{C>G} / \code{G>C} & $32$ & $0$  & $-0.003$ & $+0.003$ & $73.2$  & $73.2$  & $+32$  & $-32$  \\
+\code{C>T} / \code{G>A} & $48$ & $32$ & $+3.274$ & $-1.232$ & $94.8$  & $62.3$  & $+208$ & $-64$  \\
+\code{T>A} / \code{A>T} & $64$ & $48$ & $-3.537$ & $+3.537$ & $84.4$  & $84.4$  & $-240$ & $+240$ \\
+\code{T>C} / \code{A>G} & $\mathbf{0}$ & $\mathbf{0}$ & $-3.274$ & $+1.232$ & $94.8$ & $62.3$ & $-208$ & $+64$ \\
+\code{T>G} / \code{A>C} & $32$ & $0$  & $-2.514$ & $+1.055$ & $105.2$ & $68.9$  & $-160$ & $+64$  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{theorem}[O6--O8: Middle-Strand $\Vfour$ Information Synergy, Walsh--Hadamard Dipole \& Stop Octet]
+\label{thm:O6_O8}
+Let $C \sim \mathrm{Unif}(\Tcod)$ with amino acid output $AA(C)$ ($H(AA) = 4.218139\text{ bits}$) and 3-bit $\Vfour$ channel vectors $\mathrm{SW}(C), \mathrm{RY}(C), \mathrm{KM}(C) \in \{\pm 1\}^3$. Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+    \item \textbf{Exact $\delta$-Ladder, Closed-Form Entropy Identity \& XOR Synergy (Theorem O6):} Define the single code degeneracy quantum $\delta \coloneqq \frac{3\log_2 3 - 2}{64} \approx 0.043045\text{ bits}$. Decomposing mutual information by codon position proves why two structurally distinct partitions yield identically equal proteome information:
+    \begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+        \item \emph{Position 1 (Triple 6-Fold Symmetry):} Each $\Vfour$ character leaves exactly one of the three 6-fold amino acids $\{\mathrm{Leu},\mathrm{Arg},\mathrm{Ser}\}$ unsplit (\code{SW}: Ser; \code{RY}: Leu; \code{KM}: Arg) and splits the other two $4:2$, forcing $I(AA;\mathrm{SW}_1) = I(AA;\mathrm{RY}_1) = I(AA;\mathrm{KM}_1) = 1 - 4\delta \approx 0.827820\text{ bits}$.
+        \item \emph{Position 2 (Exact $1:2:3$ Arithmetic Progression):} \code{SW}$_2$ splits only Stop ($2:1 \Rightarrow 1\delta$), \code{RY}$_2$ splits only Ser ($4:2 \Rightarrow 2\delta$), and \code{KM}$_2$ splits both ($3\delta$), giving $I(AA;\mathrm{SW}_2) = 1-\delta$, $I(AA;\mathrm{RY}_2) = 1-2\delta$, and $I(AA;\mathrm{KM}_2) = 1-3\delta$.
+        \item \emph{Core $(1,2)$ Zero-Entropy Decoding:} Because the two Serine boxes (\code{TCN}, \code{AGY}) have opposite first-position parity, $(AA,\mathrm{RY}_1)$ determines $\mathrm{RY}_2$ with \textbf{strictly zero entropy} ($H(\mathrm{RY}_2\mid AA,\mathrm{RY}_1)=0$, yielding exactly $+1\text{ bit}$: $I(AA;\mathrm{RY}_{1,2}) = 2-4\delta$), while the same Serine resolution collapses \code{SW} and \code{KM} onto $I(AA;\mathrm{SW}_{1,2}) = I(AA;\mathrm{KM}_{1,2}) = 2-5\delta$.
+        \item \emph{Position 3 Wobble \& Closed Forms in $\mathbb{Q}+\mathbb{Q}\log_2 3$:} Both \code{SW}$_3$ and \code{KM}$_3$ isolate the identical four odd-box residues $\{\mathrm{Ile},\mathrm{Met},\mathrm{Trp},\mathrm{Stop}\}$ with $I(AA;\mathrm{SW}_3) = I(AA;\mathrm{KM}_3) = \frac{3}{32}(2-\log_2 3) \approx 0.038910\text{ bits}$, yielding the exact closed forms:
+    \end{itemize}
+    \begin{gather}
+        I(AA;\mathrm{SW}) = I(AA;\mathrm{KM}) = \frac{73}{32} - \frac{9}{32}\log_2 3 \approx 1.835479\text{ bits}, \\
+        I(AA;\mathrm{RY}) = \frac{89}{32} - \frac{21}{64}\log_2 3 \approx 2.261184\text{ bits}.
+    \end{gather}
+    Because $\mathrm{KM} = \mathrm{SW}\odot\mathrm{RY}$, combining any two channels unlocks irreducible XOR synergy: $H(AA) - I(AA;\mathrm{SW}) - I(AA;\mathrm{KM}) = +0.547181\text{ bits}$ ($+13.0\%$ of code entropy).
+    \item \textbf{Walsh--Hadamard Hydropathy Dipole Law (Theorem O7):} Expanding the second-codon-position mean hydropathy $\mathrm{KD}_2(b)$ ($\mathrm{A}=-3.200$, $\mathrm{C}=-0.325$, $\mathrm{G}=-1.740$, $\mathrm{T}=+3.788$) in the orthogonal $\Vfour$ basis yields $\hat{w}_0 = -0.3694$, $\hat{w}_{\mathrm{SW}} = -0.6631$ ($6.47\%$ of variance), $\hat{w}_{\mathrm{RY}} = -2.1006$ ($64.96\%$), and $\hat{w}_{\mathrm{KM}} = +1.3931$ ($28.57\%$). Thus \textbf{$93.53\%$ of hydropathy variance resides in the strand-odd dipole subspace $(\chi_{\mathrm{RY}}, \chi_{\mathrm{KM}})$}, forcing mirror strands to carry opposite hydropathy polarity.
+    \item \textbf{Single-Octet Stop Localization (Theorem O8):} All three stop codons (\code{TAA}, \code{TAG}, \code{TGA}) localize exclusively inside the single purine/pyrimidine octet $\mathrm{RY} = (\mathrm{Y},\mathrm{R},\mathrm{R}) = (-1,+1,+1)$, whereas the mirror octet $(\mathrm{Y},\mathrm{Y},\mathrm{R}) = (-1,-1,+1)$ contains \textbf{strictly $0$ stop codons}, and the canonical start codon \code{ATG} occupies the opposite-polarity octet $(\mathrm{R},\mathrm{Y},\mathrm{R}) = (+1,-1,+1)$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[O9--O10: Exact $\Vfour$ Orthogonality \& Unique Zero-Stop-Risk ABE Re-Zipping]
+\label{thm:O9_O10}
+Let $\mathbf{M} \in \{-1,0,+1\}^{12\times 3}$ be the matrix whose rows are the shift vectors $(\dSW, \dRY, \dKM)$ over all $12$ ordered single-base substitutions $a \to b$ ($a \neq b$). Then:
+\begin{enumerate}[leftmargin=1.8em,itemsep=1pt]
+    \item \textbf{Exact Zero-Crosstalk Orthogonality (Theorem O9):}
+    \begin{equation}
+        \mathbf{M}^T \mathbf{M} = 8\, I_3.
+    \end{equation}
+    Consequently, transitions (\code{C>T}, \code{G>A}, \code{T>C}, \code{A>G}) have strictly $\dRY = 0$ (decoupling proton/H-bond transitions from steric ring flips), oxidative/smoking transversions (\code{G>T}, \code{C>A}, \code{T>G}, \code{A>C}) have strictly $\dKM = 0$, and \code{C>G}/\code{G>C}/\code{T>A}/\code{A>T} transversions have strictly $\dSW = 0$.
+    \item \textbf{Unique Zero-Stop-Risk Re-Zipping Class (Theorem O10):} Among all $6$ canonical substitution classes, \textbf{\code{T>C}/\code{A>G}} ($\dSW = +1$, Adenine Base Editing, ABE~\cite{Gaudelli2017}; cf.\ cytosine base editing, CBE~\cite{Komor2016}) is the \textbf{unique class with strictly $0/0$ stop-gain risk on both DNA strands} (Table~\ref{tab:o4_o5_mirror}). Simultaneously, \code{T>C}/\code{A>G} is the exact chemical inverse of all $5$ transition stop-gained mutations (\code{CAA>TAA}, \code{CAG>TAG}, \code{CGA>TGA}, \code{TGG>TGA}, \code{TGG>TAG}) and all $7$ distinct \code{G>A} missense hotspot codon transitions (spanning $8$ canonical drivers: \code{KRAS G12D/G13D}, \code{PIK3CA E542K/E545K}, \code{IDH1 R132H}, and \code{TP53 R175H/R273H/R248Q}, where \code{R132H}/\code{R175H}/\code{R273H} share \code{CGT>CAT}/\code{CGC>CAC}), while strictly excluding transversions (\code{BRAF V600E}, \code{KRAS G12V}).
+\end{enumerate}
+\end{theorem}
+
+% =====================================================================
+\section{Zero-NMF Pan-Cancer Attribution, Finite-Sample Scaling, TC-NER Repair Radar, and Live Clinical Stop-Codon Verification}
+\label{sec:zero_nmf_tcner}
+% =====================================================================
+
+\subsection{Blind 6-Operator Global Active-Set NNLS Attribution Across 12 TCGA Cohorts (Track O2)}
+
+To test whether analytical operator Jacobians on the codon torus $\Tcod$ recover clinical tumor etiology without empirical COSMIC signature fitting or stochastic NMF, we queried the NCI Genomic Data Commons (GDC) for $1{,}500$ verified somatic single-nucleotide variants (SNVs) per cohort across $12$ major TCGA cancer types ($18{,}000$ total verified SNVs, each anchored to its exact 11-bp Ensembl \code{hg38} reference flank). Six strand-symmetric basis operators (\code{SBS2}, \code{SBS13}, \code{SBS1}, \code{SBS7a}, \code{SBS4}, and \code{SBS10a}) were differentiated analytically on the 60-gene human coding exome reference and projected onto the $R=+1$ symmetric subspace $M_{\mathrm{sym}} = \Wpp + \Wmp$.
+
+Table~\ref{tab:o2_o8_tcga} summarizes the exact global NNLS decomposition (exhaustive search over all $2^6 - 1 = 63$ active sets) alongside the finite-sample scaling trajectory from Track O8. Without access to tumor labels, clinical metadata, or NMF training weights, the zero-parameter operator basis blindly recovers the dominant mutagenic mechanism of every major cancer class:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{APOBEC3-driven epithelial carcinomas:} Bladder cancer (\code{TCGA-BLCA}, $\mathrm{TCW} = 41.8\%$) assigns $57.0\%$ of attributed weight to APOBEC3 (\code{SBS2} $33.2\%$ + \code{SBS13} $23.8\%$; top cosine $\mathrm{SBS2} = +0.63$; $R^2_{\mathrm{NNLS}} = 54.3\%$). HPV-associated cervical cancer (\code{TCGA-CESC}, $\mathrm{TCW} = 35.9\%$) assigns $43.4\%$ to APOBEC3 plus $32.3\%$ to the \code{SBS1} CpG clock ($R^2 = 53.9\%$), followed by breast (\code{TCGA-BRCA}, $37.0\%$ APOBEC3) and head-and-neck squamous carcinoma (\code{TCGA-HNSC}, $35.3\%$ APOBEC3 + $20.4\%$ smoking \code{SBS4}).
+    \item \textbf{Tobacco-associated lung carcinomas:} Lung adenocarcinoma (\code{TCGA-LUAD}) and lung squamous cell carcinoma (\code{TCGA-LUSC}) place \code{SBS4} smoking as both top cosine ($+0.57$ and $+0.53$) and top NNLS component ($48.6\%$ and $41.3\%$).
+    \item \textbf{Polymerase-$\varepsilon$ and CpG-clock internal tumors:} Endometrial carcinoma (\code{TCGA-UCEC}) isolates the highest \code{POLE SBS10a} load ($29.6\%$) alongside \code{SBS1} ($39.2\%$), whereas colorectal (\code{TCGA-COAD}, $51.6\%$), glioblastoma (\code{TCGA-GBM}, $48.8\%$; $R^2 = 54.8\%$), and pancreatic adenocarcinoma (\code{TCGA-PAAD}, $47.7\%$) are dominated by the \code{SBS1} CpG clock (algebraically identical to the HIV-1 \code{ZAP\_CpG\_sym} operator) with strictly $0.0\%$ \code{SBS2}.
+    \item \textbf{UV positive control and oxidative liver control:} Cutaneous melanoma (\code{TCGA-SKCM}) assigns $78.0\%$ to \code{UV SBS7a} (top cosine $+0.67$, $0.0\%$ APOBEC3). Conversely, hepatocellular carcinoma (\code{TCGA-LIHC}) yields the lowest 6-operator variance explained ($R^2 = 15.5\%$), accurately reflecting unmodeled aristolochic/aflatoxin and oxidative background spectra outside the 6-operator core.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Track O2 (Zero-NMF 6-Operator Global NNLS Attribution across $12$ live TCGA cohorts, $n=1{,}500$ verified SNVs each) and Track O8 (exact deterministic prefix scaling $1/R^2(n) = 1/R^2_\infty + c/n$).}
+\label{tab:o2_o8_tcga}
+\scriptsize
+\setlength{\tabcolsep}{3.8pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r r r | r r r r r r@{}}
+\toprule
+\textbf{Cohort} & \textbf{TCW\%} & \textbf{SBS2} & \textbf{SB13} & \textbf{SBS1} & \textbf{UV7a} & \textbf{Smk4} & \textbf{POLE} & \textbf{$R^2$(250)} & \textbf{$R^2$(500)} & \textbf{$R^2$(1000)} & \textbf{$R^2$(1500)} & \textbf{$R^2_\infty$} & \textbf{Fit $R^2$} \\
+\midrule
+\code{TCGA-BLCA} & 41.8\% & \textbf{33.2\%} & 23.8\% & 14.0\% & 20.5\% &  2.9\% &  5.5\% & 26.2\% & 38.1\% & 47.5\% & \textbf{54.3\%} & 67.5\% & 0.9987 \\
+\code{TCGA-CESC} & 35.9\% & 25.0\% & 18.4\% & \textbf{32.3\%} & 11.6\% & 11.3\% &  1.4\% & 16.2\% & 29.6\% & 44.7\% & \textbf{53.9\%} & 100.0\% & 0.9975 \\
+\code{TCGA-BRCA} & 25.3\% & 21.3\% & 15.7\% & \textbf{22.9\%} & 15.5\% & 18.1\% &  6.5\% & 16.5\% & 26.1\% & 33.8\% & 44.2\% & 59.6\% & 0.9929 \\
+\code{TCGA-HNSC} & 24.3\% & 20.2\% & 15.1\% & \textbf{24.1\%} & 17.9\% & 20.4\% &  2.3\% &  9.7\% & 19.4\% & 30.7\% & 38.5\% & 100.0\% & 0.9951 \\
+\code{TCGA-LUSC} & 12.7\% &  0.0\% & 13.2\% & 13.1\% & 32.4\% & \textbf{41.3\%} &  0.0\% & 11.1\% & 15.4\% & 25.3\% & 33.6\% & 45.3\% & 0.9645 \\
+\code{TCGA-LUAD} &  9.7\% &  0.0\% &  9.3\% & 12.9\% & 28.7\% & \textbf{48.6\%} &  0.5\% &  9.8\% & 17.0\% & 30.2\% & 37.0\% & 85.6\% & 0.9987 \\
+\code{TCGA-UCEC} &  3.4\% &  0.0\% &  8.6\% & \textbf{39.2\%} &  0.0\% & 22.6\% & \textbf{29.6\%} & 17.9\% & 25.9\% & 38.8\% & 45.1\% & 61.7\% & 0.9912 \\
+\code{TCGA-COAD} &  4.0\% &  0.0\% & 13.8\% & \textbf{51.6\%} &  0.0\% & 23.6\% & 11.0\% & 19.2\% & 27.7\% & 39.1\% & 46.7\% & 61.2\% & 0.9935 \\
+\code{TCGA-GBM}  &  4.5\% &  0.0\% & 10.6\% & \textbf{48.8\%} &  0.0\% & 25.6\% & 15.0\% & 21.0\% & 28.7\% & 46.8\% & \textbf{54.8\%} & 73.7\% & 0.9679 \\
+\code{TCGA-PAAD} &  5.3\% &  0.0\% &  6.8\% & \textbf{47.7\%} &  0.0\% & 42.5\% &  2.9\% & 12.9\% & 22.4\% & 35.1\% & 42.4\% & 80.0\% & 0.9999 \\
+\code{TCGA-LIHC} &  5.3\% &  0.0\% & 26.1\% &  6.9\% & 25.5\% & \textbf{41.5\%} &  0.0\% &  4.3\% &  7.6\% & 12.1\% & 15.5\% & 32.1\% & 0.9999 \\
+\code{TCGA-SKCM} & 16.0\% &  0.0\% &  0.0\% & 11.5\% & \textbf{78.0\%} & 10.5\% &  0.0\% & 24.5\% & 30.2\% & 41.5\% & 45.9\% & 52.6\% & 0.9584 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\subsection{Exact Finite-Sample Poisson Noise Collapse: \texorpdfstring{$1/R^2(n) = 1/R^2_\infty + c/n$}{1/R2(n) Scaling} (Track O8)}
+
+Because $\Delta M_{\mathrm{obs}}$ inhabits a $4{,}096$-dimensional space of adjacent triplet pairs (far higher resolution than 96 trinucleotide bins), any finite sample of $n$ somatic SNVs contains shot-noise variance scaling strictly as $\mathcal{O}(1/n)$ orthogonal to the low-dimensional biological signal subspace. Evaluating deterministic nested prefixes $n \in \{250, 500, 1000, 1500\}$ without random subsampling confirms the exact inverse-linear scaling law
+\begin{equation}
+    \frac{1}{R^2_{\mathrm{NNLS}}(n)} = \frac{1}{R^2_\infty} + \frac{c}{n}
+\end{equation}
+with linear determination coefficients $R^2_{\mathrm{fit}} \in [0.9584, 0.9999]$ across all $12$ cohorts (Table~\ref{tab:o2_o8_tcga} and Figure~\ref{fig:O4}A). Tripling sample depth from $n=500$ to $n=1{,}500$ boosts $R^2_{\mathrm{NNLS}}$ monotonically in $12/12$ cohorts by $+7.9$ to $+26.1$ percentage points, projecting to asymptotic noise-free explained variances $R^2_\infty$ of $67.5\%$ (\code{BLCA}), $73.7\%$ (\code{GBM}), $80.0\%$ (\code{PAAD}), and $85.6\%$ (\code{LUAD}). (Values displayed as $100.0\%$ for \code{CESC} and \code{HNSC} reflect the upper physical cap $\min(1, 1/\hat{a}_0)$ of a 4-point linear inverse regression rather than literal $100\%$ variance explanation.)
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O1_tcga_zero_nmf_and_chiral.png}
+\caption{\textbf{Zero-NMF TCGA Attribution, Bidirectional Chiral Flip, Physical TC-NER Repair, and HIV--Cancer Operator Bridge (Tracks O0, O2, O5A, O5B).} \textbf{(A)} Blind 6-operator exact global NNLS attribution across $12$ live TCGA cohorts ($18{,}000$ SNVs). \textbf{(B)} Bidirectional APOBEC4 coding-strand flip between 20 TSGs and 20 proto-oncogenes (Section~\ref{sec:diodes}). \textbf{(C)} Physical TC-NER coding-strand asymmetry across all $12$ cohorts (\code{LUSC}/\code{LUAD} \code{G>T/C>A} spike; \code{SKCM} \code{C>T/G>A} spike). \textbf{(D)} Exact rational $\Wmm$ cross-talk cosine matrix bridging human cancer signatures and HIV-1 restriction enzymes (Theorem~\ref{thm:O0}).}
+\label{fig:O1}
+\end{figure}
+
+\subsection{Physical Transcription-Coupled Repair (TC-NER) Radar in \texorpdfstring{$M_{\mathrm{odd}}$}{M\_odd} (Track O5B)}
+
+Orienting every transcribed SNV ($n_{\mathrm{ori}} = 1{,}473\text{--}1{,}489$ per cohort) to its Ensembl gene coding strand activates the $R=-1$ odd subspace $M_{\mathrm{odd}} = \Wpm + \Wmm$, turning the codon torus into a direct physical radar for transcription-coupled nucleotide excision repair (TC-NER~\cite{Haradhvala2016}; Table~\ref{tab:o5b_o9}, Figure~\ref{fig:O1}C):
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Bulky guanine-adduct TC-NER in smoking cancers:} RNA Polymerase II stalls at benzo[a]pyrene-guanine adducts on the transcribed (non-coding) strand, preferentially repairing template guanines and leaving excess \code{G>T} substitutions on the coding strand. In Track O5B, \code{TCGA-LUSC} exhibits a $1.87\times$ coding \code{G>T}/\code{C>A} ratio ($297/159$, exact two-sided binomial $p = 1.02\times 10^{-10}$, $\cos_{\mathrm{odd}}(\mathrm{Smk4}) = +0.206$) and \code{TCGA-LUAD} exhibits $1.62\times$ ($405/250$, $p = 1.50\times 10^{-9}$, $\cos_{\mathrm{odd}}(\mathrm{Smk4}) = +0.276$), with secondary tobacco/adduct asymmetries in \code{HNSC} ($1.51\times$, $p = 1.93\times 10^{-3}$), \code{BLCA} ($1.57\times$, $p = 4.16\times 10^{-3}$), and \code{LIHC} ($1.48\times$, $p = 6.71\times 10^{-4}$).
+    \item \textbf{Pyrimidine-dimer TC-NER in UV melanoma:} Conversely, UV cyclobutane pyrimidine dimers on the transcribed strand are selectively repaired, leaving excess coding-strand \code{C>T} mutations uniquely in \code{TCGA-SKCM} ($733/576 = 1.27\times$, $p = 1.58\times 10^{-5}$, $\cos_{\mathrm{odd}}(\mathrm{UV7a}) = +0.149$), while \code{SKCM} \code{G>T}/\code{C>A} stays neutral ($18/16 = 1.12\times$, $p = 0.864$).
+    \item \textbf{Opposite-strand APOBEC3 replication and transcription skew:} In APOBEC-high \code{TCGA-BLCA} and \code{TCGA-CESC}, whole-exome \code{C>T}/\code{G>A} shifts slightly below unity ($0.80\times$, $p=2.29\times 10^{-3}$; $0.87\times$, $p=4.48\times 10^{-2}$), yielding negative odd-space cosines against coding \code{SBS2} ($-0.154$ and $-0.164$).
+\end{itemize}
+
+\subsection{Live Clinical Verification of Theorem O1 Across 658 Oriented Stop-Gained Mutations (Track O9)}
+
+Track O9 audits every strand-oriented \code{stop\_gained} mutation across all $12$ TCGA cohorts ($658$ clinical truncations in total) and classifies each directly into its mechanistic trinucleotide channel (Table~\ref{tab:o5b_o9}, Figure~\ref{fig:O4}B). The clinical data confirm the exact zero-prediction of \textbf{Theorem~\ref{thm:O1}} without a single counterexample:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{\code{POLE SBS10a} Stops:} Across all $658$ clinical stops, coding-strand \code{TCT>TAT} accounts for \textbf{strictly $0$ stops} (Theorem~\ref{thm:O1} proves exact $0$), whereas opposite-strand \code{AGA>ATA} generates \textbf{$74$ clinical stops} (concentrated in \code{UCEC} $= 23$, \code{COAD} $= 15$, \code{GBM} $= 12$; exact two-sided binomial $p = 1.06\times 10^{-22}$).
+    \item \textbf{\code{POLE SBS10b} Stops:} In exact antiphase to \code{SBS10a}, coding-strand \code{TCG>TTG} (\code{CGA>TGA}) generates \textbf{$64$ clinical stops} (\code{UCEC} $= 12$, \code{GBM} $= 10$, \code{COAD} $= 9$, \code{SKCM} $= 8$), whereas opposite-strand \code{CGA>CAA} generates \textbf{strictly $0$ stops}.
+    \item \textbf{Etiology-specific stop routing:} Clinical stop-gained mutations mirror each cohort's dominant mutagen: APOBEC3 (\code{SBS2+13}) drives $30/71$ ($42.3\%$) stops in \code{BLCA} and $22/63$ ($34.9\%$) in \code{CESC}; smoking \code{G>T} drives $28/60$ ($46.7\%$) stops in \code{LUAD}; and \code{SBS1}+\code{SBS10a/b} dominate \code{UCEC}, \code{COAD}, \code{GBM}, and \code{PAAD}.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Track O5B (Physical TC-NER coding-strand asymmetry across $12$ TCGA cohorts) and Track O9 (mechanistic breakdown of all $658$ oriented clinical stop-gained mutations, confirming Theorem~\ref{thm:O1} live: \code{POLE 10a} $0:74$, $p=1.06\times 10^{-22}$; \code{POLE 10b} $64:0$).}
+\label{tab:o5b_o9}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r | r r r r r r r r@{}}
+\toprule
+\textbf{Cohort} & $n_{\text{ori}}$ & \textbf{G>T/C>A} & $p_{\text{G>T}}$ & \textbf{C>T/G>A} & $p_{\text{C>T}}$ & \textbf{Stops} & \textbf{SBS1} & \textbf{SBS2} & \textbf{SB13} & \textbf{10a($-$)} & \textbf{10a($+$)} & \textbf{10b($+$)} & \textbf{Smk/UV} \\
+\midrule
+\code{BLCA} & 1489 & 1.57$\times$ & $4.2\times 10^{-3}$ & 0.80$\times$ & $2.3\times 10^{-3}$ & 71 &  2 & 16 & 14 &  9 & \textbf{0} &  4 & 11 / 2 \\
+\code{CESC} & 1484 & 1.24$\times$ & $2.2\times 10^{-1}$ & 0.87$\times$ & $4.5\times 10^{-2}$ & 63 &  6 & 14 &  8 &  2 & \textbf{0} &  6 & 12 / 0 \\
+\code{BRCA} & 1473 & 1.18$\times$ & $2.3\times 10^{-1}$ & 0.95$\times$ & $5.3\times 10^{-1}$ & 54 &  7 &  9 & 11 &  3 & \textbf{0} &  2 & 13 / 2 \\
+\code{HNSC} & 1486 & 1.51$\times$ & $1.9\times 10^{-3}$ & 1.08$\times$ & $3.3\times 10^{-1}$ & 56 &  4 &  5 &  5 &  2 & \textbf{0} &  4 & 11 / 2 \\
+\code{LUSC} & 1481 & \textbf{1.87$\times$} & $\mathbf{1.0\times 10^{-10}}$ & 1.02$\times$ & $8.9\times 10^{-1}$ & 59 &  2 &  1 &  5 &  2 & \textbf{0} &  2 & 18 / 3 \\
+\code{LUAD} & 1483 & \textbf{1.62$\times$} & $\mathbf{1.5\times 10^{-9}}$  & 0.91$\times$ & $4.1\times 10^{-1}$ & 60 &  1 &  2 &  1 &  4 & \textbf{0} &  1 & \textbf{28} / 0 \\
+\code{UCEC} & 1482 & 1.24$\times$ & $5.2\times 10^{-2}$ & 0.98$\times$ & $7.8\times 10^{-1}$ & 76 & 17 &  1 &  0 & \textbf{23} & \textbf{0} & \textbf{12} & 10 / 0 \\
+\code{COAD} & 1483 & 1.32$\times$ & $2.6\times 10^{-2}$ & 1.05$\times$ & $4.9\times 10^{-1}$ & 48 &  6 &  0 &  0 & \textbf{15} & \textbf{0} &  9 &  5 / 1 \\
+\code{GBM}  & 1477 & 1.16$\times$ & $2.2\times 10^{-1}$ & 0.96$\times$ & $6.0\times 10^{-1}$ & 59 & 16 &  0 &  1 & \textbf{12} & \textbf{0} & 10 &  4 / 3 \\
+\code{PAAD} & 1485 & 1.38$\times$ & $5.3\times 10^{-3}$ & 1.08$\times$ & $2.9\times 10^{-1}$ & 37 & 12 &  1 &  1 &  2 & \textbf{0} &  5 &  8 / 1 \\
+\code{LIHC} & 1482 & 1.48$\times$ & $6.7\times 10^{-4}$ & 0.96$\times$ & $7.4\times 10^{-1}$ & 36 &  2 &  1 &  0 &  0 & \textbf{0} &  1 & 10 / 4 \\
+\code{SKCM} & 1485 & 1.12$\times$ & $8.6\times 10^{-1}$ & \textbf{1.27$\times$} & $\mathbf{1.6\times 10^{-5}}$ & 39 &  3 &  5 &  0 &  0 & \textbf{0} &  8 &  2 / 7 \\
+\midrule
+\textbf{Total} & \textbf{17790} & --- & --- & --- & --- & \textbf{658} & \textbf{78} & \textbf{55} & \textbf{46} & \textbf{74} & \textbf{0} & \textbf{64} & \textbf{132 / 25} \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O4_scale12_r2_and_pole_stops.png}
+\caption{\textbf{Finite-Sample $R^2(n)$ Scaling Law and 12-Cohort Clinical Stop-Gained Mechanistic Atlas (Tracks O8 \& O9).} \textbf{(A)} Exact deterministic prefix trajectories ($n=250, 500, 1000, 1500$) following $1/R^2(n) = 1/R^2_\infty + c/n$ ($R^2_{\mathrm{fit}} = 0.958\text{--}0.9999$). \textbf{(B)} Share of $658$ oriented clinical stop-gained mutations by mechanistic channel across all $12$ TCGA cohorts, illustrating strict live confirmation of Theorem~\ref{thm:O1} (\code{POLE 10a} coding $=0$ vs.\ opposite $=74$, $p=1.06\times 10^{-22}$).}
+\label{fig:O4}
+\end{figure}
+
+% =====================================================================
+\section{Three-Layer Chiral Diode Rectification and Bidirectional Coding-Strand Flips}
+\label{sec:diodes}
+% =====================================================================
+
+\subsection{Three-Layer Diode Decoupler Across 18,000 TCGA SNVs (Track O10)}
+
+Coding-strand mutation asymmetry in human tumors arises from two confounded forces: physical DNA damage/repair asymmetry (which acts uniformly on synonymous and non-synonymous sites alike) and genetic-code functional selection (which acts through stop codons, missense polarity, and protein folding). To decouple these forces rigorously without simulation, Track O10 stratifies all $11{,}475$ strand-oriented coding SNVs across the $12$ TCGA cohorts into three functional layers---Synonymous ($n=2{,}960$), Missense ($n=7{,}857$), and Stop-Gained ($n=658$)---and benchmarks every empirical ratio against the exact neutral 50/50 strand-mutagenesis baseline computed over the $60$-gene human RefSeq exome (Table~\ref{tab:o10_layers}, Figure~\ref{fig:O5}B,D).
+
+\begin{table}[H]
+\centering
+\caption{Track O10 Three-Layer Chiral Diode Decoupler across $18{,}000$ live TCGA SNVs ($11{,}475$ oriented coding variants) vs.\ the exact 60-gene human RefSeq neutral 50/50 baseline. Bottom block: cohort-group decoupling of physical synonymous asymmetry from spontaneous stop-codon rectification.}
+\label{tab:o10_layers}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l | c c c | r r r | r@{}}
+\toprule
+\textbf{Class (Pyr / Pur)} & \textbf{Neu Syn} & \textbf{Neu Mis} & \textbf{Neu Stop} & \textbf{Syn Pyr/Pur ($p$)} & \textbf{Mis Pyr/Pur ($p$)} & \textbf{Stop Pyr/Pur ($p$)} & \textbf{Syn$\to$Stop $p$} \\
+\midrule
+\code{C>A} / \code{G>T} & $1.60\times$ & $0.93\times$ & $0.79\times$ & $220/150$ ($3.2\times 10^{-4}$) & $702/939$ ($5.4\times 10^{-9}$) & $\mathbf{57/206}$ ($\mathbf{5.6\times 10^{-21}}$) & $\mathbf{1.93\times 10^{-12}}$ \\
+\code{C>G} / \code{G>C} & $1.28\times$ & $0.92\times$ & $\infty$     & $99/68$ ($2.0\times 10^{-2}$)   & $404/594$ ($2.0\times 10^{-9}$) & $\mathbf{50/0}$ ($\mathbf{1.8\times 10^{-15}}$)   & $\mathbf{3.77\times 10^{-10}}$ \\
+\code{C>T} / \code{G>A} & $1.43\times$ & $0.82\times$ & $1.02\times$ & $1222/714$ ($4.6\times 10^{-31}$) & $1478/2135$ ($7.1\times 10^{-28}$) & $\mathbf{252/49}$ ($\mathbf{4.5\times 10^{-34}}$) & $\mathbf{2.38\times 10^{-12}}$ \\
+\code{T>A} / \code{A>T} & $0.88\times$ & $0.84\times$ & $0.67\times$ & $57/55$ ($9.2\times 10^{-1}$)   & $181/290$ ($5.8\times 10^{-7}$) & $13/24$ ($9.9\times 10^{-2}$)                     & $1.28\times 10^{-1}$ \\
+\code{T>C} / \code{A>G} & $1.07\times$ & $0.72\times$ & $0/0$        & $180/142$ ($3.9\times 10^{-2}$) & $280/486$ ($9.2\times 10^{-14}$) & $\mathbf{0/0}$ ($1.0\times 10^{0}$)              & $1.00\times 10^{0}$ \\
+\code{T>G} / \code{A>C} & $0.57\times$ & $0.87\times$ & $\infty$     & $32/21$ ($1.7\times 10^{-1}$)   & $160/208$ ($1.4\times 10^{-2}$) & $\mathbf{7/0}$ ($\mathbf{1.6\times 10^{-2}}$)     & $8.46\times 10^{-2}$ \\
+\midrule
+\multicolumn{4}{@{}l|}{\textbf{Cohort Group (Channel)}} & \textbf{Syn Pyr/Pur ($p$)} & \textbf{Mis Pyr/Pur} & \textbf{Stop Pyr/Pur ($p$)} & \textbf{Rectify $p$} \\
+\midrule
+\multicolumn{4}{@{}l|}{\code{CpG\_Clock} (\code{COAD+GBM+PAAD}, \code{C>T})} & $372/197$ ($1.89\times$, $1.9\times 10^{-13}$) & $443/641$ ($0.69\times$) & $\mathbf{72/8}$ ($\mathbf{9.00\times}$, $5.4\times 10^{-14}$) & $\mathbf{2.44\times 10^{-6}}$ \\
+\multicolumn{4}{@{}l|}{\code{Smoking} (\code{LUAD+LUSC}, \code{C>A})}         & $71/75$ ($0.95\times$, $8.0\times 10^{-1}$)    & $218/325$ ($0.67\times$) & $\mathbf{21/52}$ ($\mathbf{0.40\times}$, $3.7\times 10^{-4}$) & $\mathbf{5.77\times 10^{-3}}$ \\
+\multicolumn{4}{@{}l|}{\code{UV\_Light} (\code{SKCM}, \code{C>T})}            & $203/96$ ($2.11\times$, $5.8\times 10^{-10}$)  & $257/280$ ($0.92\times$) & $23/12$ ($1.92\times$, $9.0\times 10^{-2}$)                   & $8.49\times 10^{-1}$ \\
+\multicolumn{4}{@{}l|}{\code{APOBEC3} (\code{BLCA+CESC}, \code{C>T})}         & $198/148$ ($1.34\times$, $8.3\times 10^{-3}$)  & $218/366$ ($0.60\times$) & $\mathbf{55/9}$ ($\mathbf{6.11\times}$, $3.5\times 10^{-9}$)  & $\mathbf{5.87\times 10^{-6}}$ \\
+\multicolumn{4}{@{}l|}{\code{POLE\_Endo} (\code{UCEC}, \code{C>T})}           & $92/55$ ($1.67\times$, $2.9\times 10^{-3}$)    & $124/202$ ($0.61\times$) & $\mathbf{34/3}$ ($\mathbf{11.33\times}$, $1.2\times 10^{-7}$) & $\mathbf{3.23\times 10^{-4}}$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Four structural findings emerge directly from Table~\ref{tab:o10_layers}:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Exact Live Confirmation of Class-Wide $k:0$ Diodes (Theorems~\ref{thm:O2} and~\ref{thm:O9_O10}):} Across $18{,}000$ clinical SNVs, \code{C>G}/\code{G>C} produces $\mathbf{50:0}$ stop-gained mutations ($p = 1.8\times 10^{-15}$; Syn$\to$Stop Fisher $p = 3.77\times 10^{-10}$), \code{T>G}/\code{A>C} produces $\mathbf{7:0}$ ($p = 1.6\times 10^{-2}$), and \code{T>C}/\code{A>G} produces strictly $\mathbf{0:0}$ stop-gained mutations despite $1{,}088$ synonymous and missense hits.
+    \item \textbf{Code-Induced Spontaneous Rectification Above Neutral Baseline:} Even under exact 50/50 neutral mutagenesis, third-position codon usage yields slightly $>1\times$ synonymous \code{C>T}/\code{G>A} ($1.43\times$) and $<1\times$ missense \code{C>T}/\code{G>A} ($0.82\times$), with a balanced neutral stop ratio ($1.02\times$). Yet in clinical tumors, \code{C>T}/\code{G>A} jumps from $1.71\times$ synonymous ($1222/714$) and $0.69\times$ missense ($1478/2135$) to $\mathbf{5.14\times}$ stop-gained ($252/49$, $p = 4.5\times 10^{-34}$; Syn$\to$Stop rectification $p = 2.38\times 10^{-12}$), reaching $\mathbf{9.00\times}$ in \code{CpG\_Clock} (\code{COAD+GBM+PAAD}, $p = 2.44\times 10^{-6}$) and $\mathbf{11.33\times}$ in \code{POLE\_Endo} (\code{UCEC}, $p = 3.23\times 10^{-4}$). This proves that spontaneous CpG/APOBEC3/POLE mutagenesis is amplified by the genetic-code stop diode on the pyrimidine coding strand, while the missense layer shows the opposite purine preference ($0.60\text{--}0.69\times$) predicted by the stealthy/hydrophilic \code{G>A} side of Theorems~\ref{thm:O4}--\ref{thm:O5}.
+    \item \textbf{The Synonymous Cancellation Mirage \& Neutral-Normalized Diode Amplification:} Dividing observed ratios by the exact 60-gene neutral baseline ($\mathrm{OR}_{\mathrm{corr}} = R_{\mathrm{obs}} / R_{\mathrm{neu}}$) resolves a striking paradox in \code{Smoking (LUAD+LUSC)} \code{C>A}/\code{G>T}: the raw synonymous ratio $71/75 = 0.95\times$ ($p=0.80$) appears symmetric only because a strong physical \code{G>T} TC-NER bias ($\mathrm{OR}_{\mathrm{syn}} = 0.95/1.60 = \mathbf{0.59\times}$, i.e., $\mathbf{1.69\times}$ purine \code{G>T} excess matching Track O5B's $1.62\text{--}1.87\times$) mathematically cancels the human exome's $1.60\times$ neutral synonymous baseline. Once normalized by the neutral baseline, smoking stop-gained enrichment is driven almost entirely by physical TC-NER plus neutral stop geometry ($0.79\times$), yielding true diode amplification $\mathrm{Amp} = \mathrm{OR}_{\mathrm{stop}}/\mathrm{OR}_{\mathrm{syn}} = \mathbf{0.86\times}$. By exact contrast, in \code{C>T}/\code{G>A} (neutral stop baseline $1.02\times$), exact unrounded neutral-normalized stop-diode amplification remains massive across all spontaneous deamination regimes: $\mathbf{6.67\times}$ in \code{CpG\_Clock}, $\mathbf{6.39\times}$ in \code{APOBEC3}, and $\mathbf{9.48\times}$ in \code{POLE\_Endo}, versus only $\mathbf{1.27\times}$ in UV \code{SKCM}.
+    \item \textbf{UV Positive Control Distinguishes Physical vs.\ Code Bias:} In \code{TCGA-SKCM}, UV TC-NER already skews synonymous \code{C>T}/\code{G>A} to $2.11\times$ ($203/96$, $p = 5.8\times 10^{-10}$), matching the stop layer ($1.92\times$, rectify $p = 0.849$).
+\end{enumerate}
+
+\subsection{Bidirectional Chiral Flip in APOBEC4 Tumors and Sensitivity Audit (Tracks O5A \& O5A-SENS)}
+
+Theorem~\ref{thm:O3} proves that \code{TCA>T}/\code{TGA>A} is an exact antipodal dual diode: coding-strand APOBEC3 (\code{TCW>TTW/TGW}) truncates proteins via premature stops (\code{T|CAA>T|TAA}, \code{T|CAG>T|TAG}, \code{TCA>TGA}), whereas opposite-strand APOBEC3 (\code{WGA>WAA}) activates proteins via \code{E}$\to$\code{K} charge inversions (most famously \code{PIK3CA E542K/E545K}). To test whether natural selection during carcinogenesis steers the exact same enzyme onto opposite DNA strands depending on gene function, Track O5A audited $500$ verified coding SNVs in $20$ canonical TSGs versus $500$ SNVs in $20$ canonical proto-oncogenes across both Pan-TCGA and the four APOBEC-enriched cohorts (\code{BLCA+CESC+BRCA+HNSC}, \code{APOBEC4}; Table~\ref{tab:o5a_o11a_flip}, Figure~\ref{fig:O1}B).
+
+In \code{APOBEC4}, TSGs and proto-oncogenes separate cleanly into opposite chiral hemispheres:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{\code{TSG\_20\_APOBEC4} ($n=500$):} $17.2\%$ stop-gained ($86/500$), coding \code{C>T}/\code{G>A} $= 134/108$, \code{TCW}/\code{WGA} $= 82/70$ ($53.9\%$ coding \code{TCW}), and positive odd-space projection $\cos_{\mathrm{odd}}(\mathrm{SBS2}_+) = +0.105$.
+    \item \textbf{\code{Onco\_20\_APOBEC4} ($n=500$):} $2.4\%$ stop-gained ($12/500$), coding \code{C>T}/\code{G>A} $= 70/196$, \code{TCW}/\code{WGA} $= 35/161$ ($17.9\%$ coding \code{TCW}), and \textbf{inverted odd-space sign} $\cos_{\mathrm{odd}}(\mathrm{SBS2}_+) = -0.113$.
+    \item \textbf{Exact Fisher significance:} Stop-gained $p = 6.74\times 10^{-13}$; coding \code{C>T} vs.\ \code{G>A} $p = 2.67\times 10^{-11}$; \code{TCW} vs.\ \code{WGA} $p = 2.67\times 10^{-12}$.
+\end{itemize}
+
+\textbf{Honest Leave-One-Gene-Out Sensitivity Audit (Track O5A-SENS):} Gene-level decomposition reveals that \code{PIK3CA} dominates the \code{Onco\_20\_APOBEC4} opposite-strand signal ($221$ SNVs: $0$ stops, \code{TCW}/\code{WGA} $= 2:119$), whereas on the TSG side \code{ARID1A} ($43$ SNVs: $21$ stops, \code{TCW:WGA} $= 19:4$), \code{RB1} ($9:3$), and \code{NF1} ($13:6$) drive the coding-strand \code{TCW} excess even more strongly than \code{TP53} ($9:13$). Excluding \code{TP53} sharpens the TSG signal (\code{TSG\_noTP53}, $n=316$: Stop $= 18.7\%$, \code{TCW}/\code{WGA} $= 73/57$, $\cos_{\mathrm{odd}}(\mathrm{SBS2}_+) = +0.151$, Fisher vs.\ Onco $p = 1.03\times 10^{-12}$). Conversely, excluding \code{PIK3CA} preserves the stop-gained contrast ($p = 3.54\times 10^{-8}$) and keeps $\cos_{\mathrm{odd}}(\mathrm{SBS2}_+) = -0.034$ negative, but reduces the remaining non-\code{PIK3CA} oncogene \code{TCW}/\code{WGA} ratio to $33/42$ ($p = 0.204$). Thus, the APOBEC4 \code{WGA} mirror flip is strongly anchored by the \code{PIK3CA E542K/E545K} dual diode---motivating the strictly zero-APOBEC test below.
+
+\subsection{Zero-APOBEC CpG-Clock Mirror Flip and Empirical Hydropathy Proof (Track O11A)}
+
+To prove that the TSG-vs-Oncogene mirror flip is a \textbf{universal consequence of the Standard Genetic Code (Theorems~\ref{thm:O2}--\ref{thm:O4})} rather than an artifact of APOBEC3 or \code{PIK3CA}, Track O11A repeats the exact 20-TSG vs.\ 20-Oncogene audit inside the three pure CpG-clock cohorts (\code{TCGA-COAD + TCGA-GBM + TCGA-PAAD}, \code{CpG3}), where Track O2 verified $\mathrm{SBS2} = 0.0\%$ (Table~\ref{tab:o5a_o11a_flip}, Figure~\ref{fig:O5}C).
+
+\begin{table}[H]
+\centering
+\caption{Bidirectional coding-strand chiral flip between $20$ TSGs and $20$ proto-oncogenes across Pan-TCGA (Track O5A), APOBEC4 (Tracks O5A/O5A-SENS), and strictly zero-APOBEC CpG-clock tumors (\code{COAD+GBM+PAAD}, Track O11A) including leave-out sensitivity controls and live empirical missense hydropathy $\overline{\dKD}$.}
+\label{tab:o5a_o11a_flip}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+\textbf{Cohort / Panel} & $n$ & \textbf{Stop \%} & \textbf{C>T / G>A} & \textbf{Motif (Pyr/Pur)} & $\cos_{\mathrm{odd}}$(\textbf{S1}) & $\cos_{\mathrm{odd}}$(\textbf{S2}) & $\overline{\dKD}_{\text{all}}$ & $\overline{\dKD}_{\text{CT/GA}}$ \\
+\midrule
+\code{TSG\_20\_PanTCGA}   & 500 & 13.4\% & 122 / 108 & TCW 27 / 29  & $+0.089$ & $+0.044$ & $+0.77$ & --- \\
+\code{Onco\_20\_PanTCGA}  & 500 &  2.2\% &  81 / 150 & TCW 17 / 34  & $-0.067$ & $+0.013$ & $-0.30$ & --- \\
+\midrule
+\code{TSG\_20\_APOBEC4}   & 500 & \textbf{17.2\%} & \textbf{134 / 108} & \textbf{TCW 82 / 70} & $+0.117$ & $\mathbf{+0.105}$ & --- & --- \\
+\code{Onco\_20\_APOBEC4}  & 500 &  \textbf{2.4\%} &  \textbf{70 / 196} & \textbf{TCW 35 / 161} & $+0.001$ & $\mathbf{-0.113}$ & --- & --- \\
+\code{Onco\_noPIK3CA}     & 279 &  4.3\% & --- & TCW 33 / 42  & --- & $-0.034$ & --- & --- \\
+\code{TSG\_noTP53} (A4)   & 316 & 18.7\% & --- & TCW 73 / 57  & --- & $+0.151$ & --- & --- \\
+\midrule
+\code{TSG\_20\_CpG3}      & 500 & \textbf{18.8\%} & \textbf{178 / 122} & \textbf{CpG 128 / 72} & $\mathbf{+0.128}$ & --- & $\mathbf{+0.84}$ & $\mathbf{+1.72}$ \\
+\code{Onco\_20\_CpG3}     & 500 &  \textbf{1.8\%} &  \textbf{80 / 196} & \textbf{CpG 46 / 64}  & $\mathbf{-0.067}$ & --- & $\mathbf{-0.41}$ & $\mathbf{-0.98}$ \\
+\code{Onco\_noKRAS}       & 357 &  2.5\% &  79 / 119 & CpG 46 / 64  & $-0.032$ & --- & $-0.34$ & $+1.00$ \\
+\code{Onco\_noKRAS\_IDH1} & 347 &  2.6\% &  78 / 112 & CpG 45 / 57  & $-0.026$ & --- & $-0.38$ & $+0.97$ \\
+\code{TSG\_noTP53} (CpG3) & 342 & 22.2\% & 128 / 64  & CpG 92 / 32  & $+0.193$ & --- & $+1.01$ & $+1.97$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Even with \textbf{zero APOBEC3 activity}, the mirror flip is equally dramatic and survives strict multi-gene leave-out ablation:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Coding-strand and CpG-context flip:} \code{TSG\_20\_CpG3} exhibits $18.8\%$ stops ($94/500$), \code{C>T}/\code{G>A} $= 178/122$ ($59.3\%$ \code{C>T}), CpG \code{NCG}/\code{CGN} $= 128/72$ ($64.0\%$), and $\cos_{\mathrm{odd}}(\mathrm{SBS1}_+) = +0.128$ (anchored by \code{APC} $106$ SNVs: $50$ stops, \code{C>T:G>A} $= 69:3$). In mirror opposition, \code{Onco\_20\_CpG3} exhibits $1.8\%$ stops ($9/500$, Fisher $p = 1.14\times 10^{-12}$), \code{C>T}/\code{G>A} $= 80/196$ ($29.0\%$ \code{C>T}, $p = 1.29\times 10^{-12}$), CpG \code{NCG}/\code{CGN} $= 46/64$ ($41.8\%$, $p = 2.03\times 10^{-4}$), and inverted $\cos_{\mathrm{odd}}(\mathrm{SBS1}_+) = -0.067$ (led by \code{KRAS G12D} [$54$] and \code{G13D} [$16$] via purine \code{G>A} \code{G}$\to$\code{D}, alongside \code{PIK3CA} $7:42$).
+    \item \textbf{Robustness to Leave-Out \code{KRAS}, \code{IDH1}, and \code{TP53}:} Removing \code{KRAS} ($p = 2.44\times 10^{-5}$), removing both \code{KRAS} and \code{IDH1} ($p = 9.41\times 10^{-5}$), or removing \code{TP53} ($p = 1.52\times 10^{-12}$, raising TSG \code{C>T}/\code{G>A} to $128/64$ and $\cos_{\mathrm{odd}}(\mathrm{SBS1}_+)$ to $+0.193$) all preserve the highly significant TSG-vs-Oncogene strand inversion.
+    \item \textbf{Live Empirical Verification of Theorem~\ref{thm:O4} (Hydropathy Mirror Polarity):} Evaluating actual clinical amino acid substitutions directly from GDC \code{aa\_change} annotations confirms that TSG missense mutations drive hydrophobic collapse whereas oncogene missense mutations drive hydrophilic softening: across all missense substitutions, $\overline{\dKD} = +0.84$ (TSG) vs.\ $-0.41$ (Onco; exact Mann--Whitney $p = 3.86\times 10^{-4}$); within \code{C>T}/\code{G>A} missense substitutions, the gap widens to $\mathbf{+1.72}$ vs.\ $\mathbf{-0.98}$ ($p = 4.86\times 10^{-10}$), matching the exact sign inversion proved in Theorem~\ref{thm:O4}. Leave-out ablation reveals the exact driver decomposition (Table~\ref{tab:o5a_o11a_flip}): removing \code{KRAS} (and \code{IDH1}) flips $\overline{\dKD}_{\mathrm{CT/GA}}$ in the remaining oncogenes to $+1.00$ ($+0.97$, led by coding \code{C>T} \code{EGFR A289V}), proving that \code{KRAS G12D/G13D} ($\dKD=-3.1$) anchors the negative \code{C>T/G>A} pole, whereas overall $\overline{\dKD}_{\mathrm{all}}$ stays negative ($-0.34$ / $-0.38$) due to hydrophilic transversion drivers such as \code{BRAF V600E} ($\dKD=-7.7$, \code{GTG>GAG}, annotated under its short-isoform index \code{V157E} in GDC's default transcript array).
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O5_chiral_diode_decoupler.png}
+\caption{\textbf{Genetic-Code Chiral Diodes, 6/6 Hydropathy Mirror Law, 3-Layer Rectification, and Zero-APOBEC CpG Flip (Theorems O2--O4; Tracks O10 \& O11A).} \textbf{(A)} Exact mean Kyte--Doolittle hydropathy shift $\overline{\dKD}$ across all $6/6$ canonical substitution classes, inverting sign between pyrimidine and purine coding strands (Theorem~\ref{thm:O4}). \textbf{(B)} Three-layer coding-strand rectification across $18{,}000$ TCGA SNVs showing exact $50:0$ (\code{C>G}) and $7:0$ (\code{T>G}) clinical stop diodes. \textbf{(C)} Zero-APOBEC CpG-clock (\code{COAD+GBM+PAAD}) TSG vs.\ oncogene mirror flip in stops, \code{C>T} share, CpG \code{NCG} share, and $\cos_{\mathrm{odd}}(\mathrm{SBS1}_+)$. \textbf{(D)} Cohort-group decoupler separating physical DNA strand bias (synonymous layer) from spontaneous code rectification (stop-gained layer).}
+\label{fig:O5}
+\end{figure}
+
+\subsection{POLE Replication-Fork Antiphase Audit (Track O11B)}
+
+Finally, Track O11B audits the $3{,}000$ verified SNVs in \code{TCGA-UCEC + TCGA-COAD} for simultaneous coding-strand \code{POLE SBS10a} (\code{TCT>TAT}/\code{AGA>ATA}) and \code{SBS10b} (\code{TCG>TTG}/\code{CGA>CAA}) behavior. The clinical counts reproduce the exact Dual-Zero and Antiphase laws of Theorem~\ref{thm:O1} across every functional layer:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{\code{POLE SBS10a} (\code{TCT>TAT} vs.\ \code{AGA>ATA}):} Synonymous $= \mathbf{13/0}$ (exact $0$ opposite-strand synonymous predicted by Theorem~\ref{thm:O1}), Missense $= 58/65$, Stop-Gained $= \mathbf{0/38}$ (exact $0$ coding-strand stop predicted).
+    \item \textbf{\code{POLE SBS10b} (\code{TCG>TTG} vs.\ \code{CGA>CAA}):} Synonymous $= 46/9$, Missense $= 39/84$, Stop-Gained $= \mathbf{21/0}$ (exact $0$ opposite-strand stop predicted).
+    \item \textbf{Gene-level dual-hit concordance:} At $n=1{,}500$ SNVs per cohort, only $4$ genes carry non-tied dual \code{10a}/\code{10b} hits ($2$ concordant vs.\ $2$ discordant, exact binomial $p = 1.00$), honestly showing that testing per-gene leading/lagging replication-fork concordance requires whole-genome POLE-ultramutated depth rather than 1{,}500-SNV exome samples.
+\end{itemize}
+
+% =====================================================================
+\section{90-Gene Stop-Switch Atlas, \texorpdfstring{$d=12$}{d=12} Controls, Comparative Oncology, and 20-Cohort Benign-vs-Malignant X-Ray}
+\label{sec:atlas_comparative}
+% =====================================================================
+
+\subsection{90-Gene Human RefSeq Atlas: Guardian Trap, Immune Blindness, and Degree-6 Mutagenesis (Tracks O1, O3, O6, O13A--B)}
+
+To determine whether cancer genes, DNA-repair guardians, and immune-visibility genes carry elevated latent stop-codon vulnerability compared to essential housekeeping genes, Tracks O1/O3 and O13A audited $90$ verified human RefSeq coding sequences across five non-overlapping functional classes: $20$ TSGs, $20$ proto-oncogenes, $20$ essential housekeeping controls, $15$ DNA copying/repair guardians (\code{POLE}, \code{POLD1}, \code{MSH6}, \code{PMS2}, \code{MUTYH}, \code{OGG1}, \code{ERCC2}, \code{XPC}, \code{ATR}, \code{RAD51C}, \code{LIG4}, \code{XRCC1}, \code{UNG}, \code{APEX1}, \code{POLB}), and $15$ immune-visibility/antigen-presentation genes (\code{HLA-A/B/C}, \code{B2M}, \code{TAP1/2}, \code{TAPBP}, \code{NLRC5}, \code{IFNGR1/2}, \code{JAK1}, \code{STAT1}, \code{CASP8}, \code{CALR}, \code{ERAP1}; Table~\ref{tab:o3_o13_90genes}, Figures~\ref{fig:O2}A and~\ref{fig:O6}B).
+
+\begin{table}[H]
+\centering
+\caption{Tracks O3 and O13A--B: Static 90-gene human RefSeq stop-switch atlas (top) and live Pan-TCGA somatic knockout audit ($n=500$ SNVs per functional panel, bottom).}
+\label{tab:o3_o13_90genes}
+\scriptsize
+\setlength{\tabcolsep}{3.6pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r r r r@{}}
+\toprule
+\textbf{Static RefSeq Class} & $n$ & \textbf{Med GC3} & \textbf{Med CpG} & \textbf{Med Q/100} & \textbf{Med CBE*/100} & \textbf{Med A3*/100} & \textbf{TCA O/E} & \textbf{CGA O/E} \\
+\midrule
+\code{TSG\_20}        & 20 & 36.9\% & 0.324 & \textbf{4.56} & \textbf{5.23} & \textbf{2.90} & 1.086 & 1.059 \\
+\code{DNA\_Repair\_15}& 15 & \textbf{54.7\%} & 0.408 & \textbf{4.46} & \textbf{5.30} & \textbf{2.09} & 1.109 & 1.052 \\
+\code{Immune\_Vis\_15}& 15 & 65.5\% & 0.443 & \textbf{5.52} & \textbf{6.08} & \textbf{1.79} & 1.166 & 1.064 \\
+\code{Oncogene\_20}   & 20 & 47.0\% & 0.447 & \textbf{4.38} & \textbf{4.84} & 1.66          & 1.012 & 1.292 \\
+\code{Essential\_20}  & 20 & \textbf{53.9\%} & 0.414 & 3.15 & 3.84 & 0.92          & 1.133 & 1.148 \\
+\midrule
+\textbf{Live Pan-TCGA Panel} & $n$ & \textbf{Stop \%} & \textbf{C>T / G>A} & \textbf{CpG N/C} & \textbf{TCW/WGA} & $\cos_{\mathrm{odd}}$(\textbf{S1}) & \textbf{Grantham} & $\overline{\dKD}$ / \textbf{Anc\%} \\
+\midrule
+\code{TSG\_20\_Pan}    & 500 & \textbf{13.4\%} & 122 / 108 & 66 / 42 & 27 / 29 & $+0.089$ & 87.8 & $+0.77$ / $+7.6\%$ \\
+\code{Immune\_Vis\_15} & 500 & 3.8\%           & 124 / 129 & 45 / 62 & 29 / 30 & $+0.002$ & 77.6 & $+0.76$ / $+7.6\%$ \\
+\code{DNA\_Repair\_15} & 500 & 3.4\%           & 134 / 122 & 61 / 52 & 25 / 26 & $+0.034$ & 78.6 & $+0.34$ / $+4.1\%$ \\
+\code{Onco\_20\_Pan}   & 500 & 2.2\%           & \textbf{81 / 150} & 35 / 39 & 17 / 34 & $-0.067$ & 96.1 & $-0.30$ / $+3.2\%$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Four key findings characterize the 90-gene landscape:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Irreducible Protein-Level Glutamine Window (Track O3):} Across the 60 core genes, GC3-controlled synonymous observed-to-expected ratios (\code{TCA}, \code{CGA}, \code{T|Q}) do \emph{not} survive Benjamini--Hochberg FDR correction ($q_{\mathrm{BH}} > 0.21$). Instead, the robust vulnerability window is protein-level: both TSGs ($4.56$ Gln/100 codons, $r_{\mathrm{rb}}=+0.690$, $p=9.10\times 10^{-5}$, $q_{\mathrm{BH}} = 1.64\times 10^{-3}$) and proto-oncogenes ($4.38$, $r_{\mathrm{rb}}=+0.625$, $p=4.72\times 10^{-4}$, $q_{\mathrm{BH}} = 2.83\times 10^{-3}$) carry significantly more irreducible Gln (\code{CAA}/\code{CAG}) CBE stop-switches than essential housekeeping genes ($3.15$). TSGs also carry $3.15\times$ higher APOBEC3 stop density than essentials ($2.90$ vs.\ $0.92$, $q_{\mathrm{BH}} = 2.83\times 10^{-3}$).
+    \item \textbf{The Guardian Trap and MHC-I Armor Split (Track O13A):} Crucially, \code{DNA\_Repair\_15} matches \code{Essential\_20} almost identically in GC3 isochore composition ($54.7\%$ vs.\ $53.9\%$) yet still carries $\mathbf{2.27\times}$ higher APOBEC3 stop density ($2.09$ vs.\ $0.92$, $p=2.84\times 10^{-3}$), $1.42\times$ higher Gln density ($4.46$ vs.\ $3.15$, $p=9.44\times 10^{-4}$), and $1.38\times$ higher total CBE stop density ($5.30$ vs.\ $3.84$, $p=1.24\times 10^{-3}$). Likewise, \code{Immune\_Vis\_15} carries the highest Gln/CBE stop density of all five classes ($5.52$ Q/100, $p=1.09\times 10^{-3}$; $6.08$ CBE*/100, $p=7.66\times 10^{-3}$). Within \code{Immune\_Vis\_15}, the three MHC-I heavy chains (\code{HLA-A/B/C}) exhibit strong GC3-driven APOBEC3 armoring ($\mathrm{GC3} = 75.5\%$, $\mathrm{A3}^* = 1.10$/100), whereas the $12$ accessory signaling/loading genes (\code{B2M}, \code{JAK1}, \code{CASP8}, \code{NLRC5}, \code{IFNGR1/2}) remain nearly twice as APOBEC3-exposed ($\mathrm{GC3} = 59.5\%$, $\mathrm{A3}^* = 1.96$/100).
+    \item \textbf{Live Pan-TCGA Knockout \& The Grantham--Hydropathy Paradox (Track O13B):} In $500$ live Pan-TCGA SNVs per panel (Table~\ref{tab:o3_o13_90genes}, Figure~\ref{fig:O6}C--D), both \code{DNA\_Repair\_15} (\code{C>T/G>A} $= 134/122$, $\cos_{\mathrm{odd}}(\mathrm{S1}) = +0.034$, $\overline{\dKD}=+0.34$) and \code{Immune\_Vis\_15} ($124/129$, $\overline{\dKD}=+0.76$, MHC-I anchor $+7.6\%$) diverge significantly from the purine-skewed \code{Onco\_20\_Pan} pole ($81/150$, $\overline{\dKD}=-0.30$; Fisher \code{C>T/G>A} $p = 1.73\times 10^{-4}$ for \code{DNA\_Repair} and $p = 2.35\times 10^{-3}$ for \code{Immune\_Vis}; Pan-TCGA TSG vs.\ Onco missense $\overline{\dKD}$ $p = 9.19\times 10^{-3}$). Crucially, comparing chemical loudness against hydropathy uncovers the \textbf{Grantham--Hydropathy Paradox}: in live Pan-TCGA tumors, \code{Onco\_20\_Pan} carries a \emph{higher} mean Grantham distance ($96.1$) than \code{TSG\_20\_Pan} ($87.8$, $p=4.40\times 10^{-2}$) and \code{Immune\_Vis\_15} ($77.6$, $p=2.60\times 10^{-6}$), yet flips to \emph{negative} hydropathy ($\overline{\dKD}=-0.30$, lowest MHC-I anchor gain $+3.2\%$; echoed by \code{BRAF}-driven indolent \code{TCGA-THCA} at Grantham $=85.1$, $\overline{\dKD}=-0.54$, anchor loss $-9.4\%$). Mechanistically, constitutive oncogene activation requires radical electrostatic/hydrophilic switches (\code{BRAF V600E}: Grantham $121.3$, $\dKD=-7.7$, $\Delta\mathrm{Anc}=-1$; \code{KRAS G12D}: $93.8$, $-3.1$; \code{KRAS G12R}: $125.1$, $-4.1$) that are biochemically loud by Grantham distance yet \textbf{anchor-stealthy} for hydrophobic MHC-I peptide presentation, whereas TSG/immune-gene loss-of-function drives hydrophobic collapse ($+0.77$ / $+7.6\%$ anchors).
+    \item \textbf{Exact Degree-6 Finite-Dose Verification (Track O6):} Evaluating exact all-orders degree-6 mutagenesis polynomials (Eq.~\ref{eq:deg6_poly}) for \code{CBE\_coding} and \code{SBS2} across all three 20-gene pools (\code{Oncogenes\_20} $N=49{,}261$; \code{Essentials\_20} $N=26{,}506$; \code{TSGs\_20} $N=74{,}293$) preserves total probability mass to exact floating-point zero ($\max_{m\ge 1}|\sum C_m| = 0.0$), shifting PR2 compliance monotonically under $10\%$ CBE editing ($71.4\%\to 72.0\%$, $64.0\%\to 64.8\%$, $74.7\%\to 76.0\%$).
+\end{enumerate}
+
+\subsection{Mechanistic \texorpdfstring{$d=12$}{d=12} Perez Resonance Control: HIV-1 Wobble vs.\ Human A-Rich Genes (Track O4)}
+
+Our companion HIV-1 study documented a pronounced lag $d=12$ (4-codon) adenine autocorrelation peak alongside a $d=10$ anti-nucleosomal \code{AA} dip in HIV-1 coding sequences. To test whether this $d=12$ resonance is merely a generic byproduct of high adenine content or protein periodicity in human genes, Track O4 decomposes $A_{\mathrm{ac}}(d=12)$ into its exact protein-forced uniform-synonymous null and codon-position components (\code{Pos2} protein-forced vs.\ \code{Pos3} synonymous wobble; Figure~\ref{fig:O2}B).
+
+While HIV-1 HXB2 ($3{,}143$ codons) combines a strong \code{Pos3} synonymous wobble excess ($+10.29$ vs.\ null $+0.39$) with an anti-nucleosomal \code{AA}(10)/\code{AA}(12) inversion ($-1.67 / +1.73$), human A-rich tumor suppressors with comparable or higher adenine fractions fail to replicate it: \code{BRCA2} ($36.7\%$ A, $3{,}418$ codons) collapses to $\mathrm{Obs}_{12} = +0.56$ ($\mathrm{SynEx} = -2.90$, \code{AA}(10)/\code{AA}(12) $= +1.81/-1.40$) and \code{APC} ($34.4\%$ A, $2{,}843$ codons) collapses to $+0.37$ (\code{Pos3} $= -1.42$). Conversely, essential genes exhibiting high raw $d=12$ peaks---\code{HSP90AA1} ($+21.50$, \code{Pos2} $= +38.98$ vs.\ null $+38.98$, \code{Pos3} $= +1.91$ vs.\ null $+1.95$) and \code{ACTB} ($+22.32$, \code{Pos3} $= -1.20$ vs.\ null $+2.15$)---are driven by protein-level \code{Pos2} repeats ($\alpha$-helix/coiled-coil structure) with zero or negative \code{Pos3} wobble excess. Thus human A-rich and housekeeping controls cleanly isolate HIV-1's synonymous wobble + anti-nucleosomal signature.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O2_60genes_and_d12_control.png}
+\caption{\textbf{60-Gene BH-FDR Stop-Switch Atlas and Human Anti-A\% Control for $d=12$ Perez Resonance (Tracks O3 \& O4).} \textbf{(A)} Median irreducible Gln (\code{Q}), total CBE (\code{Q+CGA}), and APOBEC3 (\code{SBS2+13}) stop-switch densities across $20$ TSGs, $20$ proto-oncogenes, and $20$ essential controls. \textbf{(B)} Codon-position decomposition separating HIV-1's \code{Pos3} synonymous wobble resonance ($+10.29$) from protein-forced \code{Pos2} periodicity (\code{HSP90AA1}, \code{ACTB}) and A-rich TSG negative controls (\code{BRCA2}, \code{APC}).}
+\label{fig:O2}
+\end{figure}
+
+\subsection{Comparative Oncology and Peto's Paradox Across 10 Vertebrate Species (Track O7)}
+
+Do long-lived, large-bodied, or cancer-resistant animals solve Peto's Paradox by evolutionarily purging APOBEC3 stop-switches from their tumor suppressor genes or disarming the \code{PIK3CA E542/E545} dual diode? Track O7 directly tested this hypothesis across $10$ vertebrate species ($11\text{--}12$ canonical RefSeq orthologs per species, spanning $450$ million years from Zebrafish to Human, including three classic cancer-resistant models: African Elephant, Blue Whale, and Naked Mole-Rat; Table~\ref{tab:o7_animals}, Figure~\ref{fig:O3}).
+
+\begin{table}[H]
+\centering
+\caption{Track O7 Comparative Oncology across $10$ vertebrate species (NCBI RefSeq orthologs, Zero-RNG). Cancer > Essential Gln window holds in $10/10$ species ($p = 1.95\times 10^{-3}$), \code{PIK3CA E542/E545} is armed (\code{TGA}/\code{TGA}) in $10/10$ species, and Peto-resistant species show an honest null for TSG APOBEC3 purge ($p = 0.786$).}
+\label{tab:o7_animals}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l l r r r r r r r c@{}}
+\toprule
+\textbf{Species} & \textbf{Clade} & \textbf{Phenotype} & $n$ & \textbf{TSG GC3} & \textbf{TSG A3*} & \textbf{TSG TCA} & \textbf{Canc Q} & \textbf{Ess Q} & \textbf{Q-Gap} & \textbf{PIK3CA E542/E545} \\
+\midrule
+Human        & Primate   & moderate   & 12 & 29.3\% & 3.77 & 1.086 & 4.79 & 3.10 & $+1.69$ & \code{TGA} / \code{TGA} (2/2) \\
+Chimp        & Primate   & low\_epith & 12 & 30.3\% & 3.77 & 1.068 & 4.79 & 3.10 & $+1.69$ & \code{TGA} / \code{TGA} (2/2) \\
+Elephant     & PetoGiant & resistant  & 12 & 31.0\% & 3.80 & 1.104 & 4.49 & 3.07 & $+1.43$ & \code{TGA} / \code{TGA} (2/2) \\
+BlueWhale    & PetoGiant & resistant  & 12 & 34.5\% & 4.05 & 1.026 & 4.79 & 3.10 & $+1.69$ & \code{TGA} / \code{TGA} (2/2) \\
+NakedMoleRat & RodentRes & resistant  & 12 & 28.2\% & 4.22 & 1.051 & 5.18 & 3.10 & $+2.08$ & \code{TGA} / \code{TGA} (2/2) \\
+Mouse        & Rodent    & prone      & 12 & 36.5\% & 4.19 & 1.144 & 4.96 & 3.10 & $+1.86$ & \code{TGA} / \code{TGA} (2/2) \\
+Rat          & Rodent    & prone      & 12 & 36.8\% & 3.91 & 1.134 & 4.79 & 3.10 & $+1.69$ & \code{TGA} / \code{TGA} (2/2) \\
+Dog          & Carnivore & prone\_ctvt& 12 & 32.8\% & 4.00 & 0.985 & 4.49 & 3.10 & $+1.40$ & \code{TGA} / \code{TGA} (2/2) \\
+TasmDevil    & Marsupial & prone\_dftd& 12 & 29.9\% & 4.09 & 1.013 & 4.66 & 3.10 & $+1.56$ & \code{TGA} / \code{TGA} (2/2) \\
+Zebrafish    & Fish      & outgroup   & 11 & 44.3\% & 3.62 & 1.102 & 4.88 & 3.16 & $+1.72$ & \code{TGA} / \code{TGA} (2/2) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+The cross-species audit yields three crisp verdicts:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Universal Vertebrate Cancer > Essential Gln Law:} Cancer genes carry strictly higher irreducible Gln (\code{Q}) stop-switch density than essential housekeeping genes in $\mathbf{10/10}$ vertebrate species (median gap $+1.40$ to $+2.08$ Q/100 codons; exact sign-test $p = 1.953\times 10^{-3}$).
+    \item \textbf{Honest Negative Result for Codon-Level Peto's Paradox:} Cancer-resistant species (Elephant, Blue Whale, Naked Mole-Rat; $n=3$) show \textbf{no depletion} of TSG APOBEC3 stop-switches compared to cancer-prone/moderate species ($n=5$: median $4.05$ vs.\ $4.00$/100 codons, $r_{\mathrm{rb}}=+0.200$, $p = 0.786$; GC3-controlled \code{TCA} O/E $1.051$ vs.\ $1.086$, $p = 1.000$). Peto's Paradox is solved by cellular, copy-number (\code{TP53} retrogenes~\cite{Abegglen2015}), and extracellular-matrix defenses rather than synonymous codon recoding.
+    \item \textbf{Deep Conservation of the \code{PIK3CA} Dual Diode:} Every single species ($10/10$, down to Zebrafish) preserves the helical-domain peptide \code{DPLSEITEQEK} with \code{S541|E542} (\code{TCT|GAA/G}) and \code{T544|E545} (\code{ACT|GAG/A}) forming armed \code{TGA} (\code{WGA}) APOBEC3 triggers on both codons ($10/10$ E542 armed; $10/10$ E545 armed).
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O3_comparative_animals_peto.png}
+\caption{\textbf{Comparative Oncology and Peto's Paradox Across 10 Vertebrate Species (Track O7).} \textbf{(A)} Universal Cancer > Essential irreducible Gln (\code{Q}) stop-switch window across $10/10$ vertebrate species ($p = 1.95\times 10^{-3}$). \textbf{(B)} Honest negative result for codon-level Peto's Paradox: cancer-resistant species (green) carry the same TSG APOBEC3 stop density ($p = 0.786$) and maintain $2/2$ armed \code{PIK3CA E542/E545} \code{TGA} triggers across all $10/10$ species.}
+\label{fig:O3}
+\end{figure}
+
+\subsection{20-Cohort Benign/Indolent vs.\ Aggressive X-Ray and Equal-Sample Control (Tracks O12 \& O12-EQ600)}
+
+Extending the Zero-NMF basis to $K=8$ operators ($2^8 - 1 = 255$ exact active sets, adding B-cell \code{AID SBS84} and oxidative \code{SBS18 ROS}), Track O12 adds $8$ specialized TCGA cohorts ($n=600$ verified SNVs with \code{aa\_change} each): benign-like pheochromocytoma/paraganglioma (\code{PCPG}) and thymoma (\code{THYM}), indolent papillary thyroid (\code{THCA}) and low-grade glioma (\code{LGG}), non-UV ocular uveal melanoma (\code{UVM}), aggressive ovarian (\code{OV}) and gastric (\code{STAD}), and B-cell lymphoma (\code{DLBC}; Table~\ref{tab:o12_20cohorts}, Figure~\ref{fig:O6}A,D).
+
+\begin{table}[H]
+\centering
+\caption{Track O12 (8 newly added cohorts at $n=600$ plus summary of $12$ aggressive cohorts at $n=1{,}500$) and strict equal-sample control Track O12-EQ600 (exact deterministic \code{snvs[:600]} prefix for all $20$ cohorts).}
+\label{tab:o12_20cohorts}
+\scriptsize
+\setlength{\tabcolsep}{3.4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l l r r | r r r r r r | r r r | r r@{}}
+\toprule
+\textbf{Cohort} & \textbf{Tier} & $n$ & \textbf{Stop\%} & \textbf{S1} & \textbf{A3} & \textbf{UV7} & \textbf{Smk} & \textbf{POL} & \textbf{AID} & \textbf{$R^2_8$} & \textbf{$R^2_8$(600)} & \textbf{OddE\%} & \textbf{Gran} & $\overline{\dKD}$ \\
+\midrule
+\code{TCGA-PCPG} & Benign-like &  600 & 1.8\% & 22 & 20 & 25 & 24 &  0 &  5 &  6.7\% &  6.7\% & 47.6\% & 79.0 & $+0.37$ \\
+\code{TCGA-THYM} & Benign-like &  600 & 3.0\% & 54 &  9 &  0 & 31 &  1 &  5 & 18.5\% & 18.5\% & 42.6\% & 77.1 & $+0.71$ \\
+\code{TCGA-THCA} & Indolent    &  600 & 2.5\% & 28 &  0 & 33 &  0 &  0 & 20 &  4.5\% &  4.5\% & 50.4\% & 85.1 & $-0.54$ \\
+\code{TCGA-LGG}  & Indolent    &  600 & 5.0\% & 53 &  0 &  0 & 28 &  9 &  9 & 22.5\% & 22.5\% & 40.1\% & 79.2 & $+0.63$ \\
+\code{TCGA-UVM}  & Eye-Ctrl    &  600 & 2.8\% & 84 &  0 &  \textbf{3} &  8 &  0 &  5 & 14.7\% & 14.7\% & 42.3\% & 72.0 & $+0.88$ \\
+\code{TCGA-OV}   & Aggressive  &  600 & 3.7\% & 16 & 14 & 15 & 34 &  8 & 13 & 12.7\% & 12.7\% & 46.0\% & 79.5 & $+0.37$ \\
+\code{TCGA-STAD} & Aggressive  &  600 & 1.5\% & 60 & 21 &  0 & 11 &  0 &  8 & 18.9\% & 18.9\% & 41.9\% & 76.6 & $+0.50$ \\
+\code{TCGA-DLBC} & Lymphoma    &  600 & 3.7\% & 39 &  0 & 14 & 19 &  7 & \textbf{20} & 13.7\% & 13.7\% & 42.9\% & 79.1 & $+0.98$ \\
+\midrule
+\multicolumn{2}{@{}l}{\textbf{Agg ($n=14$ med)}} & 1500 & 3.77\% & --- & --- & --- & --- & --- & --- & \textbf{43.8\%} & \textbf{27.9\%} & 31.8\% & --- & --- \\
+\multicolumn{2}{@{}l}{\textbf{Benign/Ind ($n=4$ med)}} & 600 & 2.75\% & --- & --- & --- & --- & --- & --- & \textbf{12.6\%} & \textbf{12.6\%} & 45.1\% & --- & --- \\
+\multicolumn{2}{@{}l}{\textbf{MW $p$ ($r_{\mathrm{rb}}$)}} & --- & 0.490 (+0.25) & --- & --- & --- & --- & --- & --- & $\mathbf{0.0118}$ (+0.82) & $\mathbf{0.0464}$ (+0.68) & 0.0118 ($-$0.82) & --- & --- \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+Three biological contrasts and one critical methodological control emerge:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Matched Anatomical Twin Controls:} Comparing cutaneous vs.\ ocular melanoma validates exact UV specificity: \code{TCGA-UVM} (eye, non-UV) collapses to $\mathrm{UV7a} = 2.7\%$ ($\mathrm{SBS1} = 84\%$, \code{C>T/G>A} $= 1.01\times$), versus \code{TCGA-SKCM} (skin, UV) at $\mathrm{UV7a} = 76.6\%$ (\code{C>T/G>A} $= 1.27\times$). Comparing brain twins \code{LGG} (indolent) vs.\ \code{GBM} (lethal) shows identical \code{SBS1} etiology ($53\%$ vs.\ $48\%$) but higher structured mutagenesis in \code{GBM} even at matched $n=600$ ($R^2_8(600) = 33.5\%$ vs.\ $22.5\%$). In \code{TCGA-DLBC} (B-cell lymphoma), the blind 8-operator basis recovers $\mathrm{AID\_SBS84} = 19.6\%$ (with $\overline{\dKD} = +0.98$, MHC-I anchor $+13.5\%$).
+    \item \textbf{Equal-Sample Control (\code{Track O12-EQ600}):} Because $R^2(n)$ grows monotonically with sample size $n$ (Track O8), comparing $1{,}500$-SNV aggressive cohorts against $600$-SNV benign/indolent cohorts ($43.8\%$ vs.\ $12.6\%$, $p = 1.18\times 10^{-2}$) could be confounded by sample size. Truncating every cohort deterministically to its exact \code{snvs[:600]} prefix removes this bias completely: aggressive cancers ($n=14$) still retain more than double the structured mutagenic signal of benign/indolent tumors ($n=4$): matched $R^2_8(600)$ median $\mathbf{27.9\%}$ vs.\ $\mathbf{12.6\%}$ ($r_{\mathrm{rb}} = +0.679$, exact Mann--Whitney $\mathbf{p = 4.64\times 10^{-2}}$), whereas matched OddE\% ($39.5\%$ vs.\ $45.1\%$, $p = 0.061$) and Stop\% ($3.50\%$ vs.\ $2.75\%$, $p = 0.425$) are non-significant at $n=600$.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O6_benign_vs_cancer_and_immune_xray.png}
+\caption{\textbf{20-Cohort Benign/Indolent vs.\ Aggressive X-Ray, 90-Gene Guardian/Immune Atlas, and Live Pan-TCGA Knockout (Tracks O12 \& O13).} \textbf{(A)} Stop-gained share across all $20$ TCGA cohorts. \textbf{(B)} Static 90-gene RefSeq stop-switch atlas highlighting the Guardian Trap (\code{DNA\_Repair\_15} vs.\ GC3-matched \code{Essential\_20}) and \code{Immune\_Vis\_15}. \textbf{(C)} Live Pan-TCGA somatic knockout across four functional panels. \textbf{(D)} Empirical Grantham--Hydropathy Paradox map contrasting hydrophobic TSG/immune/lymphoma collapse against biochemically loud yet hydrophilic/anchor-stealthy oncogene and thyroid drivers.}
+\label{fig:O6}
+\end{figure}
+
+% =====================================================================
+\section{Middle-Strand \texorpdfstring{$\Vfour$}{V4} Phase X-Ray, Per-Gene 1-Bit Classifier, and Zero-Stop-Risk ABE Re-Zipping}
+\label{sec:v4_phase_abe}
+% =====================================================================
+
+\subsection{Universal Middle-Strand H-Bond Melting (\texorpdfstring{$\dSW < 0$}{dSW < 0}) and the 1-Bit Proton Order Parameter (\texorpdfstring{$\dKM$}{dKM}) (Track O14)}
+
+Theorems~\ref{thm:O6_O8} and~\ref{thm:O9_O10} prove that every coding-strand single-base substitution decomposes orthogonally ($\mathbf{M}^T\mathbf{M} = 8I_3$) into three single-bit shifts: the strand-even hydrogen-bond zipper $\dSW$, the steric purine/pyrimidine ring flip $\dRY$, and the strand-odd proton gate $\dKM$. Evaluating these three bits directly across all $20$ cached TCGA cohorts and $8$ functional gene panels (Track O14, zero additional network calls; Table~\ref{tab:o14_v4_phase}, Figure~\ref{fig:O7}) reveals a sharp two-dimensional thermodynamic phase structure:
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Universal Middle-Strand Hydrogen-Bond Melting ($20/20$ Cohorts):} Every single human cancer and benign-like tumor cohort melts triple-bonded $\mathrm{G:C}$ pairs into double-bonded $\mathrm{A:T}$ pairs: $\overline{\dSW} < 0$ in $\mathbf{20/20}$ cohorts (exact two-sided sign-test $p = 1.91\times 10^{-6}$), ranging from $\overline{\dSW} = -0.2611$ in \code{TCGA-LIHC} ($755$ melt vs.\ $368$ harden, $p = 2.7\times 10^{-31}$) and $-0.2908$ in benign-like \code{TCGA-PCPG} ($329/156$, $p = 2.9\times 10^{-15}$) down to $-0.6838$ in \code{TCGA-GBM} ($1199/189$, $p = 8.3\times 10^{-180}$) and $-0.8478$ in \code{TCGA-SKCM} ($1343/84$, $p = 1.3\times 10^{-292}$). Aggressive cohorts trend toward deeper melting than benign/indolent cohorts (median $-0.546$ vs.\ $-0.453$, $r_{\mathrm{rb}} = -0.321$, $p = 0.382$).
+    \item \textbf{Exact Sign Flip of the 1-Bit Proton Order Parameter $\dKM$:} While all $8$ functional gene panels melt H-bonds identically ($\overline{\dSW} \in [-0.610, -0.456]$, all $p \le 5.4\times 10^{-30}$), the single-bit proton gate $\dKM$ ($+1$ on coding \code{C>T}, $-1$ on mirror \code{G>A}, knowing \emph{zero codons and zero amino acids}) cleanly flips sign between tumor suppressors and proto-oncogenes across every clinical stratum (Table~\ref{tab:o14_v4_phase}, Figure~\ref{fig:O7}C--D):
+    \begin{itemize}[leftmargin=1.4em,itemsep=1pt]
+        \item \code{APOBEC4}: \code{TSG\_20} $\overline{\dKM} = \mathbf{+0.1080}$ ($232/178$) vs.\ \code{Onco\_20} $\mathbf{-0.1480}$ ($181/255$; Fisher $p = 1.41\times 10^{-5}$, MW $p = 1.01\times 10^{-5}$).
+        \item \code{CpG3} (Zero-APOBEC): \code{TSG\_20} $\overline{\dKM} = \mathbf{+0.1360}$ ($227/159$) vs.\ \code{Onco\_20} $\mathbf{-0.2560}$ ($131/259$; Fisher $p = 2.18\times 10^{-12}$, MW $\mathbf{p = 1.82\times 10^{-12}}$).
+        \item \code{Pan-TCGA}: \code{TSG\_20} $\overline{\dKM} = \mathbf{+0.0680}$ ($204/170$) vs.\ \code{Onco\_20} $\mathbf{-0.1760}$ ($149/237$; Fisher $p = 1.24\times 10^{-5}$, MW $p = 8.74\times 10^{-6}$). Both \code{DNA\_Repair\_15} ($+0.0580$, MW $p = 2.37\times 10^{-5}$) and \code{Immune\_Vis\_15} ($0.0000$, MW $p = 1.41\times 10^{-3}$) also separate significantly from the negative \code{Onco\_20\_Pan} pole.
+    \end{itemize}
+    \item \textbf{Three-Layer Interface Cascade (Track O14C, 18,000 TCGA SNVs):} Stratifying the 12-cohort exome confirms how $\dSW$ and $\dKM$ intensify at the stop-codon diode: Synonymous ($n=2{,}960$: $\overline{\dSW}=-0.6524$, $\overline{\dRY}=+0.0385$, $\overline{\dKM}=+0.1686$) $\to$ Missense ($n=7{,}857$: $\overline{\dSW}=-0.5244$, $\overline{\dRY}=-0.0743$, $\overline{\dKM}=-0.0677$) $\to$ Stop-Gained ($n=658$: $\overline{\dSW}=\mathbf{-0.8465}$, $\overline{\dRY}=-0.1565$, $\overline{\dKM}=\mathbf{+0.4012}$).
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Track O14B--C: Middle-strand hydrogen zipper ($\dSW$), steric flip ($\dRY$), and 1-bit proton order parameter ($\dKM$) across $8$ live TCGA functional gene panels ($n=500$ each) and the $3$-layer pan-exome cascade ($18{,}000$ SNVs).}
+\label{tab:o14_v4_phase}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r r r@{}}
+\toprule
+\textbf{Functional Panel / Exome Layer} & $n$ & \textbf{Mean $\dSW$} & $p_{\text{melt}}$ & \textbf{Mean $\dRY$} & \textbf{Mean $\dKM$} & \textbf{KM $+ / -$} & $p_{\dKM}$ \\
+\midrule
+\code{TSG\_20\_APOBEC4}  & 500 & $-0.4840$ & $1.4\times 10^{-37}$ & $-0.1120$ & $\mathbf{+0.1080}$ & $232 / 178$ & $8.8\times 10^{-3}$ \\
+\code{Onco\_20\_APOBEC4} & 500 & $-0.4720$ & $1.0\times 10^{-33}$ & $-0.0360$ & $\mathbf{-0.1480}$ & $181 / 255$ & $4.6\times 10^{-4}$ \\
+\code{TSG\_20\_CpG3}     & 500 & $-0.5900$ & $2.4\times 10^{-45}$ & $-0.0700$ & $\mathbf{+0.1360}$ & $227 / 159$ & $6.3\times 10^{-4}$ \\
+\code{Onco\_20\_CpG3}    & 500 & $-0.6100$ & $8.7\times 10^{-54}$ & $-0.0900$ & $\mathbf{-0.2560}$ & $131 / 259$ & $\mathbf{8.7\times 10^{-11}}$ \\
+\code{TSG\_20\_Pan}      & 500 & $-0.4560$ & $5.4\times 10^{-30}$ & $-0.0640$ & $\mathbf{+0.0680}$ & $204 / 170$ & $8.8\times 10^{-2}$ \\
+\code{Onco\_20\_Pan}     & 500 & $-0.5000$ & $1.6\times 10^{-39}$ & $-0.0240$ & $\mathbf{-0.1760}$ & $149 / 237$ & $8.7\times 10^{-6}$ \\
+\code{DNA\_Repair\_15}   & 500 & $-0.5160$ & $4.8\times 10^{-37}$ & $-0.1020$ & $+0.0580$          & $206 / 177$ & $1.5\times 10^{-1}$ \\
+\code{Immune\_Vis\_15}   & 500 & $-0.5180$ & $1.3\times 10^{-38}$ & $-0.1020$ & $+0.0000$          & $191 / 191$ & $1.0\times 10^{0}$ \\
+\midrule
+\code{Exome Synonymous} (12 coh.) & 2960 & $-0.6524$ & --- & $+0.0385$ & $+0.1686$ & --- & --- \\
+\code{Exome Missense} (12 coh.)   & 7857 & $-0.5244$ & --- & $-0.0743$ & $-0.0677$ & --- & --- \\
+\code{Exome Stop-Gained} (12 coh.)&  658 & $\mathbf{-0.8465}$ & --- & $-0.1565$ & $\mathbf{+0.4012}$ & --- & --- \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O7_middle_strand_v4_interface.png}
+\caption{\textbf{Middle-Strand Klein $\Vfour$ Interface, Matched Equal-Sample $R^2(600)$, and 1-Bit Proton Order Parameter (Theorems O6--O8; Tracks O12-EQ600 \& O14).} \textbf{(A)} Exact $\Vfour$ mutual-information channels ($I(\mathrm{AA};\mathrm{SW}) = I(\mathrm{AA};\mathrm{KM}) = 1.8355\text{ b}$, XOR synergy $+0.5472\text{ b}$) and Pos-2 hydropathy odd dipole ($93.53\%$). \textbf{(B)} Equal-sample $n=600$ Zero-NMF $R^2_8$ control across all $20$ cohorts ($p = 4.64\times 10^{-2}$). \textbf{(C)} Sign flip of the 1-bit proton shift $\dKM$ across $8$ functional panels. \textbf{(D)} Two-dimensional $(\dSW, \dKM)$ phase diagram demonstrating universal H-bond melting ($\dSW < 0$ in $20/20$ cohorts) and opposing TSG ($+$) vs.\ oncogene ($-$) proton poles.}
+\label{fig:O7}
+\end{figure}
+
+\subsection{Zero-Parameter Per-Gene 1-Bit Classifier, Immune-Hot vs.\ Cold Knockout, and In Silico ABE Re-Zipping Atlas (Track O15)}
+
+Track O15 benchmarks three downstream translational consequences of Theorem~\ref{thm:O9_O10} directly on clinical TCGA cohorts without fitting a single parameter (Table~\ref{tab:o15_bench}, Figure~\ref{fig:O8}):
+
+\begin{table}[H]
+\centering
+\caption{Track O15 benchmarks: (top) exact per-gene ROC-AUC of the zero-parameter 1-bit $\dKM$ classifier vs.\ classic Stop-Gained \%; (middle) Immune-Hot vs.\ Immune-Cold knockout on \code{Immune\_Vis\_15}; (bottom) \emph{in silico} zero-stop-risk ABE (\code{T>C}/\code{A>G}) reversibility across $18{,}000$ pan-cancer SNVs and key driver genes.}
+\label{tab:o15_bench}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}l r r r r r@{}}
+\toprule
+\textbf{O15A: Per-Gene ROC Benchmark} & \textbf{Genes (TSG / Onco)} & \textbf{AUC ($\dKM$ All)} & \textbf{Natural $\dKM>0$ Acc} & \textbf{AUC ($\dKM$ Mis-Only)} & \textbf{AUC (Stop\%)} \\
+\midrule
+Disjoint \code{APOBEC4+CpG3} ($n\ge 5$)  & 19 / 19 & $0.622$ ($p=0.204$) & $57.9\%$ & $0.457$ ($p=0.679$) & $\mathbf{0.765}$ ($4.6\times 10^{-3}$) \\
+Disjoint \code{APOBEC4+CpG3} ($n\ge 10$) & 18 / 18 & $0.677$ ($p=0.071$) & $61.1\%$ & $0.474$ ($p=0.814$) & $\mathbf{0.787}$ ($3.0\times 10^{-3}$) \\
+Independent \code{Pan-TCGA} ($n\ge 5$)   & 19 / 20 & $0.682$ ($p=0.054$) & $64.1\%$ & $0.515$ ($p=0.899$) & $\mathbf{0.807}$ ($6.0\times 10^{-4}$) \\
+\midrule
+\textbf{O15B: \code{Immune\_Vis\_15} Microenv.} & $n$ & \textbf{Stop-Gained \%} & \textbf{C>T / G>A} & \textbf{Mean $\dSW$ / $\dKM$} & \textbf{ABE-Rev \%} \\
+\midrule
+\code{Immune\_Hot\_7} (High-TMB) & 500 & $6.8\%$ ($34$) & $141 / 131$ & $-0.6000$ / $+0.0180$ & $54.4\%$ \\
+\code{Immune\_Cold\_5} (Low-TMB) &  64 & $1.6\%$ ($1$)  &  $19 / 21$  & $-0.6719$ / $+0.0156$ & $62.5\%$ \\
+\code{Hot vs.\ Cold Fisher $p$}  & --- & $0.163$ (n.s.) & $0.616$     & --- / $1.000$         & --- \\
+\midrule
+\textbf{O15C: In Silico ABE Re-Zipping} & \textbf{12-Cohort Total} & \textbf{Highest Stop ABE\%} & \textbf{Lowest Stop ABE\%} & \textbf{Top Driver Genes} & \textbf{Transv.\ Ctrl} \\
+\midrule
+Zero-Stop-Risk \code{T>C}/\code{A>G} & $9162/18000$ ($50.9\%$) SNVs & \code{SKCM} $90\%$, \code{PAAD} $68\%$ & \code{LUAD} $11\%$, \code{LUSC} $28\%$ & \code{IDH1} $68\%$, \code{ARID1A} $67\%$ & \code{BRAF} $19.5\%$ \\
+(\textbf{0/0} Stop-Gain Risk!)       & $305/669$ ($\mathbf{45.6\%}$) Stops & \code{CESC} $57\%$, \code{GBM} $57\%$  & \code{LIHC} $38\%$, \code{BLCA} $40\%$ & \code{APC} $64\%$, \code{PIK3CA} $58\%$  & (\code{V600E} \code{T>A}) \\
+\bottomrule
+\end{tabular}
+}
+\end{table}
+
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Per-Gene 1-Bit $\dKM$ Waterfall \& Honest Missense Boundary (Track O15A):} Ranking all $38$ genes with $n\ge 5$ in the strictly disjoint \code{APOBEC4+CpG3} pool solely by mean $\dKM$ places classic truncating TSGs at the positive pole (\code{STK11} $+0.700$, \code{APC} $+0.512$, \code{BAP1} $+0.333$, \code{CDKN2A} $+0.257$, \code{ARID1A} $+0.236$) and canonical point-mutated hotspot oncogenes at the deepest negative pole (\code{KRAS} $-0.620$, \code{BRAF} $-0.561$, \code{IDH1} $-0.421$, \code{PIK3CA} $-0.359$, \code{NRAS} $-0.176$, \code{HRAS} $-0.167$; Figure~\ref{fig:O8}A--B). Across all SNVs, the zero-parameter 1-bit rule achieves $\mathrm{AUC} = 0.622$ ($n\ge 5$), $0.677$ ($n\ge 10$), and $0.682$ on independent Pan-TCGA ($64.1\%$ natural $\dKM>0$ accuracy), trailing the codon-aware Stop-Gained \% baseline ($\mathrm{AUC} = 0.765\text{--}0.807$). Crucially, restricting strictly to missense-only mutations ($0$ stops) drops per-gene $\dKM$ AUC to chance ($0.457\text{--}0.515$): amplification/translocation oncogenes (\code{MYC} $+0.556$, \code{ALK} $+0.225$, \code{EGFR} $+0.133$, \code{MET} $+0.114$) lack purine hotspot bias, proving that the positive TSG pole is powered primarily by the stop-gain chiral diode ($\overline{\dKM}_{\mathrm{stop}} = +0.4012$) while the negative pole selectively marks point-mutated hotspot oncogenes.
+    \item \textbf{Immune-Hot vs.\ Immune-Cold Knockout Audit (Track O15B):} Contrasting $7$ high-TMB immune-hot cohorts (\code{SKCM}, \code{LUAD}, \code{LUSC}, \code{UCEC}, \code{COAD}, \code{HNSC}, \code{BLCA}; $n=500$) against $5$ low-TMB immune-cold cohorts (\code{GBM}, \code{PAAD}, \code{LGG}, \code{THCA}, \code{PCPG}; $n=64$) on \code{Immune\_Vis\_15} shows a $4.3\times$ higher clinical stop-gained fraction in immune-hot tumors ($6.8\%$ vs.\ $1.6\%$, led by \code{CASP8} $8$ stops, \code{JAK1} $5$, \code{STAT1} $4$, \code{NLRC5} $3$). However, because immune-cold tumors yield only $64$ SNVs, this enrichment does not reach statistical significance (Fisher $p = 0.163$), and $\dKM$ is identical in both regimes ($+0.0180$ vs.\ $+0.0156$, $p = 1.00$).
+    \item \textbf{In Silico Zero-Stop-Risk ABE Re-Zipping Atlas (Track O15C):} By Theorem~\ref{thm:O9_O10}, \code{T>C}/\code{A>G} (Adenine Base Editing, ABE) is the unique substitution class that re-zips melted $\mathrm{A:T}$ back to $\mathrm{G:C}$ ($\dSW = +1$) with strictly $\mathbf{0/0}$ bystander stop-gain risk on either DNA strand. Auditing all $18{,}000$ clinical SNVs across $12$ TCGA cohorts confirms that $\mathbf{50.9\%}$ ($9{,}162/18{,}000$) of all somatic SNVs and $\mathbf{45.6\%}$ ($305/669$) of all clinical stop-gained mutations are exact chemical inverses of \code{ABE}, climbing to $90\%$ of clinical stops in \code{SKCM}, $68\%$ in \code{PAAD}, and $57\%$ in \code{CESC} and \code{GBM}, while covering $53\text{--}69\%$ of clinical variants in \code{CDKN2A} ($68.6\%$), \code{IDH1} ($68.4\%$), \code{ARID1A} ($67.3\%$), \code{APC} ($64.3\%$), \code{PIK3CA} ($57.9\%$), \code{TP53} ($54.7\%$), and \code{KRAS} ($53.2\%$; Figure~\ref{fig:O8}D). Conversely, transversion-dominated \code{LUAD} smoking stops ($11\%$) and \code{BRAF} ($19.5\%$, dominated by \code{V600E} \code{T>A}) establish the exact chemical boundary of ABE coverage.
+\end{itemize}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig_O8_gene_roc_and_immune_hot.png}
+\caption{\textbf{Per-Gene 1-Bit Classifier Benchmark, Immune-Hot vs.\ Cold Knockout, and In Silico Zero-Stop-Risk ABE Re-Zipping Atlas (Theorems O9--O10; Track O15).} \textbf{(A)} Per-gene 1-bit $\dKM$ waterfall across $38$ genes ($n\ge 5$, disjoint \code{APOBEC4+CpG3}). \textbf{(B)} Exact empirical ROC curves comparing zero-parameter 1-bit $\dKM$ (all SNVs vs.\ missense-only boundary control) against classic Stop-Gained \%. \textbf{(C)} \code{Immune\_Vis\_15} knockout in Immune-Hot ($n=500$) vs.\ Immune-Cold ($n=64$) cohorts. \textbf{(D)} Gene-level \emph{in silico} ABE reversibility across $10$ major cancer drivers with transversion negative control \code{BRAF} ($19.5\%$).}
+\label{fig:O8}
+\end{figure}
+
+% =====================================================================
+\section{Honest Scope and the Six-Point Anti-Overclaim Firewall}
+\label{sec:firewall}
+% =====================================================================
+
+In keeping with strict Open Science falsifiability, we seal the Onco-Torus framework with six explicit negative and boundary controls observed directly in our zero-RNG execution log:
+\begin{enumerate}[leftmargin=1.8em,itemsep=2pt]
+    \item \textbf{Codon-Level Peto's Paradox (Track O7 --- Honest Negative):} Cancer-resistant mammals (African Elephant, Blue Whale, Naked Mole-Rat) do \emph{not} purge TSG APOBEC3 stop-switches ($p = 0.786$) or disarm \code{PIK3CA E542/E545} (\code{TGA} armed in $10/10$ species down to Zebrafish). Peto's Paradox operates at the copy-number, apoptotic, and tissue-architecture levels rather than synonymous codon recoding.
+    \item \textbf{GC3-Controlled Synonymous Null (Track O3):} Across the 60 core human genes, synonymous O/E ratios (\code{TCA}, \code{CGA}, \code{T|Q}) conditioned on four-fold GC3 do not survive BH-FDR ($q_{\mathrm{BH}} > 0.21$). The robust cancer-vs-essential stop-switch window is driven by irreducible protein-level Glutamine (\code{Q}, $q_{\mathrm{BH}} = 1.64\text{--}2.83\times 10^{-3}$) and isochore composition (with \code{DNA\_Repair\_15} breaking GC3 confounding at $54.7\%$ vs.\ $53.9\%$, $p = 2.84\times 10^{-3}$).
+    \item \textbf{Human $d=12$ Periodicity Control (Track O4):} High raw $d=12$ adenine autocorrelation in human \code{HSP90AA1} ($+21.50$) and \code{ACTB} ($+22.32$) is $100\%$ protein-forced at \code{Pos2} (\code{Pos3} wobble excess $\le 0$), whereas A-rich \code{BRCA2} ($36.7\%$ A) collapses to $+0.56$, cleanly separating viral HIV-1 wobble resonance from human housekeeping repeats.
+    \item \textbf{Per-Gene Missense-Only Boundary of 1-Bit $\dKM$ (Track O15A):} While $\dKM$ separates pooled TSG vs.\ oncogene mutations at $p = 1.82\times 10^{-12}$, per-gene missense-only $\dKM$ drops to random ($\mathrm{AUC} = 0.457\text{--}0.515$). Amplification/fusion oncogenes (\code{MYC}, \code{ALK}, \code{MET}) do not exhibit purine hotspot polarity.
+    \item \textbf{Immune-Hot vs.\ Cold Statistical Power Limit (Track O15B):} Although \code{Immune\_Vis\_15} stop-gained share rises $4.3\times$ in immune-hot vs.\ immune-cold cohorts ($6.8\%$ vs.\ $1.6\%$), low-TMB cold cohorts yield only $n=64$ SNVs ($p = 0.163$, non-significant) and show no $\dKM$ shift ($p = 1.00$).
+    \item \textbf{Transversion Boundary \& In Silico Therapeutic Scope (Track O15C):} Zero-stop-risk ABE (\code{T>C}/\code{A>G}) covers transition-driven stops ($45.6\%$ of all $669$ stops across $18{,}000$ SNVs; $45.7\%$ of the $658$ strand-oriented stops) and \code{G>A} hotspot drivers, but cannot chemically invert transversions (\code{BRAF V600E}, \code{KRAS G12V}, smoking \code{LUAD} stops $= 11\%$). All ABE and CBE base-editing windows reported here are strictly \emph{in silico} algebraic and genomic findings, not clinical protocols.
+\end{enumerate}
+
+% =====================================================================
+\section{Reproducibility, Cryptographic Audit, and Conclusion}
+\label{sec:repro}
+% =====================================================================
+
+Every dataset, table, $p$-value, and 300-DPI figure in this manuscript was generated deterministically by \code{onco\_torus\_probe.py} importing the verified Klein $\Vfour$ kernel from \code{hiv\_torus\_engine.py}:
+\begin{itemize}[leftmargin=1.6em,itemsep=2pt]
+    \item \textbf{Public Open-Science Repository:} All source code (\code{onco\_torus\_probe.py}, companion Klein $\Vfour$ kernel \code{hiv\_torus\_engine.py}), cached datasets (\code{data\_onco/cache/}), verification receipts, JSON outputs, verbatim run logs, and 300-DPI figures are archived under the MIT License at \url{https://github.com/Dr-Logvinovich/onco-codon-torus}.
+    \item \textbf{Offline \& Clean-Start Reproducibility:} Executing \code{python3 onco\_torus\_probe.py} directly on the cloned repository reproduces all $15$ tracks, $36/36$ proofs, and $8$ figures deterministically offline in $\sim 107\text{ s}$ using the bundled \code{data\_onco/cache/} snapshot; deleting \code{data\_onco/cache/} triggers a clean-start live retrieval directly from NCBI RefSeq, Ensembl \code{hg38}, and NCI GDC.
+    \item \textbf{Cold-Start Retrieval Receipt (\code{v1.2.1}):} UTC timestamp \code{2026-12-02T13:56:40Z}; clean-folder runtime $4{,}600.8\text{ s}$ (live retrieval across $90$ human genes, $10$ vertebrate species, and $20$ TCGA cohorts [$22{,}800$ cohort SNVs + $4{,}564$ targeted-panel SNVs]); core self-tests \code{32/32 PASS}; script SHA-256 prefix \code{476029ff635f34cf}.
+    \item \textbf{Final Sealed Full Run (\code{v1.2.2}):} UTC timestamp \code{2026-12-02T16:36:45Z}; full deterministic warm-cache re-execution across all 15 tracks and all 8 300-DPI figures in $107.2\text{ s}$, adding the four exact $\delta$-ladder proofs (\code{36/36 PASS}), neutral-normalized diode amplification in Track O10, and publication-polished figure typography; script SHA-256 prefix \code{2a620d88036fe078}; \code{Zero-RNG = true}, \code{Zero-NMF = true}, $p = 0$.
+    \item \textbf{Archived Verification Artifacts:} Sealed hashes in \path{results_onco/onco_verification_receipt.json}, machine-readable results in \path{results_onco/onco_torus_probe_v12_1_results.json}, summary report in \path{results_onco/ONCO_TORUS_MASTER_REPORT.md}, and verbatim transcript in \path{results_onco/ONCO_TORUS_FULL_RUN_LOG.txt}.
+\end{itemize}
+
+By placing viral host-restriction enzymes, human somatic mutagens, transcription-coupled DNA repair, and the Standard Genetic Code onto a single exact Klein $\Vfour$ algebraic manifold, the Onco-Torus framework replaces black-box NMF heuristics with closed-form geometry. The same group-theoretic symmetries that govern HIV-1 restriction dictate how the genetic code rectifies spontaneous deamination into hydrophobic TSG truncations on the pyrimidine coding strand versus stealthy hydrophilic oncogene activations on the mirror purine strand---and identify \code{T>C}/\code{A>G} re-zipping as the unique zero-stop-risk inverse across the double helix.
+
+% =====================================================================
+\begin{thebibliography}{99}
+% =====================================================================
+
+\bibitem{Alexandrov2013}
+L.~B.~Alexandrov, S.~Nik-Zainal, D.~C.~Wedge, \emph{et al.},
+``Signatures of mutational processes in human cancer,''
+\emph{Nature} \textbf{500}, 415--421 (2013).
+
+\bibitem{Alexandrov2020}
+L.~B.~Alexandrov, J.~Kim, N.~J.~Haradhvala, \emph{et al.},
+``The repertoire of mutational signatures in human cancer,''
+\emph{Nature} \textbf{578}, 94--101 (2020).
+
+\bibitem{Roberts2013}
+S.~A.~Roberts, M.~S.~Lawrence, L.~J.~Klimczak, \emph{et al.},
+``An APOBEC cytidine deaminase mutagenesis pattern is widespread in human cancers,''
+\emph{Nature Genetics} \textbf{45}, 970--976 (2013).
+
+\bibitem{Haradhvala2016}
+N.~J.~Haradhvala, P.~Polak, P.~Stojanov, \emph{et al.},
+``Mutational strand asymmetries in cancer genomes reveal mechanisms of DNA damage and repair,''
+\emph{Cell} \textbf{164}, 538--549 (2016).
+
+\bibitem{Tomkova2018}
+M.~Tomkova, J.~Tomek, S.~Kriaucionis, and B.~Schuster-B\"ockler,
+``Mutational signature distribution varies with DNA replication timing and strand asymmetry,''
+\emph{Genome Biology} \textbf{19}, 129 (2018).
+
+\bibitem{KyteDoolittle1982}
+J.~Kyte and R.~F.~Doolittle,
+``A simple method for displaying the hydropathic character of a protein,''
+\emph{Journal of Molecular Biology} \textbf{157}, 105--132 (1982).
+
+\bibitem{Grantham1974}
+R.~Grantham,
+``Amino acid difference formula to help explain protein evolution,''
+\emph{Science} \textbf{185}, 862--864 (1974).
+
+\bibitem{Komor2016}
+A.~C.~Komor, Y.~B.~Kim, M.~S.~Packer, J.~A.~Zuris, and D.~R.~Liu,
+``Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage,''
+\emph{Nature} \textbf{533}, 420--424 (2016).
+
+\bibitem{Gaudelli2017}
+N.~M.~Gaudelli, A.~C.~Komor, H.~A.~Rees, \emph{et al.},
+``Programmable base editing of A$\cdot$T to G$\cdot$C in genomic DNA without DNA cleavage,''
+\emph{Nature} \textbf{551}, 464--471 (2017).
+
+\bibitem{Abegglen2015}
+L.~M.~Abegglen, A.~F.~Caulin, A.~Chan, \emph{et al.},
+``Potential mechanisms for cancer resistance in elephants and comparative cellular response to DNA damage in humans,''
+\emph{JAMA} \textbf{314}, 1850--1860 (2015).
+
+\bibitem{LogvinovichPerez2026Codon}
+V.~Logvinovich and J.-C.~Perez,
+``The Double-Stranded Codon Torus and Exact Zero-RNG Null Towers Across 54 Cellular Species,''
+Zenodo / ResearchGate Preprint, \url{https://github.com/Dr-Logvinovich/codon-torus-syntax} (2026).
+
+\bibitem{LogvinovichPerez2026HIV}
+V.~Logvinovich and J.-C.~Perez,
+``Klein $V_4$ Spectral Chirality, Exact Rational Operator Jacobians, and Lag $d=12$ Wobble Resonance in HIV-1 (\code{hiv\_torus\_engine.py}),''
+Open-Source Companion Package, \url{https://github.com/Dr-Logvinovich/hiv-codon-torus} (2026).
+
+\end{thebibliography}
+
+
+\end{document}
